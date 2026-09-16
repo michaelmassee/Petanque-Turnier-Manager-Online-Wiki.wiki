@@ -1,26 +1,152 @@
 # Turnierverwaltung
 
-Nach der Anmeldung steht im Bereich „Turnierverwaltung" die Liste der eigenen Turniere zur Verfügung. Dort lassen sich Turniere anlegen, bearbeiten, veröffentlichen und verwalten.
+Nach der Anmeldung steht im Bereich „Turnierverwaltung" die Liste der eigenen Turniere zur Verfügung. Dort lassen sich Turniere anlegen, bearbeiten, veröffentlichen, teilen und für den Spielbetrieb vorbereiten.
 
-## Turnier anlegen
+Diese Seite beschreibt alle Einstellungen eines regulären Turniers mit Online-Anmeldung. Ein reiner Kalendereintrag, der über „Turnier melden" eingereicht wurde, hat bewusst weniger Einstellungen, weil er keine Anmeldungen verwaltet.
 
-Für ein neues Turnier werden mindestens Name, Datum, Ort, Turnierart, Formation und Anmeldeart benötigt. Zusätzlich lassen sich beispielsweise festlegen:
+## Empfohlener Ablauf
 
-- Startzeit, Beschreibung, Verein und Bouleplatz
-- maximale Zahl der Anmeldungen und Anmeldeschluss
-- Beginn der Anmeldung sowie Öffnen oder Schließen der Online-Anmeldung
-- öffentliche oder private Sichtbarkeit
-- Startgeld und optionale Tarife
-- Lizenzpflicht, Teamnamen und öffentliche Teilnehmerliste
-- Freigabe durch die Turnierleitung und Warteliste
-- Kontakt, Website, Logo und Flyer
+1. Neues Turnier zunächst als **Entwurf** und **privat** anlegen.
+2. Grunddaten, Spielort, Spielmodus und Anmeldebedingungen vollständig eintragen.
+3. Die Anmeldung mit einem Test prüfen; bei privaten Turnieren dazu einen Freigabe-Link erzeugen.
+4. Sobald alles stimmt, Sichtbarkeit und Status auf **Öffentlich** und **Anmeldung offen** setzen.
+5. Nach dem Anmeldeschluss den Status anpassen und die bestätigten Teilnehmer für den [Live-Spielbetrieb](Live-Spielbetrieb) vorbereiten.
 
-Ein Entwurf ist nicht öffentlich sichtbar. Erst ein veröffentlichtes Turnier mit aktivem Anmeldestatus kann in der öffentlichen Suche erscheinen und Online-Anmeldungen entgegennehmen.
+## Grunddaten und Ort
 
-## Private Turniere
+| Einstellung | Bedeutung und Empfehlung |
+|---|---|
+| **Name** | Öffentlicher Turniername, zum Beispiel „Linden Open 2026". Er erscheint in Suche, Detailseite und Bestätigungen. |
+| **Datum** | Turniertag. Vergangene Turniere werden nicht in der öffentlichen Suche geführt. |
+| **Startzeit** | Geplante Startzeit; sie wird zusammen mit dem Ort angezeigt. |
+| **Bouleplatz** | Ein eigener veröffentlichter Bouleplatz kann ausgewählt werden. Adresse, Koordinaten und gegebenenfalls das Vereinslogo werden übernommen. |
+| **Ort** | Freier Standort mit Vorschlägen bei der Eingabe. Ein bestätigter Ort ermöglicht die Karten- und Umkreissuche. |
+| **Koordinaten manuell anpassen** | Nur verwenden, wenn die automatisch ermittelten Koordinaten nicht exakt sind. Breitengrad und Längengrad bestimmen den Kartenpunkt und die Entfernungssuche. |
+| **Beschreibung** | Öffentliche Informationen wie Einschreibung, Verpflegung, Spielmodus, Parken oder Zeitplan. |
+| **Interne Notizen** | Nur für die Turnierverwaltung; niemals für Informationen verwenden, die Teilnehmer sehen sollen. |
 
-Private Turniere erscheinen nicht in der öffentlichen Turnierliste. Der Veranstalter kann einen geschützten, teilbaren Link verwenden, wenn Teilnehmer dennoch online melden sollen.
+**Beispiel:** Für einen Vereinsspieltag wird der vereinseigene Bouleplatz gewählt. Dadurch erscheinen Adresse und Kartenposition automatisch korrekt. In die Beschreibung kommt „Einschreibung bis 09:30 Uhr, Spielbeginn 10:00 Uhr; Verpflegung vor Ort".
 
-## Verantwortlichkeiten
+## Formation, Anmeldeart und Turniersystem
 
-Der Eigentümer eines Turniers kann berechtigte Bearbeiter einbinden. Nur berechtigte Benutzer dürfen Turnierdaten und die zugehörigen Anmeldungen verwalten.
+Diese drei Einstellungen gehören zusammen:
+
+| Einstellung | Legt fest |
+|---|---|
+| **Formation** | Wie viele Spieler ein Team hat: Tête, Doublette, Triplette oder „Andere". |
+| **Anmeldetyp** | Wann und wie Teams gebildet werden: Formée, Mêlée oder Supermêlée. |
+| **Turniersystem** | Wie die Teams gegeneinander spielen, etwa Schweizer, Formule X, Poule A/B oder K.-o. |
+
+### Formation
+
+- **Tête:** ein Spieler pro Team. Der Anmeldetyp ist fest auf Formée gesetzt.
+- **Doublette:** zwei Spieler pro Team.
+- **Triplette:** drei Spieler pro Team.
+- **Andere:** für Sonderformate; die genaue Zusammensetzung gehört in die Beschreibung. Der Anmeldetyp ist Formée.
+
+### Anmeldetyp
+
+- **Formée:** Spieler melden sich bereits als feste Mannschaft an. Geeignet für klassische Doublette- und Triplette-Turniere.
+- **Mêlée:** Spieler melden sich einzeln an. Vor Turnierbeginn werden Teams ausgelost und bleiben anschließend fest.
+- **Supermêlée:** Spieler melden sich einzeln an; die Teams werden vor jeder Runde neu ausgelost. Diese Einstellung verwendet automatisch das Turniersystem „Rangliste".
+
+### Turniersystem
+
+Zur Auswahl stehen Formule X, Jeder gegen Jeden, K.-o., Kaskaden-KO, Liga, Maastrichter, Poule A/B, Rangliste, Schweizer und Trip-Tête. Nicht jedes System wird derzeit online durchgeführt; für den [Live-Spielbetrieb](Live-Spielbetrieb) stehen geeignete Schweizer- sowie Mêlée-/Supermêlée-Konfigurationen bereit.
+
+Bei **Schweizer** lässt sich der Ranglistenmodus wählen:
+
+- **Mit Buchholz:** Rangfolge berücksichtigt zusätzlich die Stärke der Gegner über Buchholz und Feinbuchholz.
+- **Ohne Buchholz:** Rangfolge ohne diese Zusatzwerte.
+
+Dieser Modus kann nicht mehr geändert werden, sobald das Turnier läuft oder abgeschlossen ist.
+
+**Beispiel:** Für ein offenes Doublette-Turnier mit festen Teams: Formation „Doublette", Anmeldetyp „Formée", Turniersystem „Schweizer". Für einen lockeren Einzelspielertag: Formation „Doublette", Anmeldetyp „Supermêlée"; das System steht dann auf Rangliste.
+
+## Status und Sichtbarkeit
+
+### Status
+
+| Status | Wirkung |
+|---|---|
+| **Entwurf** | Nicht öffentlich sichtbar; ideal während der Vorbereitung. |
+| **Anmeldung offen** | Anmeldungen können eingehen, wenn die Zeit- und Platzbedingungen ebenfalls erfüllt sind. |
+| **Läuft** | Das Turnier befindet sich im Spielbetrieb. Neue Runden werden im Bereich „Turnier starten" verwaltet. |
+| **Abgeschlossen** | Das Turnier ist beendet und wird nicht mehr als kommendes Turnier geführt. |
+
+Der Status „Anmeldung offen" allein genügt nicht: Ein eingestellter Anmeldebeginn darf nicht in der Zukunft liegen und eine Meldefrist darf nicht überschritten sein.
+
+### Sichtbarkeit
+
+- **Öffentlich:** Das Turnier kann in der öffentlichen Suche erscheinen. Bei offenem Status und aktivierter Online-Anmeldung ist eine öffentliche Anmeldung möglich.
+- **Privat:** Das Turnier erscheint nicht in der öffentlichen Suche. Der Veranstalter kann über „Turnier teilen" einen geschützten Freigabe-Link erzeugen und später wieder deaktivieren.
+
+**Empfehlung:** Ein Turnier erst testen, solange es privat ist. Erst danach veröffentlichen. Ein Entwurf kann nicht geteilt werden.
+
+## Plätze, Warteliste und Anmeldezeitraum
+
+| Einstellung | Wirkung |
+|---|---|
+| **Max. Meldungen** | Obergrenze für Meldungen. Der Wert `0` bedeutet keine feste Begrenzung. Bei Formée zählt eine Anmeldung als Team; bei Einzelanmeldungen zählt die einzelne Meldung. |
+| **Warteliste ermöglichen** | Ist die Obergrenze erreicht, können neue Meldungen auf die Warteliste gelangen. Ohne Warteliste ist die Anmeldung bei voller Kapazität geschlossen. |
+| **Anmeldung möglich ab** | Startzeitpunkt der Online-Anmeldung. Vorher sehen Interessierte noch keine aktive Anmeldung. |
+| **Meldefrist** | Endzeitpunkt der Online-Anmeldung. Danach werden keine neuen Online-Meldungen angenommen. |
+| **Anmeldungen vor der Bestätigung durch den Turnierleiter prüfen** | Neue Meldungen stehen zunächst auf „Offen" und müssen in der Anmeldungsverwaltung bestätigt werden. Ohne diese Prüfung können zulässige Meldungen direkt bestätigt werden. |
+
+Alle Zeitangaben gelten am Turnierort; die Anwendung ordnet sie automatisch der passenden Zeitzone zu.
+
+**Beispiel:** 32 Startplätze, Warteliste aktiv, Anmeldebeginn 1. Mai um 08:00 Uhr und Meldefrist 14. Juni um 18:00 Uhr. Die ersten 32 zulässigen Meldungen belegen Plätze; danach können Meldungen auf die Warteliste. Storniert ein Team, prüft die Turnierleitung die Warteliste und bestätigt einen Nachrücker.
+
+## Startgeld und Tarife
+
+| Einstellung | Wirkung |
+|---|---|
+| **Startgeld** | Regulärer Betrag pro Meldung in der gewählten Währung. |
+| **Währung** | Währung des Startgelds und aller Tarife, standardmäßig EUR. |
+| **Ermäßigte Startgelder** | Beliebig viele zusätzliche Tarife mit Name und Betrag, zum Beispiel „Jugend" oder „Vereinsmitglied". |
+| **Für neue Meldungen verfügbar** | Deaktivierte Tarife bleiben für bestehende Daten erhalten, werden neuen Anmeldungen aber nicht mehr angeboten. |
+
+Die Plattform erfasst die Tarifauswahl; die tatsächliche Zahlung und Kontrolle am Turniertag bleibt Aufgabe des Veranstalters.
+
+**Beispiel:** Regulär 10 EUR, „Jugend U18" 5 EUR. Nach Ende der Jugend-Meldephase wird der Jugendtarif deaktiviert, ohne frühere Anmeldungen zu verändern.
+
+## Angaben im Anmeldeformular
+
+| Einstellung | Wirkung |
+|---|---|
+| **Lizenznummer erforderlich** | Jede Online-Meldung muss eine Lizenznummer angeben. Auch bei der Schnellaufnahme im Live-Spielbetrieb wird sie dann verlangt. |
+| **Teamname abfragen** | Ergänzt das Anmeldeformular um einen Teamnamen. Sinnvoll für Formée-Teams. |
+| **Teilnehmerliste öffentlich sichtbar** | Erlaubt die öffentliche Anzeige der Teilnehmerliste. Der Turnierersteller bestätigt dabei, für die Veröffentlichung verantwortlich zu sein und Teilnehmer entsprechend zu informieren. |
+
+Private Hinweise aus der Anmeldung bleiben ausschließlich in der geschützten [Anmeldungsverwaltung](Anmeldungen-und-Warteliste).
+
+## Kontakt, Website und Bilder
+
+| Einstellung | Verwendung |
+|---|---|
+| **Kontaktname** | Ansprechpartner auf der Turnierseite. |
+| **Kontakt-E-Mail** | Öffentliche Kontaktmöglichkeit für Fragen zum Turnier. |
+| **Kontakt-Telefon** | Zusätzliche öffentliche Kontaktmöglichkeit. |
+| **Website** | Link zu Turnier-, Vereins- oder Ausschreibungsseite. |
+| **Logo-Bildlink** | Öffentliche URL zu einem Turnier- oder Vereinslogo. |
+| **Flyer-Bildlink** | Öffentliche URL zu einem Flyer oder Veranstaltungsbild. |
+
+Für Website und Bilder nur dauerhaft erreichbare `https://`-Links verwenden. Keine privaten Dateien oder Zugangsdaten in URLs eintragen.
+
+## Berechtigungen und Zusammenarbeit
+
+Der Ersteller ist Eigentümer des Turniers und kann die zugehörigen Anmeldungen verwalten. Der Eigentümer kann weitere Bearbeiter einbinden; diese dürfen das Turnier im freigegebenen Umfang mitbetreuen.
+
+Administratoren können bei Bedarf den Eigentümer eines Turniers wechseln. Das ist beispielsweise sinnvoll, wenn die Turnierleitung wechselt. Der Eigentümerwechsel sollte erst erfolgen, nachdem geprüft wurde, dass der neue Eigentümer das richtige Benutzerkonto hat.
+
+## Prüfliste vor der Veröffentlichung
+
+- Sind Name, Datum, Startzeit und Ort korrekt?
+- Passen Formation, Anmeldetyp und Turniersystem zusammen?
+- Sind maximale Meldungen, Warteliste, Anmeldebeginn und Meldefrist bewusst gesetzt?
+- Wurden Startgeld, mögliche Tarife und Lizenzpflicht geprüft?
+- Sind Kontaktangaben und öffentliche Links wirklich für die Veröffentlichung bestimmt?
+- Ist die Teilnehmerliste nur dann öffentlich, wenn die erforderliche Information der Teilnehmer sichergestellt ist?
+- Ist der Status „Anmeldung offen" und die Sichtbarkeit „Öffentlich" erst gesetzt, wenn alles geprüft ist?
+
+Nach der Veröffentlichung regelmäßig die [Anmeldungen und Warteliste](Anmeldungen-und-Warteliste) kontrollieren. Am Turniertag erfolgt der nächste Schritt im [Live-Spielbetrieb](Live-Spielbetrieb).
