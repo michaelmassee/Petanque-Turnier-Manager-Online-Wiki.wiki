@@ -19,7 +19,7 @@
 **Community und Hilfe**
 
 [Vereine und Bouleplätze](Vereine-und-Bouleplaetze)
-[Spielerbörse](Spielerboerse)
+[Boule-Treff](Spielerboerse)
 [Datenschutz und Sicherheit](Datenschutz-und-Sicherheit)
 [Häufige Fragen](Haeufige-Fragen)
 

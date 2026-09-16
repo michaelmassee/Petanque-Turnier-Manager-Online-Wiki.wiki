@@ -1,6 +1,6 @@
 # Postbox und Benachrichtigungen
 
-Angemeldete Benutzer finden die Postbox in der Kopfleiste. Sie bündelt interne Nachrichten und Aufgabenhinweise, beispielsweise zu ausstehenden Anmeldungen oder Wartelisten. Die Postbox ist auch auf direkten Seiten für Turniere, Bouleplätze und die Spielerbörse verfügbar.
+Angemeldete Benutzer finden die Postbox in der Kopfleiste. Sie bündelt interne Nachrichten und Aufgabenhinweise, beispielsweise zu ausstehenden Anmeldungen oder Wartelisten. Die Postbox ist auch auf direkten Seiten für Turniere, Bouleplätze und den Boule-Treff verfügbar.
 
 ## Nachrichten
 

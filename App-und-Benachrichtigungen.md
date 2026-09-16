@@ -14,7 +14,7 @@ Die Sprache kann über die Sprachwahl in der Kopfzeile gewechselt werden. Verfü
 
 ## Postbox
 
-Die Postbox steht angemeldeten Benutzern in den Bereichen Turniere, Bouleplätze und Spielerbörse zur Verfügung. Sie zeigt:
+Die Postbox steht angemeldeten Benutzern in den Bereichen Turniere, Bouleplätze und Boule-Treff zur Verfügung. Sie zeigt:
 
 - direkte interne Nachrichten
 - Systemhinweise zu Turnier- und Anmeldungsstatus

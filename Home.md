@@ -8,7 +8,7 @@ Der Pétanque Turnier Manager Online ergänzt den [Pétanque-Turnier-Manager fü
 - Tête-à-tête-, Doublette-, Triplette- und Mêlée-Turniere online anmelden
 - Anmeldungen, Freigaben, Wartelisten und Teilnehmer zentral verwalten
 - Schweizer System sowie Mêlée und Supermêlée direkt im Browser durchführen
-- Vereine, Bouleplätze und Mitspieler in der Spielerbörse entdecken
+- Vereine, Bouleplätze und Mitspieler im Boule-Treff entdecken
 - Mehrsprachige Oberfläche: Deutsch, Niederländisch, Englisch, Spanisch und Französisch
 
 [Direkt zu ptmonline.org](https://ptmonline.org/)
@@ -30,7 +30,7 @@ Der Pétanque Turnier Manager Online ergänzt den [Pétanque-Turnier-Manager fü
 | [Anmeldungen und Warteliste](Anmeldungen-und-Warteliste) | Meldungen bestätigen, Wartelisten pflegen und CSV exportieren. |
 | [Live-Spielbetrieb](Live-Spielbetrieb) | Runden auslosen, Ergebnisse erfassen und Ranglisten anzeigen. |
 | [Vereine und Bouleplätze](Vereine-und-Bouleplaetze) | Spielorte und Vereine suchen, pflegen und mit Turnieren verbinden. |
-| [Spielerbörse](Spielerboerse) | Mitspieler für Turnier und Training finden. |
+| [Boule-Treff](Spielerboerse) | Mitspieler für Turnier und Training finden. |
 
 ## Alle Wiki-Seiten
 
@@ -54,6 +54,6 @@ Der Pétanque Turnier Manager Online ergänzt den [Pétanque-Turnier-Manager fü
 **Community und Hilfe**
 
 - [Vereine und Bouleplätze](Vereine-und-Bouleplaetze)
-- [Spielerbörse](Spielerboerse)
+- [Boule-Treff](Spielerboerse)
 - [Datenschutz und Sicherheit](Datenschutz-und-Sicherheit)
 - [Häufige Fragen](Haeufige-Fragen)

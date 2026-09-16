@@ -1,10 +1,10 @@
-# Spielerbörse
+# Boule-Treff
 
-Die Spielerbörse hilft dabei, Mitspieler für ein Turnier oder Training zu finden. Sie ist öffentlich durchsuchbar, trennt aber öffentliche Anzeigen von geschützten Kontakt- und Verwaltungsfunktionen.
+Der Boule-Treff hilft dabei, Mitspieler für ein Turnier oder Training zu finden. Er ist öffentlich durchsuchbar, trennt aber öffentliche Anzeigen von geschützten Kontakt- und Verwaltungsfunktionen.
 
 ## Anzeigen finden
 
-Auf der Seite „Spielerbörse" können Anzeigen nach Text, Ort, Typ und Umkreis gefiltert werden. Eine Anzeige enthält Titel, Ort, optionales Datum und die vom Ersteller freigegebene Beschreibung.
+Auf der Seite „Boule-Treff" können Anzeigen nach Text, Ort, Typ und Umkreis gefiltert werden. Eine Anzeige enthält Titel, Ort, optionales Datum und die vom Ersteller freigegebene Beschreibung.
 
 - **Turnier:** Suche nach Teammitgliedern oder einer Mitfahrgelegenheit zu einem Turnier.
 - **Training:** Suche nach Spielpartnern für einen Platz oder Termin.
