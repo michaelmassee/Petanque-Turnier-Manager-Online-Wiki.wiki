@@ -13,14 +13,23 @@ Gäste können Anzeigen lesen. Kontaktaufnahme und das Erstellen eigener Anzeige
 
 ## Eigene Anzeige erstellen
 
-Unter „Meine Anzeigen" können angemeldete Benutzer neue Anzeigen veröffentlichen, bearbeiten oder löschen. Für eine gute Anzeige sollten mindestens genannt werden:
+Für eigene Anzeigen ist ein angemeldetes Benutzerkonto erforderlich.
+
+1. Öffne den **Boule-Treff** und wähle im Menü **Meine Anzeigen**.
+2. Wähle **Neue Anzeige**.
+3. Wähle den Typ **Turnier** oder **Training**. Für eine Turnier-Anzeige ist ein Datum erforderlich; bei Training wird kein Datum abgefragt.
+4. Gib einen aussagekräftigen **Titel** und eine kurze **Beschreibung** ein.
+5. Gib den **Ort** ein und wähle den passenden Vorschlag aus der Ortsauswahl. Dadurch wird die Anzeige auf der Karte und in der Umkreissuche gefunden.
+6. Wähle **Veröffentlichen**. Die Anzeige erscheint anschließend unter **Meine Anzeigen** und im öffentlichen Boule-Treff.
+
+Für eine gute Anzeige sollten mindestens genannt werden:
 
 - ob es um Turnier oder Training geht
 - ein aussagekräftiger Titel
 - Ort und bei Bedarf das Datum
 - eine kurze Beschreibung mit Spielniveau, Formation oder gewünschtem Termin
 
-Die Ortsauswahl hilft, eine Anzeige in der Umkreissuche auffindbar zu machen. Eine Anzeige kann jederzeit bearbeitet oder vollständig gelöscht werden.
+Eine Anzeige kann unter **Meine Anzeigen** jederzeit bearbeitet oder vollständig gelöscht werden.
 
 ## Datenschutz
 
