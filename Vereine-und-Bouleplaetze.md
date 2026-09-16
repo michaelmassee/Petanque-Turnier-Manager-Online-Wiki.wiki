@@ -1,0 +1,30 @@
+# Vereine und Bouleplätze
+
+Der Bereich „Boule-Plätze / Vereine" verbindet eine Karten- und Listenansicht. Er zeigt veröffentlichte Vereine und deren veröffentlichte Spielorte und unterstützt die Suche nach einem passenden Bouleplatz.
+
+## Öffentliche Suche
+
+Besucher können Karte und Liste durchsuchen sowie nach Ort und Umkreis filtern. Ein Platz zeigt – sofern gepflegt – Name, Verein, Adresse, Platzanzahl, Ausstattung, Barrierefreiheit und weitere Hinweise. Über die Detailansicht kann der Standort in einer Karten-App geöffnet werden.
+
+Angemeldete Benutzer können veröffentlichte Plätze bewerten beziehungsweise als Favorit markieren. Öffentliche Besucher sehen nur die freigegebenen Standortinformationen.
+
+## Meine Vereine
+
+Angemeldete Benutzer finden unter „Meine Vereine" ihre eigenen Vereinsdaten und ihre gemeldeten Bouleplätze.
+
+1. Verein anlegen und die Basisdaten eintragen.
+2. Einen oder mehrere Bouleplätze hinzufügen.
+3. Adresse, Platzanzahl, Ausstattung und Barrierefreiheit sorgfältig pflegen.
+4. Änderungen speichern; neue oder geänderte öffentliche Daten werden gegebenenfalls geprüft.
+
+Für die Zusammenarbeit kann ein Verein Bearbeiter verwalten. Bearbeitungsrechte sollten nur an Personen vergeben werden, die die Vereinsdaten tatsächlich pflegen dürfen.
+
+## Bouleplatz mit einem Turnier verbinden
+
+Beim Anlegen eines eigenen Turniers kann ein veröffentlichter eigener Bouleplatz ausgewählt werden. Adresse und Koordinaten werden übernommen; das verbessert die Turniersuche, die Umkreisanzeige und die Navigation für Teilnehmer.
+
+## Prüfung und Moderation
+
+Neue Vereine, Bouleplätze, Änderungsanfragen und anonyme Platzmeldungen können vor der Veröffentlichung geprüft werden. Administratoren sehen dafür die Bereiche „Offene Vereinsanfragen", „Offene Bouleplätze" und „Gemeldete Bouleplätze (ohne Verein)".
+
+Ein Platz ist erst öffentlich, wenn sowohl der zugehörige Verein als auch der Platz veröffentlicht sind. So erscheinen keine unvollständigen oder ungeprüften Vereinszuordnungen auf der Karte.

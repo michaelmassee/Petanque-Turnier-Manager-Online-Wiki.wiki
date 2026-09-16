@@ -4,18 +4,22 @@
 [Turniere finden](Turniere-finden)
 [Online-Anmeldung](Online-Anmeldung)
 [Benutzerkonto und Profil](Benutzerkonto-und-Profil)
+[Gespeicherte Suchen und Teilen](Gespeicherte-Suchen-und-Teilen)
+[Turnier und Bouleplatz melden](Turnier-und-Bouleplatz-melden)
 
 **Für Turnierleiter**
 
 [Turnierverwaltung](Turnierverwaltung)
 [Anmeldungen und Warteliste](Anmeldungen-und-Warteliste)
 [Live-Spielbetrieb](Live-Spielbetrieb)
-[Postbox und Benachrichtigungen](Postbox-und-Benachrichtigungen)
+[App, Postbox und Benachrichtigungen](App-und-Benachrichtigungen)
 [Desktop-Integration und API](Desktop-Integration-und-API)
+[Administration und API](Administration-und-API)
 
 **Community und Hilfe**
 
-[Bouleplätze, Vereine und Spielerbörse](Community)
+[Vereine und Bouleplätze](Vereine-und-Bouleplaetze)
+[Spielerbörse](Spielerboerse)
 [Datenschutz und Sicherheit](Datenschutz-und-Sicherheit)
 [Häufige Fragen](Haeufige-Fragen)
 

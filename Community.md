@@ -1,13 +1,9 @@
-# Bouleplätze, Vereine und Spielerbörse
+# Community: Vereine, Bouleplätze und Spielerbörse
 
-Neben Turnieren bietet die Plattform öffentliche Bereiche für das Pétanque-Umfeld.
+Die Plattform verbindet den Turnierkalender mit Orten, Vereinen und Mitspielern.
 
-## Bouleplätze und Vereine
+- [Vereine und Bouleplätze](Vereine-und-Bouleplaetze): öffentliche Karte, eigene Vereins- und Platzdaten, Moderation und Verknüpfung mit Turnieren.
+- [Spielerbörse](Spielerboerse): Mitspieler für Turnier oder Training finden sowie eigene Anzeigen verwalten.
+- [Turnier und Bouleplatz melden](Turnier-und-Bouleplatz-melden): fehlende Termine und Plätze für die öffentliche Übersicht vorschlagen.
 
-Über „Bouleplätze" lassen sich Spielorte und veröffentlichte Vereine auf einer Karte entdecken. Neue Plätze oder Korrekturen können gemeldet werden. Eigene Vereinsdaten sind nach Anmeldung im Bereich „Meine Vereine" pflegbar.
-
-## Spielerbörse
-
-Die Spielerbörse hilft dabei, Mitspieler für ein Turnier zu finden oder eine Spielgelegenheit anzubieten. Öffentliche Anzeigen zeigen nur die dafür vorgesehenen Informationen. Kontakt- und Verwaltungsfunktionen bleiben für angemeldete Benutzer geschützt.
-
-Bitte veröffentliche nur Informationen, die für die jeweilige Anzeige erforderlich sind, und beachte die Hinweise zum Datenschutz.
+Bitte veröffentliche nur Informationen, die für den jeweiligen Zweck notwendig sind, und beachte die Hinweise zum [Datenschutz und Sicherheit](Datenschutz-und-Sicherheit).

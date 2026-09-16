@@ -29,7 +29,8 @@ Der Pétanque Turnier Manager Online ergänzt den [Pétanque-Turnier-Manager fü
 | [Turnierverwaltung](Turnierverwaltung) | Turniere anlegen, veröffentlichen und konfigurieren. |
 | [Anmeldungen und Warteliste](Anmeldungen-und-Warteliste) | Meldungen bestätigen, Wartelisten pflegen und CSV exportieren. |
 | [Live-Spielbetrieb](Live-Spielbetrieb) | Runden auslosen, Ergebnisse erfassen und Ranglisten anzeigen. |
-| [Bouleplätze, Vereine und Spielerbörse](Community) | Spielorte, Vereine und Mitspieler entdecken. |
+| [Vereine und Bouleplätze](Vereine-und-Bouleplaetze) | Spielorte und Vereine suchen, pflegen und mit Turnieren verbinden. |
+| [Spielerbörse](Spielerboerse) | Mitspieler für Turnier und Training finden. |
 
 ## Alle Wiki-Seiten
 
@@ -38,17 +39,21 @@ Der Pétanque Turnier Manager Online ergänzt den [Pétanque-Turnier-Manager fü
 - [Turniere finden](Turniere-finden)
 - [Online-Anmeldung](Online-Anmeldung)
 - [Benutzerkonto und Profil](Benutzerkonto-und-Profil)
+- [Gespeicherte Suchen und Turniere teilen](Gespeicherte-Suchen-und-Teilen)
+- [Turnier und Bouleplatz melden](Turnier-und-Bouleplatz-melden)
 
 **Für Turnierleiter**
 
 - [Turnierverwaltung](Turnierverwaltung)
 - [Anmeldungen und Warteliste](Anmeldungen-und-Warteliste)
 - [Live-Spielbetrieb](Live-Spielbetrieb)
-- [Postbox und Benachrichtigungen](Postbox-und-Benachrichtigungen)
+- [App, Postbox und Benachrichtigungen](App-und-Benachrichtigungen)
 - [Desktop-Integration und API](Desktop-Integration-und-API)
+- [Administration und API](Administration-und-API)
 
 **Community und Hilfe**
 
-- [Bouleplätze, Vereine und Spielerbörse](Community)
+- [Vereine und Bouleplätze](Vereine-und-Bouleplaetze)
+- [Spielerbörse](Spielerboerse)
 - [Datenschutz und Sicherheit](Datenschutz-und-Sicherheit)
 - [Häufige Fragen](Haeufige-Fragen)
