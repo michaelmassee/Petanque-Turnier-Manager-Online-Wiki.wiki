@@ -103,12 +103,28 @@ Alle Zeitangaben gelten am Turnierort; die Anwendung ordnet sie automatisch der 
 |---|---|
 | **Startgeld** | Regulärer Betrag pro Meldung in der gewählten Währung. |
 | **Währung** | Währung des Startgelds und aller Tarife, standardmäßig EUR. |
-| **Ermäßigte Startgelder** | Beliebig viele zusätzliche Tarife mit Name und Betrag, zum Beispiel „Jugend" oder „Vereinsmitglied". |
+| **Ermäßigte Startgelder** | Bis zu zehn zusätzliche Tarife mit Name und Betrag, zum Beispiel „Jugend" oder „Vereinsmitglied". |
 | **Für neue Meldungen verfügbar** | Deaktivierte Tarife bleiben für bestehende Daten erhalten, werden neuen Anmeldungen aber nicht mehr angeboten. |
 
-Die Plattform erfasst die Tarifauswahl; die tatsächliche Zahlung und Kontrolle am Turniertag bleibt Aufgabe des Veranstalters.
+Jeder zusätzliche Tarif hat diese Attribute:
+
+| Attribut | Beschreibung |
+|---|---|
+| **Tarifname** | Pflichtfeld mit der verständlichen Bezeichnung, etwa „Jugend U18", „Vereinsmitglied" oder „Schüler". Er erscheint bei der Anmeldung und in der geschützten Meldeliste. |
+| **Startgeld** | Betrag dieses Tarifs in der oben gewählten Währung. Der Betrag gilt pro Person, nicht pro Team. |
+| **Für neue Meldungen verfügbar** | Steuert, ob der Tarif bei neuen Online- und manuellen Meldungen auswählbar ist. Deaktivieren ist sinnvoll, wenn eine Ermäßigung abgelaufen ist. |
+
+Gibt es mehrere aktive Tarife, wählt jede angemeldete Person ihren Tarif selbst. Bei genau einem aktiven Tarif ordnet die Anwendung ihn automatisch zu; bei keinem aktiven Tarif wird kein Startgeld-Tarif ausgewählt. Ein nicht mehr benötigter zusätzlicher Tarif kann über **Tarif entfernen** gelöscht werden. Bereits gespeicherte Tarifauswahlen in Anmeldungen bleiben dabei als Name- und Betragssnapshot erhalten. Die Plattform erfasst die Tarifauswahl, die tatsächliche Zahlung und Kontrolle am Turniertag bleibt Aufgabe des Veranstalters.
 
 **Beispiel:** Regulär 10 EUR, „Jugend U18" 5 EUR. Nach Ende der Jugend-Meldephase wird der Jugendtarif deaktiviert, ohne frühere Anmeldungen zu verändern.
+
+## Zusätzliche Teilnehmerfragen
+
+Unter **Zusätzliche Teilnehmerfragen** können bis zu zehn freiwillige Checkbox-Fragen angelegt werden, etwa „Vegetarisches Essen?" oder „Ich benötige einen Stellplatz." Jede Frage hat einen **Fragetext** als Pflichtfeld (2 bis 250 Zeichen). Die Nummerierung „Frage 1", „Frage 2" und so weiter dient nur der Bearbeitung; maßgeblich für Teilnehmer ist der eingegebene Fragetext.
+
+Die Fragen erscheinen bei der Online- und der manuellen Anmeldung für jeden tatsächlich gemeldeten Spieler: Hauptspieler sowie – bei Formée-Teams – Partner und Partner 2. Eine nicht angekreuzte Checkbox bedeutet keine bejahende Antwort; sie blockiert die Anmeldung nicht. Die Turnierleitung sieht bejahte Antworten mit der zugehörigen Person in der Anmeldungsverwaltung und im CSV-Export.
+
+Nicht mehr benötigte Fragen lassen sich mit **Frage entfernen** löschen. Bereits gespeicherte Antworten zu dieser Frage werden dann aus den Anmeldungen entfernt; deshalb sollte eine Frage erst nach der Auswertung gelöscht werden.
 
 ## Angaben im Anmeldeformular
 

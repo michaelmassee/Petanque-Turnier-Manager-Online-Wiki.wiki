@@ -4,7 +4,7 @@ Die Plattform trennt öffentliche Turnierinformationen von geschützten Verwaltu
 
 ## Öffentliche Daten
 
-Öffentlich sichtbar sind nur die Informationen, die für ein veröffentlichtes Turnier oder eine freigegebene Anzeige vorgesehen sind, beispielsweise Name, Termin, Ort und gegebenenfalls eine öffentliche Teilnehmerliste.
+Öffentlich sichtbar sind nur die Informationen, die für ein veröffentlichtes Turnier oder ein freigegebenes Mitspielgesuch vorgesehen sind, beispielsweise Name, Termin, Ort und gegebenenfalls eine öffentliche Teilnehmerliste.
 
 ## Geschützte Daten
 

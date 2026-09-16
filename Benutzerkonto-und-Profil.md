@@ -1,6 +1,6 @@
 # Benutzerkonto und Profil
 
-Ein Benutzerkonto wird benötigt, um eigene Turniere zu verwalten, Anmeldungen im geschützten Bereich zu bearbeiten, die Postbox zu nutzen oder eigene Vereinsdaten und Anzeigen im Boule-Treff zu pflegen.
+Ein Benutzerkonto wird benötigt, um eigene Turniere zu verwalten, Anmeldungen im geschützten Bereich zu bearbeiten, die Postbox zu nutzen oder eigene Vereinsdaten und Mitspielgesuche im Boule-Treff zu pflegen.
 
 ## Konto anlegen
 

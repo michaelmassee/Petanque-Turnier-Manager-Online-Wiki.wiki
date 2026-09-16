@@ -1,38 +1,38 @@
 # Boule-Treff
 
-Der Boule-Treff hilft dabei, Mitspieler für ein Turnier oder Training zu finden. Er ist öffentlich durchsuchbar, trennt aber öffentliche Anzeigen von geschützten Kontakt- und Verwaltungsfunktionen.
+Der Boule-Treff hilft dabei, Mitspieler für ein Turnier oder Training zu finden. Er ist öffentlich durchsuchbar, trennt aber öffentliche Mitspielgesuche von geschützten Kontakt- und Verwaltungsfunktionen.
 
-## Anzeigen finden
+## Mitspielgesuche finden
 
-Auf der Seite „Boule-Treff" können Anzeigen nach Text, Ort, Typ und Umkreis gefiltert werden. Eine Anzeige enthält Titel, Ort, optionales Datum und die vom Ersteller freigegebene Beschreibung.
+Auf der Seite „Boule-Treff" können Mitspielgesuche nach Text, Ort, Typ, Spielposition und Umkreis gefiltert werden. Ein Mitspielgesuch enthält Titel, Ort, optionales Datum und die vom Ersteller freigegebene Beschreibung.
 
 - **Turnier:** Suche nach Teammitgliedern oder einer Mitfahrgelegenheit zu einem Turnier.
 - **Training:** Suche nach Spielpartnern für einen Platz oder Termin.
 
-Gäste können Anzeigen lesen. Kontaktaufnahme und das Erstellen eigener Anzeigen setzen ein Benutzerkonto voraus.
+Gäste können Mitspielgesuche lesen. Kontaktaufnahme und das Erstellen eigener Mitspielgesuche setzen ein Benutzerkonto voraus.
 
-## Eigene Anzeige erstellen
+## Eigenes Mitspielgesuch erstellen
 
-Für eigene Anzeigen ist ein angemeldetes Benutzerkonto erforderlich.
+Für eigene Mitspielgesuche ist ein angemeldetes Benutzerkonto erforderlich.
 
-1. Öffne den **Boule-Treff** und wähle im Menü **Meine Anzeigen**.
-2. Wähle **Neue Anzeige**.
-3. Wähle den Typ **Turnier** oder **Training**. Für eine Turnier-Anzeige ist ein Datum erforderlich; bei Training wird kein Datum abgefragt.
-4. Gib einen aussagekräftigen **Titel** und eine kurze **Beschreibung** ein.
-5. Gib den **Ort** ein und wähle den passenden Vorschlag aus der Ortsauswahl. Dadurch wird die Anzeige auf der Karte und in der Umkreissuche gefunden.
-6. Wähle **Veröffentlichen**. Die Anzeige erscheint anschließend unter **Meine Anzeigen** und im öffentlichen Boule-Treff.
+1. Öffne den **Boule-Treff** und wähle im Menü **Meine Mitspielgesuche**.
+2. Wähle **Neues Mitspielgesuch**.
+3. Wähle den Typ **Turnier** oder **Training**. Für ein Turnier-Mitspielgesuch ist ein Datum erforderlich; bei Training wird kein Datum abgefragt.
+4. Gib einen aussagekräftigen **Titel**, eine kurze **Beschreibung** und bei Bedarf deine Spielposition (**Leger**, **Milieu**, **Schießer** oder **Egal**) an.
+5. Gib den **Ort** ein und wähle den passenden Vorschlag aus der Ortsauswahl. Dadurch wird das Mitspielgesuch auf der Karte und in der Umkreissuche gefunden.
+6. Wähle **Veröffentlichen**. Das Mitspielgesuch erscheint anschließend unter **Meine Mitspielgesuche** und im öffentlichen Boule-Treff.
 
-Für eine gute Anzeige sollten mindestens genannt werden:
+Für ein gutes Mitspielgesuch sollten mindestens genannt werden:
 
 - ob es um Turnier oder Training geht
 - ein aussagekräftiger Titel
 - Ort und bei Bedarf das Datum
 - eine kurze Beschreibung mit Spielniveau, Formation oder gewünschtem Termin
 
-Eine Anzeige kann unter **Meine Anzeigen** jederzeit bearbeitet oder vollständig gelöscht werden.
+Ein Mitspielgesuch kann unter **Meine Mitspielgesuche** jederzeit bearbeitet oder vollständig gelöscht werden.
 
 ## Datenschutz
 
-Öffentliche Anzeigen enthalten keine versteckten Kontodaten. Der Name des Erstellers und direkte Kontaktmöglichkeiten werden Gästen nicht offengelegt. Angemeldete Benutzer verwenden die geschützte Kontaktfunktion der Plattform.
+Öffentliche Mitspielgesuche enthalten keine versteckten Kontodaten. Der Name des Erstellers und direkte Kontaktmöglichkeiten werden Gästen nicht offengelegt. Angemeldete Benutzer verwenden die geschützte Kontaktfunktion der Plattform.
 
 Veröffentliche keine privaten Telefonnummern, E-Mail-Adressen oder Daten anderer Personen im Beschreibungstext.

@@ -2,6 +2,10 @@
 
 Einige Funktionen sind nur für Turnierleiter oder Administratoren sichtbar. Berechtigungen werden serverseitig geprüft; ein sichtbarer Menüpunkt allein verleiht keine zusätzlichen Rechte.
 
+## Admin-Dashboard
+
+Administratoren erreichen über ihr Profilmenü das **Admin Dashboard**. Es bündelt den Einstieg in Turnierverwaltung, laufenden Spielbetrieb, Anmeldungen, Benutzerverwaltung, Vereins- und Platzmoderation, API-Schlüssel, Pétanque-Aktuell-Import und die Moderation von Mitspielgesuchen. Kennzahlen markieren offene Vorgänge; die Berechtigungsprüfung erfolgt weiterhin bei jeder einzelnen Aktion.
+
 ## Turnierleiter und Bearbeiter
 
 Der Eigentümer eines Turniers verwaltet dessen Eckdaten, Anmeldungen und Spielbetrieb. Er kann weitere Bearbeiter für die Zusammenarbeit hinzufügen. Bearbeiter erhalten Zugriff auf die freigegebenen Turnieraufgaben, aber nicht auf fremde Turniere oder die Benutzerverwaltung.

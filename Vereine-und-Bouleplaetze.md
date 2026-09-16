@@ -10,14 +10,14 @@ Angemeldete Benutzer können veröffentlichte Plätze bewerten beziehungsweise a
 
 ## Meine Vereine
 
-Angemeldete Benutzer finden unter „Meine Vereine" ihre eigenen Vereinsdaten und ihre gemeldeten Bouleplätze.
+Angemeldete Benutzer finden unter „Meine Vereine" ihre eigenen Vereinsdaten und ihre gemeldeten Bouleplätze. Wer einen Verein anlegt, wird dessen Owner und kann die eigenen Vereins- und Platzdaten bearbeiten oder löschen.
 
 1. Verein anlegen und die Basisdaten eintragen.
 2. Einen oder mehrere Bouleplätze hinzufügen.
 3. Adresse, Platzanzahl, Ausstattung und Barrierefreiheit sorgfältig pflegen.
 4. Änderungen speichern; neue oder geänderte öffentliche Daten werden gegebenenfalls geprüft.
 
-Für die Zusammenarbeit kann ein Verein Bearbeiter verwalten. Bearbeitungsrechte sollten nur an Personen vergeben werden, die die Vereinsdaten tatsächlich pflegen dürfen.
+Für die Zusammenarbeit kann ein Verein Bearbeiter verwalten. Bearbeitungsrechte sollten nur an Personen vergeben werden, die die Vereinsdaten tatsächlich pflegen dürfen. Administratoren können den Owner eines Vereins bei einem Zuständigkeitswechsel ändern. Das Löschen eines Vereins entfernt auch seine zugehörigen Bouleplätze und sollte daher nur nach sorgfältiger Prüfung erfolgen.
 
 ## Bouleplatz mit einem Turnier verbinden
 
