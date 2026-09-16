@@ -1,1 +1,54 @@
-Welcome to the Petanque-Turnier-Manager-Online wiki!
+# Pétanque Turnier Manager Online
+
+Die kostenfreie Open-Source-Plattform für Pétanque-Turniere im Browser – gemacht von einem Informatiker und Bouler für Bouler.
+
+Der Pétanque Turnier Manager Online ergänzt den [Pétanque-Turnier-Manager für LibreOffice Calc](https://github.com/michaelmassee/Petanque-Turnier-Manager) um die öffentliche Turniersuche, Online-Anmeldungen und die Turnierverwaltung unterwegs. Die Anwendung funktioniert auf Handy, Tablet und PC und kann als App installiert werden.
+
+- Öffentliche Turniere finden, filtern und in der Nähe suchen
+- Tête-à-tête-, Doublette-, Triplette- und Mêlée-Turniere online anmelden
+- Anmeldungen, Freigaben, Wartelisten und Teilnehmer zentral verwalten
+- Schweizer System sowie Mêlée und Supermêlée direkt im Browser durchführen
+- Vereine, Bouleplätze und Mitspieler in der Spielerbörse entdecken
+- Mehrsprachige Oberfläche: Deutsch, Niederländisch, Englisch, Spanisch und Französisch
+
+[Direkt zu ptmonline.org](https://ptmonline.org/)
+
+## Erste Schritte
+
+1. Öffne [ptmonline.org](https://ptmonline.org/) und suche ein öffentliches Turnier.
+2. Lege für eigene Turniere ein Benutzerkonto an und bestätige die E-Mail-Adresse.
+3. Erstelle ein Turnier, öffne die Anmeldung und verwalte die eingehenden Meldungen.
+4. Installiere die Website bei Bedarf über das Browser-Menü als App.
+
+## Bereiche der Anwendung
+
+| Bereich | Beschreibung |
+|---|---|
+| [Turniere finden](Turniere-finden) | Öffentliche Turniere durchsuchen, filtern und in der Umgebung finden. |
+| [Online-Anmeldung](Online-Anmeldung) | Für ein Turnier melden, Status prüfen und Anmeldung stornieren. |
+| [Turnierverwaltung](Turnierverwaltung) | Turniere anlegen, veröffentlichen und konfigurieren. |
+| [Anmeldungen und Warteliste](Anmeldungen-und-Warteliste) | Meldungen bestätigen, Wartelisten pflegen und CSV exportieren. |
+| [Live-Spielbetrieb](Live-Spielbetrieb) | Runden auslosen, Ergebnisse erfassen und Ranglisten anzeigen. |
+| [Bouleplätze, Vereine und Spielerbörse](Community) | Spielorte, Vereine und Mitspieler entdecken. |
+
+## Alle Wiki-Seiten
+
+**Einstieg**
+
+- [Turniere finden](Turniere-finden)
+- [Online-Anmeldung](Online-Anmeldung)
+- [Benutzerkonto und Profil](Benutzerkonto-und-Profil)
+
+**Für Turnierleiter**
+
+- [Turnierverwaltung](Turnierverwaltung)
+- [Anmeldungen und Warteliste](Anmeldungen-und-Warteliste)
+- [Live-Spielbetrieb](Live-Spielbetrieb)
+- [Postbox und Benachrichtigungen](Postbox-und-Benachrichtigungen)
+- [Desktop-Integration und API](Desktop-Integration-und-API)
+
+**Community und Hilfe**
+
+- [Bouleplätze, Vereine und Spielerbörse](Community)
+- [Datenschutz und Sicherheit](Datenschutz-und-Sicherheit)
+- [Häufige Fragen](Haeufige-Fragen)
