@@ -42,7 +42,7 @@ Diese drei Einstellungen gehören zusammen:
 - **Tête:** ein Spieler pro Team. Der Anmeldetyp ist fest auf Formée gesetzt.
 - **Doublette:** zwei Spieler pro Team.
 - **Triplette:** drei Spieler pro Team.
-- **Andere:** für Sonderformate; die genaue Zusammensetzung gehört in die Beschreibung. Der Anmeldetyp ist Formée.
+- **Andere:** für Sonderformate; die genaue Zusammensetzung gehört in die Beschreibung. Anmeldetyp und Turniersystem sind frei wählbar wie bei Doublette/Triplette; bei der Anmeldung gibt es weiterhin kein Partner-Feld.
 
 ### Anmeldetyp
 
@@ -67,13 +67,13 @@ Dieser Modus kann nicht mehr geändert werden, sobald das Turnier läuft oder ab
 
 | Formation | Anmeldetyp | Turniersystem |
 |---|---|---|
-| Tête / Andere | Formée | alle zehn Turniersysteme |
-| Tête / Andere | Mêlée oder Supermêlée | **nicht möglich** |
-| Doublette / Triplette | Formée | alle zehn Turniersysteme |
-| Doublette / Triplette | Mêlée | alle zehn Turniersysteme |
-| Doublette / Triplette | Supermêlée | **nur Rangliste** |
+| Tête | Formée | alle zehn Turniersysteme |
+| Tête | Mêlée oder Supermêlée | **nicht möglich** |
+| Doublette / Triplette / Andere | Formée | alle zehn Turniersysteme |
+| Doublette / Triplette / Andere | Mêlée | alle zehn Turniersysteme |
+| Doublette / Triplette / Andere | Supermêlée | **nur Rangliste** |
 
-Die Anwendung verhindert unzulässige Kombinationen bereits im Formular: Bei Tête bzw. „Andere" ist der Anmeldetyp fest auf Formée beschränkt, und sobald Supermêlée gewählt wird, springt die Formation automatisch auf Doublette und das Turniersystem fest auf Rangliste. Ein direkter Versuch mit einer nicht erlaubten Kombination wird zusätzlich beim Speichern mit einer Fehlermeldung abgelehnt.
+Die Anwendung verhindert unzulässige Kombinationen bereits im Formular: Bei Tête ist der Anmeldetyp fest auf Formée beschränkt; bei „Andere" ist er frei wählbar. Wird bei Tête Supermêlée gewählt, springt die Formation automatisch auf Doublette und das Turniersystem fest auf Rangliste. Ein direkter Versuch mit einer nicht erlaubten Kombination wird zusätzlich beim Speichern mit einer Fehlermeldung abgelehnt.
 
 ## Status und Sichtbarkeit
 
@@ -168,6 +168,17 @@ Für Website und Bilder nur dauerhaft erreichbare `https://`-Links verwenden. Ke
 Der Ersteller ist Eigentümer des Turniers und kann die zugehörigen Anmeldungen verwalten. Der Eigentümer kann weitere Bearbeiter einbinden; diese dürfen das Turnier im freigegebenen Umfang mitbetreuen.
 
 Administratoren können bei Bedarf den Eigentümer eines Turniers wechseln. Das ist beispielsweise sinnvoll, wenn die Turnierleitung wechselt. Der Eigentümerwechsel sollte erst erfolgen, nachdem geprüft wurde, dass der neue Eigentümer das richtige Benutzerkonto hat.
+
+## Turnier duplizieren
+
+Über **Duplizieren** in der Turnierliste lässt sich ein bestehendes Turnier als Vorlage für ein neues verwenden, etwa für eine wiederkehrende Veranstaltung:
+
+- Die Kopie übernimmt alle Eckdaten (Ort, Formation, Anmeldetyp, Turniersystem, Startgeld/Tarife, Zusätzliche Teilnehmerfragen, Kontakt- und Präsentationsangaben) sowie die Bearbeitungsrechte des Originals.
+- Der Status der Kopie wird immer auf **Entwurf** zurückgesetzt, unabhängig vom Status des Originals.
+- Anmeldungen werden **nicht** mitkopiert; die Kopie startet ohne Teilnehmer und ohne Warteliste.
+- Der Name erhält den Zusatz „ Kopie #1", bei wiederholtem Duplizieren fortlaufend „ Kopie #2", „ Kopie #3" und so weiter. Wird eine bereits kopierte Kopie erneut dupliziert, zählt die Nummerierung vom ursprünglichen Namen aus weiter, statt „ Kopie #1 Kopie #1" anzuhängen.
+
+Nach dem Duplizieren empfiehlt es sich, Datum, Anmeldezeitraum und Sichtbarkeit der Kopie zu prüfen und bei Bedarf anzupassen, bevor sie veröffentlicht wird.
 
 ## Prüfliste vor der Veröffentlichung
 
