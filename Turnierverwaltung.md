@@ -63,6 +63,18 @@ Dieser Modus kann nicht mehr geändert werden, sobald das Turnier läuft oder ab
 
 **Beispiel:** Für ein offenes Doublette-Turnier mit festen Teams: Formation „Doublette", Anmeldetyp „Formée", Turniersystem „Schweizer". Für einen lockeren Einzelspielertag: Formation „Doublette", Anmeldetyp „Supermêlée"; das System steht dann auf Rangliste.
 
+### Gültige Kombinationen
+
+| Formation | Anmeldetyp | Turniersystem |
+|---|---|---|
+| Tête / Andere | Formée | alle zehn Turniersysteme |
+| Tête / Andere | Mêlée oder Supermêlée | **nicht möglich** |
+| Doublette / Triplette | Formée | alle zehn Turniersysteme |
+| Doublette / Triplette | Mêlée | alle zehn Turniersysteme |
+| Doublette / Triplette | Supermêlée | **nur Rangliste** |
+
+Die Anwendung verhindert unzulässige Kombinationen bereits im Formular: Bei Tête bzw. „Andere" ist der Anmeldetyp fest auf Formée beschränkt, und sobald Supermêlée gewählt wird, springt die Formation automatisch auf Doublette und das Turniersystem fest auf Rangliste. Ein direkter Versuch mit einer nicht erlaubten Kombination wird zusätzlich beim Speichern mit einer Fehlermeldung abgelehnt.
+
 ## Status und Sichtbarkeit
 
 ### Status
