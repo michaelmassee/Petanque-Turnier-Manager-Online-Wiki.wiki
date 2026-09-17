@@ -6,7 +6,7 @@ Im Bereich „Anmeldungen" wird zunächst ein eigenes Turnier ausgewählt. Die L
 
 | Status | Bedeutung |
 |---|---|
-| Ausstehend | Die Meldung wartet auf die Freigabe durch die Turnierleitung. |
+| Offen | Die Meldung wartet auf die Freigabe durch die Turnierleitung. |
 | Bestätigt | Der Startplatz ist bestätigt. |
 | Warteliste | Die Meldung rückt nach, sobald ein Platz frei wird. |
 | Storniert | Die Meldung nimmt nicht mehr teil. |

@@ -5,9 +5,7 @@ Der Bereich „Boule-Plätze / Vereine" verbindet eine Karten- und Listenansicht
 | Begriff | Zusammenhang und Sichtbarkeit |
 |---|---|
 | **Bouleplatz** | Ein eigenständiger, öffentlicher Spielort ohne Vereinszuordnung. Er wird über „Bouleplatz melden" vorgeschlagen und erscheint nach Veröffentlichung in Liste und Karte. |
-| **Vereins-Spielfläche** | Ein Spielort, der zu genau einem Verein gehört und in dessen Vereinsverwaltung gepflegt wird. Er bleibt als Teil des Vereins erkennbar und kann bei der Turniererstellung ausgewählt werden. |
-
-Eine Vereins-Spielfläche erscheint nur dann zusätzlich als Marker auf der öffentlichen Karte, wenn sie räumlich getrennt vom Verein liegt. Dazu wird beim Pflegen der Vereins-Spielfläche die Option „Spielfläche liegt räumlich getrennt vom Verein und auf der Karte anzeigen" aktiviert. Ohne diese Option bleibt sie dem Verein zugeordnet und wird nicht als eigener Kartenpunkt dargestellt.
+| **Vereins-Spielfläche** | Ein Spielort, der zu genau einem Verein gehört und in dessen Vereinsverwaltung gepflegt wird. Er bleibt als Teil des Vereins erkennbar, erscheint immer als eigener Marker auf der öffentlichen Karte und kann bei der Turniererstellung ausgewählt werden. |
 
 ## Öffentliche Suche
 
@@ -15,7 +13,7 @@ Besucher können Karte und Liste durchsuchen sowie nach Ort und Umkreis filtern.
 
 Angemeldete Benutzer können veröffentlichte Plätze bewerten beziehungsweise als Favorit markieren. Öffentliche Besucher sehen nur die freigegebenen Standortinformationen.
 
-Räumlich getrennte Vereins-Spielflächen sind auf der Karte durch einen grünen Marker mit 🏛-Badge und in der Ergebnisliste durch ein Vereins-Badge gekennzeichnet. Vereins-Spielflächen ohne diese Karteneinstellung erscheinen nicht als eigener Marker. So lassen sie sich klar von eigenständigen Bouleplätzen ohne Vereinszuordnung unterscheiden.
+Vereins-Spielflächen sind auf der Karte durch einen grünen Marker mit 🏛-Badge und in der Ergebnisliste durch ein Vereins-Badge gekennzeichnet. So lassen sie sich klar von eigenständigen Bouleplätzen ohne Vereinszuordnung unterscheiden. Ein Klick auf den Platznamen, die Adresse oder das Vereins-Badge zentriert und zoomt die Karte auf den passenden Marker. Ist für den Verein eine Website hinterlegt, erscheint bei seinen Spielflächen zusätzlich ein „Website"-Link neben „Anfahrt".
 
 ## Meine Vereine
 
@@ -24,8 +22,7 @@ Angemeldete Benutzer finden unter „Meine Vereine mit ihren Spielflächen" ihre
 1. Verein anlegen und die Basisdaten eintragen.
 2. Eine oder mehrere **Vereins-Spielflächen** hinzufügen.
 3. Adresse, Platzanzahl, Ausstattung und Barrierefreiheit sorgfältig pflegen.
-4. Nur bei räumlicher Trennung die Kartenoption aktivieren.
-5. Änderungen speichern; neue oder geänderte öffentliche Daten werden gegebenenfalls geprüft.
+4. Änderungen speichern; neue oder geänderte öffentliche Daten werden gegebenenfalls geprüft.
 
 Vereins- und Platzbeschreibungen werden über einen Rich-Text-Editor mit Formatierung erfasst. Im Vereinsformular kann zusätzlich zum Website-Link ein Vereinslogo-Link gepflegt werden.
 
@@ -39,6 +36,6 @@ Beim Anlegen eines eigenen Turniers kann ein veröffentlichter Bouleplatz oder e
 
 Neue Vereine, Vereins-Spielflächen, Änderungsanfragen und anonyme Bouleplatz-Meldungen können vor der Veröffentlichung geprüft werden. Administratoren sehen dafür die Bereiche „Offene Vereinsanfragen", „Offene Bouleplätze" und „Gemeldete Bouleplätze (ohne Verein)".
 
-Eine Vereins-Spielfläche ist erst öffentlich, wenn sowohl der zugehörige Verein als auch die Spielfläche veröffentlicht sind. Ein zusätzlicher Kartenmarker setzt außerdem die räumliche Trennung voraus. Ein eigenständiger Bouleplatz wird nach seiner eigenen Veröffentlichung in Karte und Liste sichtbar.
+Eine Vereins-Spielfläche ist erst öffentlich, wenn sowohl der zugehörige Verein als auch die Spielfläche veröffentlicht sind. Ein eigenständiger Bouleplatz wird nach seiner eigenen Veröffentlichung in Karte und Liste sichtbar.
 
 Sobald ein Verein einmal freigegeben wurde, bleiben spätere Bearbeitungen am Verein selbst sowie neue oder geänderte Vereins-Spielflächen dieses Vereins automatisch freigegeben, statt erneut in die Moderation zu gehen. Nur noch nicht freigegebene Vereine sowie vereinslos gemeldete Bouleplätze durchlaufen weiterhin die normale Prüfung.
