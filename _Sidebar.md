@@ -11,7 +11,7 @@
 
 [Turnierverwaltung](Turnierverwaltung)
 [Anmeldungen und Warteliste](Anmeldungen-und-Warteliste)
-[Live-Spielbetrieb](Live-Spielbetrieb)
+[Turnier starten](Turnier-starten)
 [App, Postbox und Benachrichtigungen](App-und-Benachrichtigungen)
 [Desktop-Integration und API](Desktop-Integration-und-API)
 [Administration und API](Administration-und-API)

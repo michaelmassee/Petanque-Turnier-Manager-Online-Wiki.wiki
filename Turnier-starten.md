@@ -1,6 +1,6 @@
-# Live-Spielbetrieb
+# Turnier starten
 
-Für geeignete eigene Turniere steht der Bereich „Turnier starten" zur Verfügung. Hier wird aus den bestätigten Meldungen der tatsächliche Spieltag vorbereitet: Teilnehmer werden als aktiv oder inaktiv markiert, Runden erzeugt, Ergebnisse erfasst und die Rangliste fortgeschrieben.
+Für geeignete eigene Turniere steht im Hauptmenü der Bereich „Turnier starten" zur Verfügung. Hier wird aus den bestätigten Meldungen der tatsächliche Spieltag vorbereitet: Teilnehmer werden als aktiv oder inaktiv markiert, Runden erzeugt, Ergebnisse erfasst und die Rangliste fortgeschrieben.
 
 Der Bereich unterstützt das Schweizer System sowie Mêlée und Supermêlée. Ein Turnier erscheint erst dann in dieser Auswahl, wenn es für die Online-Durchführung geeignet ist.
 

@@ -28,7 +28,7 @@ Der Pétanque Turnier Manager Online ergänzt den [Pétanque-Turnier-Manager fü
 | [Online-Anmeldung](Online-Anmeldung) | Für ein Turnier melden, Status prüfen und Anmeldung stornieren. |
 | [Turnierverwaltung](Turnierverwaltung) | Turniere anlegen, veröffentlichen und konfigurieren. |
 | [Anmeldungen und Warteliste](Anmeldungen-und-Warteliste) | Meldungen bestätigen, Wartelisten pflegen und CSV exportieren. |
-| [Live-Spielbetrieb](Live-Spielbetrieb) | Runden auslosen, Ergebnisse erfassen und Ranglisten anzeigen. |
+| [Turnier starten](Turnier-starten) | Runden auslosen, Ergebnisse erfassen und Ranglisten anzeigen. |
 | [Vereine und Bouleplätze](Vereine-und-Bouleplaetze) | Spielorte und Vereine suchen, pflegen und mit Turnieren verbinden. |
 | [Boule-Treff](Spielerboerse) | Mitspieler für Turnier und Training finden. |
 
@@ -46,7 +46,7 @@ Der Pétanque Turnier Manager Online ergänzt den [Pétanque-Turnier-Manager fü
 
 - [Turnierverwaltung](Turnierverwaltung)
 - [Anmeldungen und Warteliste](Anmeldungen-und-Warteliste)
-- [Live-Spielbetrieb](Live-Spielbetrieb)
+- [Turnier starten](Turnier-starten)
 - [App, Postbox und Benachrichtigungen](App-und-Benachrichtigungen)
 - [Desktop-Integration und API](Desktop-Integration-und-API)
 - [Administration und API](Administration-und-API)

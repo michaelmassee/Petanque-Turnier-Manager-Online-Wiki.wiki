@@ -10,7 +10,7 @@ Diese Seite beschreibt alle Einstellungen eines regulären Turniers mit Online-A
 2. Grunddaten, Spielort, Spielmodus und Anmeldebedingungen vollständig eintragen.
 3. Die Anmeldung mit einem Test prüfen; bei privaten Turnieren dazu einen Freigabe-Link erzeugen.
 4. Sobald alles stimmt, Sichtbarkeit und Status auf **Öffentlich** und **Anmeldung offen** setzen.
-5. Nach dem Anmeldeschluss den Status anpassen und die bestätigten Teilnehmer für den [Live-Spielbetrieb](Live-Spielbetrieb) vorbereiten.
+5. Nach dem Anmeldeschluss den Status anpassen und die bestätigten Teilnehmer für [Turnier starten](Turnier-starten) vorbereiten.
 
 ## Grunddaten und Ort
 
@@ -52,7 +52,7 @@ Diese drei Einstellungen gehören zusammen:
 
 ### Turniersystem
 
-Zur Auswahl stehen Formule X, Jeder gegen Jeden, K.-o., Kaskaden-KO, Liga, Maastrichter, Poule A/B, Rangliste, Schweizer und Trip-Tête. Nicht jedes System wird derzeit online durchgeführt; für den [Live-Spielbetrieb](Live-Spielbetrieb) stehen geeignete Schweizer- sowie Mêlée-/Supermêlée-Konfigurationen bereit.
+Zur Auswahl stehen Formule X, Jeder gegen Jeden, K.-o., Kaskaden-KO, Liga, Maastrichter, Poule A/B, Rangliste, Schweizer und Trip-Tête. Nicht jedes System wird derzeit online durchgeführt; für [Turnier starten](Turnier-starten) stehen geeignete Schweizer- sowie Mêlée-/Supermêlée-Konfigurationen bereit.
 
 Bei **Schweizer** lässt sich der Ranglistenmodus wählen:
 
@@ -144,7 +144,7 @@ Nicht mehr benötigte Fragen lassen sich mit **Frage entfernen** löschen. Berei
 
 | Einstellung | Wirkung |
 |---|---|
-| **Lizenznummer erforderlich** | Jede Online-Meldung muss eine Lizenznummer angeben. Auch bei der Schnellaufnahme im Live-Spielbetrieb wird sie dann verlangt. |
+| **Lizenznummer erforderlich** | Jede Online-Meldung muss eine Lizenznummer angeben. Auch bei der Schnellaufnahme unter [Turnier starten](Turnier-starten) wird sie dann verlangt. |
 | **Teamname abfragen** | Ergänzt das Anmeldeformular um einen Teamnamen. Sinnvoll für Formée-Teams. |
 | **Teilnehmerliste öffentlich sichtbar** | Erlaubt die öffentliche Anzeige der Teilnehmerliste. Der Turnierersteller bestätigt dabei, für die Veröffentlichung verantwortlich zu sein und Teilnehmer entsprechend zu informieren. |
 
@@ -179,4 +179,4 @@ Administratoren können bei Bedarf den Eigentümer eines Turniers wechseln. Das 
 - Ist die Teilnehmerliste nur dann öffentlich, wenn die erforderliche Information der Teilnehmer sichergestellt ist?
 - Ist der Status „Anmeldung offen" und die Sichtbarkeit „Öffentlich" erst gesetzt, wenn alles geprüft ist?
 
-Nach der Veröffentlichung regelmäßig die [Anmeldungen und Warteliste](Anmeldungen-und-Warteliste) kontrollieren. Am Turniertag erfolgt der nächste Schritt im [Live-Spielbetrieb](Live-Spielbetrieb).
+Nach der Veröffentlichung regelmäßig die [Anmeldungen und Warteliste](Anmeldungen-und-Warteliste) kontrollieren. Am Turniertag erfolgt der nächste Schritt unter [Turnier starten](Turnier-starten).

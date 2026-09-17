@@ -29,11 +29,11 @@ Eine als VIP markierte Meldung wird in der Verwaltungsansicht besonders gekennze
 
 Die Anmeldeliste kann als CSV exportiert werden. Zusätzlich lassen sich Teilnehmer für eigene Turniere manuell erfassen – etwa für Meldungen, die am Telefon oder am Spielort eingehen.
 
-Private Hinweise aus einer Online-Anmeldung sind nur in dieser geschützten Verwaltungsansicht sichtbar. Für den Spieltag werden bestätigte Meldungen anschließend im [Live-Spielbetrieb](Live-Spielbetrieb) als aktiv oder inaktiv geführt.
+Private Hinweise aus einer Online-Anmeldung sind nur in dieser geschützten Verwaltungsansicht sichtbar. Für den Spieltag werden bestätigte Meldungen anschließend unter [Turnier starten](Turnier-starten) als aktiv oder inaktiv geführt.
 
 ## Empfohlener Ablauf bei Warteliste
 
 1. Eine Stornierung oder Absage erfassen.
 2. Die erste geeignete Meldung auf der Warteliste prüfen.
 3. Den Status auf „Bestätigt" setzen und den Teilnehmer informieren.
-4. Vor Turnierbeginn die tatsächlich anwesenden bestätigten Teilnehmer im Live-Spielbetrieb aktiv setzen.
+4. Vor Turnierbeginn die tatsächlich anwesenden bestätigten Teilnehmer unter „Turnier starten" aktiv setzen.
