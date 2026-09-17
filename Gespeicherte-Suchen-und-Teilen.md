@@ -33,7 +33,7 @@ Eine gespeicherte Suche ist keine starre Trefferliste: Gelöschte, private, verg
 
 ## Benachrichtigung für neue Treffer
 
-Ist die Benachrichtigung aktiv, erscheint ein neuer passender Treffer in der [Postbox](Postbox-und-Benachrichtigungen). Optional kann dafür auch eine Push-Benachrichtigung im Browser aktiviert werden. Es werden nur neu veröffentlichte passende Turniere gemeldet; vorhandene Treffer lösen keine Wiederholungsbenachrichtigung aus.
+Ist die Benachrichtigung aktiv, erscheint ein neuer passender Treffer in der [Postbox](App-und-Benachrichtigungen#postbox). Optional kann dafür auch eine Push-Benachrichtigung im Browser aktiviert werden. Es werden nur neu veröffentlichte passende Turniere gemeldet; vorhandene Treffer lösen keine Wiederholungsbenachrichtigung aus.
 
 ## Turnier teilen
 

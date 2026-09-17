@@ -1,6 +1,6 @@
 # Desktop-Integration und API
 
-Der Pétanque Turnier Manager Online kann eigenständig genutzt und mit berechtigten Turnierprogrammen verbunden werden. Dafür sind API-Zugänge vorgesehen.
+Der Pétanque Turnier Manager Online kann eigenständig genutzt und mit berechtigten Turnierprogrammen verbunden werden. Dafür sind API-Zugänge vorgesehen. Das wichtigste Beispiel ist der [Pétanque-Turnier-Manager für LibreOffice Calc](https://github.com/michaelmassee/Petanque-Turnier-Manager), das Desktop-Programm, das alle Turniersysteme beherrscht (siehe [Turnier starten](Turnier-starten) für die Online-Einschränkungen). Grundsätzlich kann aber jede autorisierte Software denselben API-Zugang nutzen.
 
 ## API-Zugänge
 

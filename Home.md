@@ -53,6 +53,7 @@ Der Pétanque Turnier Manager Online ergänzt den [Pétanque-Turnier-Manager fü
 
 **Community und Hilfe**
 
+- [Community: Vereine, Plätze und Boule-Treff](Community)
 - [Vereine und Bouleplätze](Vereine-und-Bouleplaetze)
 - [Boule-Treff](Spielerboerse)
 - [Datenschutz und Sicherheit](Datenschutz-und-Sicherheit)
