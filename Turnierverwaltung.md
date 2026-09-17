@@ -19,13 +19,13 @@ Diese Seite beschreibt alle Einstellungen eines regulären Turniers mit Online-A
 | **Name** | Öffentlicher Turniername, zum Beispiel „Linden Open 2026". Er erscheint in Suche, Detailseite und Bestätigungen. |
 | **Datum** | Turniertag. Vergangene Turniere werden nicht in der öffentlichen Suche geführt. |
 | **Startzeit** | Geplante Startzeit; sie wird zusammen mit dem Ort angezeigt. |
-| **Bouleplatz** | Ein eigener veröffentlichter Bouleplatz kann ausgewählt werden. Adresse, Koordinaten und gegebenenfalls das Vereinslogo werden übernommen. |
+| **Bouleplatz / Vereins-Spielfläche** | Ein veröffentlichter Bouleplatz oder eine Vereins-Spielfläche kann ausgewählt werden. Die Auswahl kennzeichnet Vereins-Spielflächen; Adresse, Koordinaten und gegebenenfalls das Vereinslogo werden übernommen. |
 | **Ort** | Freier Standort mit Vorschlägen bei der Eingabe. Ein bestätigter Ort ermöglicht die Karten- und Umkreissuche. |
 | **Koordinaten manuell anpassen** | Nur verwenden, wenn die automatisch ermittelten Koordinaten nicht exakt sind. Breitengrad und Längengrad bestimmen den Kartenpunkt und die Entfernungssuche. |
 | **Beschreibung** | Öffentliche Informationen wie Einschreibung, Verpflegung, Spielmodus, Parken oder Zeitplan. |
 | **Interne Notizen** | Nur für die Turnierverwaltung; niemals für Informationen verwenden, die Teilnehmer sehen sollen. |
 
-**Beispiel:** Für einen Vereinsspieltag wird der vereinseigene Bouleplatz gewählt. Dadurch erscheinen Adresse und Kartenposition automatisch korrekt. In die Beschreibung kommt „Einschreibung bis 09:30 Uhr, Spielbeginn 10:00 Uhr; Verpflegung vor Ort".
+**Beispiel:** Für einen Vereinsspieltag wird die Vereins-Spielfläche gewählt. Dadurch erscheinen Adresse und Kartenposition automatisch korrekt. Die Spielfläche ist nur dann ein eigener Marker in der Platzkarte, wenn sie räumlich getrennt vom Verein gepflegt wurde. In die Beschreibung kommt „Einschreibung bis 09:30 Uhr, Spielbeginn 10:00 Uhr; Verpflegung vor Ort".
 
 ## Formation, Anmeldeart und Turniersystem
 

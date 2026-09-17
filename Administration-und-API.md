@@ -18,7 +18,7 @@ Administratoren können Benutzer suchen, anlegen und bearbeiten. Dazu gehören R
 
 ## Vereins- und Platzmoderation
 
-Die Moderation prüft Vereinsanfragen, neue oder geänderte Plätze und gemeldete Plätze ohne Vereinszuordnung. Erst nach Veröffentlichung werden diese Daten in der öffentlichen Karte und Liste sichtbar. Details stehen unter [Vereine und Bouleplätze](Vereine-und-Bouleplaetze).
+Die Moderation prüft Vereinsanfragen, neue oder geänderte Vereins-Spielflächen sowie gemeldete Bouleplätze ohne Vereinszuordnung. Ein eigenständiger Bouleplatz erscheint nach Veröffentlichung in Karte und Liste. Eine Vereins-Spielfläche ist dem Verein zugeordnet und erscheint nur bei räumlicher Trennung zusätzlich als Kartenmarker. Details stehen unter [Vereine und Bouleplätze](Vereine-und-Bouleplaetze).
 
 ## Pétanque Aktuell importieren
 
