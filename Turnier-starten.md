@@ -2,9 +2,12 @@
 
 Für geeignete eigene Turniere steht im Hauptmenü der Bereich „Turnier starten" zur Verfügung. Hier wird aus den bestätigten Meldungen der tatsächliche Spieltag vorbereitet: Teilnehmer werden als aktiv oder inaktiv markiert, Runden erzeugt, Ergebnisse erfasst und die Rangliste fortgeschrieben.
 
-Der Bereich unterstützt das Schweizer System sowie Mêlée und Supermêlée. Ein Turnier erscheint erst dann in dieser Auswahl, wenn es für die Online-Durchführung geeignet ist. Welche Formation/Anmeldetyp-Kombinationen dafür überhaupt online zulässig sind, zeigt die Tabelle „Gültige Kombinationen" in [Turnierverwaltung](Turnierverwaltung#formation-anmeldeart-und-turniersystem).
+Ein Turnier erscheint nur dann in der Auswahl dieses Bereichs, wenn eine von zwei Konstellationen aus Turniersystem und Anmeldetyp zutrifft:
 
-Alle übrigen Turniersysteme (etwa K.-o., Liga, Formule X, Poule A/B) lassen sich derzeit nicht online durchführen. Für diese Formate steht der [Pétanque-Turnier-Manager für LibreOffice Calc](https://github.com/michaelmassee/Petanque-Turnier-Manager) zur Verfügung – die Desktop-Version, die alle Turniersysteme beherrscht.
+- Turniersystem **Schweizer** mit Anmeldetyp **Formée** oder **Mêlée**, oder
+- Turniersystem **Rangliste** mit Anmeldetyp **Supermêlée** (Supermêlée verwendet immer Rangliste, siehe [Turnierverwaltung](Turnierverwaltung#formation-anmeldeart-und-turniersystem)).
+
+Alle anderen Turniersysteme (K.-o., Liga, Formule X, Poule A/B, Maastrichter, Jeder-gegen-Jeden, Kaskaden-KO und Trip-Tête) lassen sich beim Anlegen eines Turniers zwar auswählen (siehe dort die Tabelle „Gültige Kombinationen"), aber noch nicht online durch Runden führen. Für diese Formate steht der [Pétanque-Turnier-Manager für LibreOffice Calc](https://github.com/michaelmassee/Petanque-Turnier-Manager) zur Verfügung – die Desktop-Version, die alle Turniersysteme beherrscht.
 
 ## Grundprinzip: bestätigt und aktiv
 
