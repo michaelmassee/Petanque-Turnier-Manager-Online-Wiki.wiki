@@ -81,6 +81,8 @@ Der Status „Anmeldung offen" allein genügt nicht: Ein eingestellter Anmeldebe
 - **Öffentlich:** Das Turnier kann in der öffentlichen Suche erscheinen. Bei offenem Status und aktivierter Online-Anmeldung ist eine öffentliche Anmeldung möglich.
 - **Privat:** Das Turnier erscheint nicht in der öffentlichen Suche. Der Veranstalter kann über „Turnier teilen" einen geschützten Freigabe-Link erzeugen und später wieder deaktivieren.
 
+Private Turniere eignen sich zum Beispiel für interne Vereinsturniere, die nicht in der öffentlichen Suche erscheinen, sondern nur von den Personen erreichbar sein sollen, die den Freigabe-Link erhalten.
+
 **Empfehlung:** Ein Turnier erst testen, solange es privat ist. Erst danach veröffentlichen. Ein Entwurf kann nicht geteilt werden.
 
 ## Plätze, Warteliste und Anmeldezeitraum

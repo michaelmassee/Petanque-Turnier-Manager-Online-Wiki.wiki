@@ -18,7 +18,7 @@ Für eigene Mitspielgesuche ist ein angemeldetes Benutzerkonto erforderlich.
 1. Öffne den **Boule-Treff** und wähle im Menü **Meine Mitspielgesuche**.
 2. Wähle **Neues Mitspielgesuch**.
 3. Wähle den Typ **Turnier** oder **Training**. Für ein Turnier-Mitspielgesuch ist ein Datum erforderlich; bei Training wird kein Datum abgefragt.
-4. Gib einen aussagekräftigen **Titel**, eine kurze **Beschreibung** und bei Bedarf deine Spielposition (**Leger**, **Milieu**, **Schießer** oder **Egal**) an.
+4. Gib einen aussagekräftigen **Titel**, eine kurze **Beschreibung** (im Rich-Text-Editor mit Formatierungsmöglichkeiten) und bei Bedarf deine Spielposition (**Leger**, **Milieu**, **Schießer** oder **Egal**) an.
 5. Gib den **Ort** ein und wähle den passenden Vorschlag aus der Ortsauswahl. Dadurch wird das Mitspielgesuch auf der Karte und in der Umkreissuche gefunden.
 6. Wähle **Veröffentlichen**. Das Mitspielgesuch erscheint anschließend unter **Meine Mitspielgesuche** und im öffentlichen Boule-Treff.
 
