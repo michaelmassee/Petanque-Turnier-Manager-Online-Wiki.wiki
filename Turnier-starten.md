@@ -2,10 +2,10 @@
 
 Für geeignete eigene Turniere steht im Hauptmenü der Bereich „Turnier starten" zur Verfügung. Hier wird aus den bestätigten Meldungen der tatsächliche Spieltag vorbereitet: Teilnehmer werden als aktiv oder inaktiv markiert, Runden erzeugt, Ergebnisse erfasst und die Rangliste fortgeschrieben.
 
-Ein Turnier erscheint nur dann in der Auswahl dieses Bereichs, wenn eine von zwei Konstellationen aus Turniersystem und Anmeldetyp zutrifft:
+Ein Turnier erscheint nur dann in der Auswahl dieses Bereichs, wenn eine von zwei Konstellationen aus Turniersystem, Anmeldetyp und Formation zutrifft:
 
-- Turniersystem **Schweizer** mit Anmeldetyp **Formée** oder **Mêlée**, oder
-- Turniersystem **Rangliste** mit Anmeldetyp **Supermêlée** (Supermêlée verwendet immer Rangliste, siehe [Turnierverwaltung](Turnierverwaltung#formation-anmeldeart-und-turniersystem)).
+- Turniersystem **Schweizer** mit Anmeldetyp **Formée** (Formation Tête, Doublette oder Triplette) oder Anmeldetyp **Mêlée** (nur Doublette oder Triplette, feste Teams über das ganze Turnier), oder
+- Turniersystem **Rangliste** mit Anmeldetyp **Supermêlée** (nur Doublette oder Triplette; Supermêlée verwendet immer Rangliste, siehe [Turnierverwaltung](Turnierverwaltung#formation-anmeldeart-und-turniersystem)). Die Teamgröße wird dabei pro Runde automatisch an die aktive Teilnehmerzahl angepasst: Geht die Anzahl nicht glatt in 2er- bzw. 3er-Teams auf, bildet die Auslosung einzelne „Ausnahme-Spiele" mit einer abweichenden Teamgröße, damit alle aktiven Spieler eingeteilt werden.
 
 Alle anderen Turniersysteme (K.-o., Liga, Formule X, Poule A/B, Maastrichter, Jeder-gegen-Jeden, Kaskaden-KO und Trip-Tête) lassen sich beim Anlegen eines Turniers zwar auswählen (siehe dort die Tabelle „Gültige Kombinationen"), aber noch nicht online durch Runden führen. Für diese Formate steht der [Pétanque-Turnier-Manager für LibreOffice Calc](https://github.com/michaelmassee/Petanque-Turnier-Manager) zur Verfügung – die Desktop-Version, die alle Turniersysteme beherrscht.
 
@@ -83,7 +83,7 @@ Der neue Spieler wird als bestätigte Meldung angelegt und ist sofort aktiv. Er 
 
 **Beispiel:** Nach Runde 1 meldet sich Jana Müller nach. Die Ergebnisse von Runde 1 werden vollständig eingetragen. Jana wird unter „Teilnehmer" ergänzt und ist aktiv. Beim Start von Runde 2 berücksichtigt die Auslosung Jana automatisch.
 
-Bei Doublette oder Triplette sollte eine Nachmeldung als vollständige, bestätigte Team-Meldung über die Anmeldungsverwaltung vorbereitet werden. Die Schnellaufnahme im Live-Betrieb ist für einzelne Spieler ausgelegt.
+Bei Doublette oder Triplette sollte eine Nachmeldung als vollständige, bestätigte Team-Meldung über die Anmeldungsverwaltung vorbereitet werden. Die Schnellaufnahme in diesem Bereich ist für einzelne Spieler ausgelegt.
 
 ## Besonderheit Mêlée und Supermêlée
 
