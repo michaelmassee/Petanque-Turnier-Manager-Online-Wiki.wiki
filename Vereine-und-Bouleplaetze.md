@@ -1,41 +1,43 @@
 # Vereine und Bouleplätze
 
-Der Bereich „Boule-Plätze / Vereine" verbindet eine Karten- und Listenansicht. Er unterscheidet zwischen eigenständigen **Bouleplätzen** und **Vereins-Spielflächen**. Beide können für Turniere wiederverwendet werden, haben aber einen unterschiedlichen Bezug und eine unterschiedliche Kartendarstellung.
+Der Bereich „Boule-Plätze / Vereine" verbindet eine Karten- und Listenansicht. Er unterscheidet zwischen eigenständigen **Bouleplätzen** und **Organisations-Spielorten**. Beide können für Turniere wiederverwendet werden, haben aber einen unterschiedlichen Bezug und eine unterschiedliche Kartendarstellung.
 
 | Begriff | Zusammenhang und Sichtbarkeit |
 |---|---|
-| **Bouleplatz** | Ein eigenständiger, öffentlicher Spielort ohne Vereinszuordnung. Er wird über „Bouleplatz melden" vorgeschlagen und erscheint nach Veröffentlichung in Liste und Karte. |
-| **Vereins-Spielfläche** | Ein Spielort, der zu genau einem Verein gehört und in dessen Vereinsverwaltung gepflegt wird. Er bleibt als Teil des Vereins erkennbar, erscheint immer als eigener Marker auf der öffentlichen Karte und kann bei der Turniererstellung ausgewählt werden. |
+| **Bouleplatz** | Ein eigenständiger, öffentlicher Spielort ohne Zuordnung zu einer Organisation. Er wird über „Bouleplatz melden" vorgeschlagen und erscheint nach Veröffentlichung in Liste und Karte. |
+| **Organisation** | Ein **Verein** oder eine **Gruppe**, der/die bis zu zwei eigene Spielorte verwalten kann: einen Außen-Spielort (Bouleplatz) und einen Innen-Spielort (Boulehalle). Spielorte bleiben als Teil der Organisation erkennbar, erscheinen immer als eigener Marker auf der öffentlichen Karte und können bei der Turniererstellung ausgewählt werden. |
 
 ## Öffentliche Suche
 
-Besucher können Karte und Liste durchsuchen sowie nach Ort und Umkreis filtern. Ein Platz zeigt – sofern gepflegt – Name, Verein, Adresse, Platzanzahl, Ausstattung, Barrierefreiheit und weitere Hinweise. Über die Detailansicht kann der Standort in einer Karten-App geöffnet werden.
+Besucher können Karte und Liste durchsuchen sowie nach Ort und Umkreis filtern. Ein Platz zeigt – sofern gepflegt – Name, Organisation, Adresse, Platzanzahl, Ausstattung, Barrierefreiheit und weitere Hinweise. Über die Detailansicht kann der Standort in einer Karten-App geöffnet werden.
 
 Angemeldete Benutzer können veröffentlichte Plätze bewerten beziehungsweise als Favorit markieren. Öffentliche Besucher sehen nur die freigegebenen Standortinformationen.
 
-Vereins-Spielflächen sind auf der Karte durch einen grünen Marker mit 🏛-Badge und in der Ergebnisliste durch ein Vereins-Badge gekennzeichnet. So lassen sie sich klar von eigenständigen Bouleplätzen ohne Vereinszuordnung unterscheiden. Ein Klick auf den Platznamen, die Adresse oder das Vereins-Badge zentriert und zoomt die Karte auf den passenden Marker. Ist für den Verein eine Website hinterlegt, erscheint bei seinen Spielflächen zusätzlich ein „Website"-Link neben „Anfahrt".
+Organisations-Spielorte sind auf der Karte durch einen grünen Marker mit 🏛-Badge und in der Ergebnisliste durch ein Organisations-Badge gekennzeichnet. So lassen sie sich klar von eigenständigen Bouleplätzen ohne Zuordnung unterscheiden. Ein Klick auf den Platznamen, die Adresse oder das Badge zentriert und zoomt die Karte auf den passenden Marker. Ist für die Organisation eine Website hinterlegt, erscheint bei ihren Spielorten zusätzlich ein „Website"-Link neben „Anfahrt". Sind Social-Media-Links (Facebook, Instagram, X, YouTube) gepflegt, werden auch diese als Buttons angezeigt.
 
-## Meine Vereine
+## Meine Organisationen
 
-Angemeldete Benutzer finden unter „Meine Vereine mit ihren Spielflächen" ihre Vereinsdaten, zugehörige Vereins-Spielflächen sowie getrennt davon eigene gemeldete Bouleplätze. Wer einen Verein anlegt, wird dessen Owner und kann Vereinsdaten und Vereins-Spielflächen bearbeiten oder löschen.
+Angemeldete Benutzer finden unter „Meine Organisationen" ihre Vereine/Gruppen mit den zugehörigen Spielorten sowie getrennt davon eigene, unabhängige Bouleplätze. Wer eine Organisation anlegt, wird deren Owner und kann Organisationsdaten und Spielorte bearbeiten oder löschen.
 
-1. Verein anlegen und die Basisdaten eintragen.
-2. Eine oder mehrere **Vereins-Spielflächen** hinzufügen.
-3. Adresse, Platzanzahl, Ausstattung und Barrierefreiheit sorgfältig pflegen.
+1. Organisation anlegen: Typ wählen (**Verein** oder **Gruppe**) und die Basisdaten eintragen. Kontaktname und -E-Mail werden dabei automatisch mit dem eingeloggten Benutzer vorbelegt und können angepasst werden.
+2. Beim Anlegen direkt den ersten Spielort mit erfassen; danach über „Spielort hinzufügen" einen zweiten ergänzen – eine Organisation kann höchstens einen Außen- (Bouleplatz) und einen Innen-Spielort (Boulehalle) besitzen.
+3. Adresse, Platzanzahl, Ausstattungsmerkmale und Barrierefreiheit sorgfältig pflegen.
 4. Änderungen speichern; neue oder geänderte öffentliche Daten werden gegebenenfalls geprüft.
 
-Vereins- und Platzbeschreibungen werden über einen Rich-Text-Editor mit Formatierung erfasst. Im Vereinsformular kann zusätzlich zum Website-Link ein Vereinslogo-Link gepflegt werden.
+Organisations- und Spielortbeschreibungen werden über einen Rich-Text-Editor mit Formatierung erfasst. Im Organisationsformular können zusätzlich zum Website-Link ein Logo-Bildlink, Social-Media-Links (Facebook, Instagram, X, YouTube) sowie eine freie Liste von Verbänden („Mitglied bei", z. B. nationale oder internationale Sportverbände) gepflegt werden.
 
-Für die Zusammenarbeit kann ein Verein Bearbeiter verwalten. Bearbeitungsrechte sollten nur an Personen vergeben werden, die die Vereinsdaten tatsächlich pflegen dürfen. Administratoren können den Owner eines Vereins bei einem Zuständigkeitswechsel ändern. Das Löschen eines Vereins entfernt auch seine zugehörigen Vereins-Spielflächen und sollte daher nur nach sorgfältiger Prüfung erfolgen.
+Für die Spielort-Ausstattung stehen feste Merkmale zur Auswahl (Toilette, Unterstand, Vereinsheim, Beleuchtung, Parkplatz, Gastronomie, Trinkwasser, Barrierefrei) sowie ein Freitextfeld für weitere Hinweise.
+
+Für die Zusammenarbeit kann eine Organisation über „Bearbeiter" weitere registrierte Benutzer per E-Mail selbst hinzufügen und wieder entfernen. Bearbeitungsrechte sollten nur an Personen vergeben werden, die die Daten tatsächlich pflegen dürfen. Administratoren können den Owner einer Organisation bei einem Zuständigkeitswechsel ändern. Das Löschen einer Organisation entfernt nicht ihre Spielorte – diese bleiben als eigenständige Einträge erhalten und sollten danach bei Bedarf angepasst werden.
 
 ## Spielort mit einem Turnier verbinden
 
-Beim Anlegen eines eigenen Turniers kann ein veröffentlichter Bouleplatz oder eine Vereins-Spielfläche ausgewählt werden. Die Auswahlliste kennzeichnet Vereins-Spielflächen ausdrücklich. Adresse und Koordinaten werden übernommen; das verbessert Turniersuche, Umkreisanzeige und Navigation für Teilnehmer.
+Beim Anlegen eines eigenen Turniers kann ein veröffentlichter Bouleplatz oder ein Organisations-Spielort ausgewählt werden. Die Auswahlliste kennzeichnet Organisations-Spielorte ausdrücklich. Adresse und Koordinaten werden übernommen; das verbessert Turniersuche, Umkreisanzeige und Navigation für Teilnehmer.
 
 ## Prüfung und Moderation
 
-Neue Vereine, Vereins-Spielflächen, Änderungsanfragen und anonyme Bouleplatz-Meldungen können vor der Veröffentlichung geprüft werden. Administratoren sehen dafür die Bereiche „Offene Vereinsanfragen", „Offene Bouleplätze" und „Gemeldete Bouleplätze (ohne Verein)".
+Neue Organisationen, ihre Spielorte, Änderungsanfragen und anonyme Bouleplatz-Meldungen können vor der Veröffentlichung geprüft werden. Administratoren sehen dafür die Bereiche „Offene Vereinsanfragen", „Offene Bouleplätze" und „Gemeldete Bouleplätze (ohne Verein)".
 
-Eine Vereins-Spielfläche ist erst öffentlich, wenn sowohl der zugehörige Verein als auch die Spielfläche veröffentlicht sind. Ein eigenständiger Bouleplatz wird nach seiner eigenen Veröffentlichung in Karte und Liste sichtbar.
+Ein Organisations-Spielort ist erst öffentlich, wenn sowohl die zugehörige Organisation als auch der Spielort selbst veröffentlicht sind. Ein eigenständiger Bouleplatz wird nach seiner eigenen Veröffentlichung in Karte und Liste sichtbar.
 
-Sobald ein Verein einmal freigegeben wurde, bleiben spätere Bearbeitungen am Verein selbst sowie neue oder geänderte Vereins-Spielflächen dieses Vereins automatisch freigegeben, statt erneut in die Moderation zu gehen. Nur noch nicht freigegebene Vereine sowie vereinslos gemeldete Bouleplätze durchlaufen weiterhin die normale Prüfung.
+Sobald eine Organisation einmal freigegeben wurde, bleiben spätere Bearbeitungen an ihr selbst sowie neue oder geänderte eigene Spielorte automatisch freigegeben, statt erneut in die Moderation zu gehen. Nur noch nicht freigegebene Organisationen sowie vereinslos gemeldete Bouleplätze durchlaufen weiterhin die normale Prüfung.
