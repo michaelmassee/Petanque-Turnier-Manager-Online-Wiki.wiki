@@ -11,6 +11,8 @@ Auf der Seite „Boule-Treff" können Mitspielgesuche nach Text, Ort, Typ, Spiel
 
 Gäste können Mitspielgesuche lesen. Kontaktaufnahme und das Erstellen eigener Mitspielgesuche setzen ein Benutzerkonto voraus.
 
+Ohne Internetverbindung bleibt der Boule-Treff geöffnet und zeigt den Offline-Status. Bereits geladene Mitspielgesuche können veraltet sein; Kontaktaufnahme sowie das Erstellen, Bearbeiten und Löschen von Mitspielgesuchen sind erst nach Wiederverbindung möglich. Siehe auch [Offline-Modus](App-und-Benachrichtigungen#offline-modus).
+
 ## Eigenes Mitspielgesuch erstellen
 
 Für eigene Mitspielgesuche ist ein angemeldetes Benutzerkonto erforderlich.

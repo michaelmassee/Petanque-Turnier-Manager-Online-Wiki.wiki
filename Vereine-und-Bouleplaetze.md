@@ -13,6 +13,8 @@ Besucher können Karte und Liste durchsuchen sowie nach Ort und Umkreis filtern.
 
 Angemeldete Benutzer können veröffentlichte Plätze bewerten beziehungsweise als Favorit markieren. Öffentliche Besucher sehen nur die freigegebenen Standortinformationen.
 
+Ohne Internetverbindung bleibt der Bereich geöffnet und kennzeichnet den Offline-Modus deutlich. Bereits geladene Platz- und Vereinsdaten können angezeigt werden, sind aber möglicherweise nicht aktuell. Neue Meldungen, Bewertungen, Favoriten und Änderungen sind erst nach Wiederverbindung möglich; Details stehen unter [App, Postbox und Benachrichtigungen](App-und-Benachrichtigungen#offline-modus).
+
 Organisations-Spielorte sind auf der Karte durch einen grünen Marker mit 🏛-Badge und in der Ergebnisliste durch ein Organisations-Badge gekennzeichnet. So lassen sie sich klar von eigenständigen Bouleplätzen ohne Zuordnung unterscheiden. Ein Klick auf den Platznamen, die Adresse oder das Badge zentriert und zoomt die Karte auf den passenden Marker. Ist für die Organisation eine Website hinterlegt, erscheint bei ihren Spielorten zusätzlich ein „Website"-Link neben „Anfahrt". Sind Social-Media-Links (Facebook, Instagram, X, YouTube) gepflegt, werden auch diese als Buttons angezeigt.
 
 ## Meine Organisationen

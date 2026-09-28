@@ -6,7 +6,53 @@ PTM Online funktioniert im Browser auf Handy, Tablet und PC. Als Progressive Web
 
 Öffne PTM Online im Browser und wähle je nach Gerät „App installieren", „Zum Startbildschirm" oder die entsprechende Installationsfunktion des Browsers. Die Installation erstellt einen direkten Startpunkt; ein separater App-Store ist nicht erforderlich.
 
-Die Anwendung erkennt fehlende Netzwerkverbindung und zeigt einen Hinweis an. Für aktuelle Turnierdaten, Anmeldungen und Ergebnisse ist weiterhin eine Internetverbindung erforderlich.
+## Offline-Modus
+
+PTM Online erkennt eine fehlende Internetverbindung zentral und zeigt in jedem Bereich einen deutlichen Hinweis. Die Anwendung bleibt dabei stehen und startet nicht wiederholt neu. Der Offline-Modus ist ein **lesender Notbetrieb**, kein Ersatz für eine Internetverbindung.
+
+### Woran erkenne ich den Offline-Modus?
+
+Oben in der Anwendung erscheint der Hinweis, dass die Verbindung fehlt und angezeigte Daten veraltet sein können. Er gilt für alle Bereiche – auch für Turniere, Vereine und Bouleplätze, Boule-Treff, Verwaltung und Postbox.
+
+Falls eine Seite oder ihr Programmteil vorher noch nicht geladen wurde, kann sie offline nicht geöffnet werden. Statt einer weißen Seite oder wiederholten Neustarts zeigt PTM Online dann eine feste Meldung: Stelle die Verbindung wieder her und versuche die Seite anschließend erneut.
+
+### Was kann offline noch angezeigt werden?
+
+Der Browser kann bereits erfolgreich geladene öffentliche Inhalte lokal bereithalten. Dazu gehören insbesondere:
+
+- die Turnierliste und bereits geöffnete Turnier-Stammdaten,
+- zuvor geladene Ergebnislisten von **Boule-Plätze / Vereine**,
+- zuvor geladene Ergebnislisten aus dem **Boule-Treff**,
+- Programmteile und Bilder, die auf dem Gerät schon geladen wurden.
+
+Das ist keine Zusage, dass alle Inhalte jederzeit offline vorhanden sind: Ein neuer Filter, eine noch nie geöffnete Detailseite, eine Karte oder ein externes Bild kann weiterhin eine Verbindung benötigen. Kartenkacheln und Navigation in einer externen Karten-App stehen offline nicht verlässlich zur Verfügung.
+
+Alle Offline-Daten sind eine Momentaufnahme. Prüfe nach der Wiederverbindung insbesondere Termin, freien Plätze, Anmeldestatus und Ranglisten erneut.
+
+### Was ist offline gesperrt?
+
+Funktionen, die Daten an den Server senden, werden zentral abgefangen und bis zur Wiederverbindung nicht ausgeführt. Es gibt keine lokale Warteschlange und keine spätere automatische Übertragung. Dazu gehören insbesondere:
+
+- Konto anlegen, anmelden oder Kontodaten ändern,
+- Turniere, Anmeldungen, Spielorte, Vereine, Mitspielgesuche oder Ergebnisse anlegen, bearbeiten, bestätigen oder löschen,
+- Favoriten und Bewertungen ändern,
+- Nachrichten über die Postbox senden,
+- Turniere starten, Runden auslosen und Ergebnisse erfassen,
+- Verwaltungs-, Freigabe- und Moderationsaktionen.
+
+So bleiben Daten eindeutig: Eine offline ausgelöste Änderung wird nicht stillschweigend zwischengespeichert oder später ohne erneute Bestätigung übertragen.
+
+### So arbeitest du nach einer Unterbrechung weiter
+
+1. Lies den Offline-Hinweis und gehe davon aus, dass sichtbare Daten älter sein können.
+2. Notiere wichtige Eingaben außerhalb der App, bevor du die Seite schließt oder neu lädst. Nicht gesendete Formulare werden nicht als Entwurf gespeichert.
+3. Stelle WLAN oder mobile Daten wieder her.
+4. Warte, bis der Offline-Hinweis verschwindet. Führe die gewünschte Aktion dann erneut aus.
+5. Falls eine Liste oder Seite noch nicht aktuell aussieht, aktualisiere die Seite oder öffne den Bereich erneut.
+
+Beim Abmelden werden zwischengespeicherte API-Listen entfernt. Auf gemeinsam genutzten Geräten verhindert das, dass ein späterer Benutzer offline Daten aus der vorherigen Sitzung sieht.
+
+Für aktuelle Turnierdaten, Anmeldungen und Ergebnisse ist weiterhin eine Internetverbindung erforderlich. Nach der Wiederverbindung stehen die Online-Funktionen wieder zur Verfügung.
 
 ## Sprache
 
