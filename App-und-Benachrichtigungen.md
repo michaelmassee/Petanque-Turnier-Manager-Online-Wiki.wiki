@@ -67,7 +67,9 @@ Die Postbox steht angemeldeten Benutzern in den Bereichen Turniere, Bouleplätze
 - Aufgaben, etwa offene Anmeldungen oder eine zu prüfende Warteliste
 - Hinweise zu gespeicherten Suchen
 
-Neue Nachrichten und Aufgaben erscheinen als Zahl am Postbox-Symbol. Nachrichten können als gelesen geöffnet werden. Beim Verfassen wird ein verfügbarer Empfänger gewählt; die Nachricht ist auf eine kurze interne Mitteilung begrenzt.
+Neue Nachrichten und Aufgaben erscheinen als Zahl am Postbox-Symbol. Beim Öffnen der Postbox werden die sichtbaren Nachrichten gesammelt als gelesen markiert. Beim Verfassen wird ein verfügbarer Empfänger gewählt.
+
+Der Nachrichteneditor unterstützt einfache Formatierungen: **fett**, *kursiv*, unterstrichen und durchgestrichen, Überschriften sowie Aufzählungen und nummerierte Listen. Internetadressen werden als anklickbare Links dargestellt. Das Limit beträgt 500 sichtbare Zeichen; Formatierungsdaten zählen nicht zusätzlich als Nachrichtentext.
 
 ### Direkte Nachrichten
 
@@ -75,11 +77,11 @@ Eine direkte Nachricht wird an das ausgewählte Benutzerkonto in dessen Postbox 
 
 ### Nachricht an alle Teilnehmer eines Turniers
 
-Als Turnierersteller kannst du im Empfängerfeld einen Eintrag unter **Turnier-Broadcasts** wählen. Er trägt die Form **„Alle Teilnehmer von [Turniername] · [Datum] · [Anzahl] Anmeldungen“**. Das Datum erleichtert die Unterscheidung gleichnamiger Turniere; die Anzahl umfasst die aktuell ausstehenden und bestätigten Meldungen. Wartelisten, stornierte oder zurückgezogene Meldungen zählen nicht mit.
+Als Turnierersteller kannst du im Empfängerfeld einen Eintrag unter **Turnier-Broadcasts** wählen. Im Dropdown trägt er die Form **„Alle Teilnehmer von [Turniername] · [Datum] · [Anzahl] Anmeldungen“**. Das Datum erleichtert die Unterscheidung gleichnamiger Turniere; die Anzahl umfasst die aktuell ausstehenden und bestätigten Meldungen. Wartelisten, stornierte oder zurückgezogene Meldungen zählen nicht mit. Nach der Auswahl zeigt das Eingabefeld platzsparend nur Turniername und Datum.
 
-Nach dem Absenden erscheint der Broadcast in der Postbox der angemeldeten Teilnehmerkonten. Für verknüpfte Teilnehmerkonten wird außerdem eine Push-Benachrichtigung vorgemerkt, falls sie im Browser aktiviert wurde. Die Nachricht darf höchstens 250 Zeichen lang sein.
+Nach dem Absenden erscheint der Broadcast in der Postbox der angemeldeten Teilnehmerkonten. Für verknüpfte Teilnehmerkonten wird außerdem eine Push-Benachrichtigung vorgemerkt, falls sie im Browser aktiviert wurde. Auch Broadcasts können formatiert werden und dürfen höchstens 500 sichtbare Zeichen lang sein.
 
-Zusätzlich wird die Nachricht per E-Mail an die bei den offenen oder bestätigten Meldungen hinterlegten Spieler- und Partneradressen versendet. Gleiche E-Mail-Adressen erhalten sie nur einmal; der Organisator wird nicht erneut angeschrieben. Voraussetzung ist, dass der E-Mail-Versand für das Turnierkonto freigeschaltet ist; ohne diese Freischaltung funktionieren Postbox und Push weiterhin, es wird aber keine Broadcast-E-Mail versendet.
+Zusätzlich wird die Nachricht per E-Mail an die bei den offenen oder bestätigten Meldungen hinterlegten Spieler- und Partneradressen versendet. Formatierungen und Links werden darin lesbar übernommen; ein Klartextteil bleibt für E-Mail-Programme ohne HTML erhalten. Gleiche E-Mail-Adressen erhalten sie nur einmal; der Organisator wird nicht erneut angeschrieben. Voraussetzung ist, dass der E-Mail-Versand für das Turnierkonto freigeschaltet ist; ohne diese Freischaltung funktionieren Postbox und Push weiterhin, es wird aber keine Broadcast-E-Mail versendet.
 
 Broadcasts stehen nur dem Ersteller eines eigenen Turniers mit Online-Anmeldung zur Verfügung. Sie sind für organisatorische Hinweise gedacht, etwa eine geänderte Startzeit oder einen Wetterhinweis.
 
