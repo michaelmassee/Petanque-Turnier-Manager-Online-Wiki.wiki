@@ -37,9 +37,9 @@ Ist die Benachrichtigung aktiv, erscheint ein neuer passender Treffer in der [Po
 
 ## Turnier teilen
 
-Turnierleiter finden bei jedem veröffentlichten eigenen Turnier die Aktion „Turnier teilen".
+Turnierleiter finden bei jedem veröffentlichten eigenen Turnier die Aktion „Turnier teilen". Der dabei ausgegebene Link ist derselbe feste Link, den auch der [QR-Code für Turnieranmeldung](QR-Code-fuer-Turnieranmeldung) verwendet.
 
-- **Öffentliche Turniere:** Der normale Link zur öffentlichen Turnierseite wird geteilt oder in die Zwischenablage kopiert.
-- **Private Turniere:** Es wird ein geschützter Freigabe-Link erzeugt. Nur Personen mit diesem Link können die private Turnierseite öffnen.
+- **Öffentliche Turniere:** Der feste Link leitet auf die Anmeldeseite des öffentlichen Turniers weiter.
+- **Private Turniere:** Beim Teilen wird die Freigabe aktiviert. Der feste Link leitet mit dem geschützten Zugang auf die private Turnierseite weiter.
 
-Ein privater Freigabe-Link kann jederzeit deaktiviert werden. Danach funktioniert der bisherige Link nicht mehr. Entwürfe sind nicht teilbar.
+Ein privater Freigabe-Link kann jederzeit deaktiviert werden. Dann ist das private Turnier über Link und QR-Code nicht mehr erreichbar. Der QR-Code selbst bleibt derselbe und kann nach erneuter Freigabe wieder verwendet werden. Öffentliche Entwürfe sind nicht teilbar.

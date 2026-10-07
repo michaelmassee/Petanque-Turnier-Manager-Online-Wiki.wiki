@@ -1,6 +1,6 @@
 # Turnierverwaltung
 
-Nach der Anmeldung steht im Bereich „Turnierverwaltung" die Liste der eigenen Turniere zur Verfügung. Dort lassen sich Turniere anlegen, bearbeiten, veröffentlichen, teilen und für den Spielbetrieb vorbereiten.
+Nach der Anmeldung steht im Bereich „Turnierverwaltung" die Liste der eigenen Turniere zur Verfügung. Dort lassen sich Turniere anlegen, bearbeiten, veröffentlichen, teilen, mit einem Anmelde-QR-Code verbreiten und für den Spielbetrieb vorbereiten.
 
 Diese Seite beschreibt alle Einstellungen eines regulären Turniers mit Online-Anmeldung. Ein reiner Kalendereintrag, der über „Turnier melden" eingereicht wurde, hat bewusst weniger Einstellungen, weil er keine Anmeldungen verwaltet.
 
@@ -96,6 +96,12 @@ Der Status „Anmeldung offen" allein genügt nicht: Ein eingestellter Anmeldebe
 Private Turniere eignen sich zum Beispiel für interne Vereinsturniere, die nicht in der öffentlichen Suche erscheinen, sondern nur von den Personen erreichbar sein sollen, die den Freigabe-Link erhalten.
 
 **Empfehlung:** Ein Turnier erst testen, solange es privat ist. Erst danach veröffentlichen. Ein Entwurf kann nicht geteilt werden.
+
+## QR-Code für die Anmeldung
+
+In der Turnierliste öffnet **QR-Code** den Gestaltungsdialog für einen Anmelde-QR-Code. Er kann als PNG oder SVG heruntergeladen, als Bild geteilt oder als Link kopiert werden. Der Code verwendet einen festen Link des Turniers; Ausdrucke bleiben daher bei Designänderungen gültig. Für private Turniere aktiviert das Öffnen des QR-Codes zugleich die Freigabe für Personen mit dem Code.
+
+Die vollständige Anleitung mit Gestaltungs-, Druck- und Praxisbeispielen steht unter [QR-Code für Turnieranmeldung](QR-Code-fuer-Turnieranmeldung).
 
 ## Plätze, Warteliste und Anmeldezeitraum
 

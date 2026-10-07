@@ -1,6 +1,6 @@
 # Online-Anmeldung
 
-Die Anmeldung erfolgt über die Detailseite eines öffentlichen Turniers. Ein Benutzerkonto ist dafür nicht zwingend erforderlich; der Veranstalter kann jedoch festlegen, welche Angaben benötigt werden.
+Die Anmeldung erfolgt über die Detailseite eines öffentlichen Turniers oder über einen vom Veranstalter bereitgestellten [Anmelde-QR-Code](QR-Code-fuer-Turnieranmeldung). Ein Benutzerkonto ist dafür nicht zwingend erforderlich; der Veranstalter kann jedoch festlegen, welche Angaben benötigt werden. Private Turniere sind nur über einen aktiv freigegebenen Link bzw. QR-Code erreichbar.
 
 ## Ablauf
 

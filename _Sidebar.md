@@ -10,6 +10,7 @@
 **Für Turnierleiter**
 
 [Turnierverwaltung](Turnierverwaltung)
+[QR-Code für Turnieranmeldung](QR-Code-fuer-Turnieranmeldung)
 [Anmeldungen und Warteliste](Anmeldungen-und-Warteliste)
 [Turnier starten](Turnier-starten)
 [App, Postbox und Benachrichtigungen](App-und-Benachrichtigungen)
