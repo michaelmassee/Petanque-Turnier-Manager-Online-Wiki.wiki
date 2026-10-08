@@ -27,6 +27,7 @@ Der Pétanque Turnier Manager Online ergänzt den [Pétanque-Turnier-Manager fü
 | [Turniere finden](Turniere-finden) | Öffentliche Turniere durchsuchen, filtern und in der Umgebung finden. |
 | [Online-Anmeldung](Online-Anmeldung) | Für ein Turnier melden, Status prüfen und Anmeldung stornieren. |
 | [Turnierverwaltung](Turnierverwaltung) | Turniere anlegen, veröffentlichen und konfigurieren. |
+| [Flyer erstellen](Flyer-erstellen) | Turnierflyer mit QR-Code gestalten, lokal speichern und als PDF oder PNG herunterladen. |
 | [QR-Code für Turnieranmeldung](QR-Code-fuer-Turnieranmeldung) | Anmelde-QR-Code gestalten, testen, drucken und teilen. |
 | [Anmeldungen und Warteliste](Anmeldungen-und-Warteliste) | Meldungen bestätigen, Wartelisten pflegen und CSV exportieren. |
 | [Turnier starten](Turnier-starten) | Runden auslosen, Ergebnisse erfassen und Ranglisten anzeigen. |
@@ -46,6 +47,7 @@ Der Pétanque Turnier Manager Online ergänzt den [Pétanque-Turnier-Manager fü
 **Für Turnierleiter**
 
 - [Turnierverwaltung](Turnierverwaltung)
+- [Flyer erstellen](Flyer-erstellen)
 - [QR-Code für Turnieranmeldung](QR-Code-fuer-Turnieranmeldung)
 - [Anmeldungen und Warteliste](Anmeldungen-und-Warteliste)
 - [Turnier starten](Turnier-starten)

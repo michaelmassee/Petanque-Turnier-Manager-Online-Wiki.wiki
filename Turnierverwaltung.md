@@ -103,6 +103,12 @@ In der Turnierliste öffnet **QR-Code** den Gestaltungsdialog für einen Anmelde
 
 Die vollständige Anleitung mit Gestaltungs-, Druck- und Praxisbeispielen steht unter [QR-Code für Turnieranmeldung](QR-Code-fuer-Turnieranmeldung).
 
+## Flyer erstellen
+
+In der Turnierliste öffnet **Flyer erstellen** einen Editor für A4- oder A5-Flyer mit Turnierdaten, Logo und Anmelde-QR-Code. Es stehen mehrere Vorlagen sowie ein eigenes, ausschließlich lokales Hintergrundbild zur Verfügung. Gestaltung und Hintergrund werden automatisch nur auf dem verwendeten Gerät gespeichert; PNG und PDF entstehen im Browser und werden heruntergeladen.
+
+Die vollständige Schritt-für-Schritt-Anleitung mit Beispiel, Hintergrundbild, Transparenz und Aufbewahrung steht unter [Flyer erstellen](Flyer-erstellen).
+
 ## Plätze, Warteliste und Anmeldezeitraum
 
 | Einstellung | Wirkung |

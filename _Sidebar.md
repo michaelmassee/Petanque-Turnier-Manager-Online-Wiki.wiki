@@ -10,6 +10,7 @@
 **Für Turnierleiter**
 
 [Turnierverwaltung](Turnierverwaltung)
+[Flyer erstellen](Flyer-erstellen)
 [QR-Code für Turnieranmeldung](QR-Code-fuer-Turnieranmeldung)
 [Anmeldungen und Warteliste](Anmeldungen-und-Warteliste)
 [Turnier starten](Turnier-starten)
