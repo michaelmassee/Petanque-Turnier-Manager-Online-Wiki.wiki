@@ -5,12 +5,26 @@ Die Anmeldung erfolgt über die Detailseite eines öffentlichen Turniers oder ü
 ## Ablauf
 
 1. Turnier öffnen und „Anmelden" wählen.
-2. Die geforderten Spieler- und Kontaktdaten eintragen.
+2. Die geforderten Spieler- und Kontaktdaten eintragen. Pro Spieler stehen die Felder immer in derselben Reihenfolge: Name, darunter E-Mail in voller Breite, dann Verein und Lizenz. Beim Verein schlägt das Formular bekannte Vereine vor.
 3. Bei Doublette oder Triplette die Teammitglieder ergänzen.
 4. Hinweise des Veranstalters, Lizenzpflicht und mögliche Startgeld-Tarife beachten.
 5. Anmeldung absenden und die Bestätigungsmail aufbewahren.
 
 Je nach Einstellung des Turniers wird die Meldung sofort bestätigt, muss erst durch die Turnierleitung freigegeben werden oder landet bei ausgebuchten Startplätzen auf der Warteliste.
+
+Die Bestätigungsmail enthält den persönlichen Link zur [Live-Ansicht](Live-Ansicht), den Link zum Absagen und – falls der Veranstalter eine angelegt hat – den Einladungslink zur WhatsApp-Gruppe des Turniers.
+
+## Wann ist eine Anmeldung möglich?
+
+Das farbige Status-Badge auf der Turnierseite zeigt den aktuellen Stand, zum Beispiel „12 von 32 Plätzen frei", „Anmeldung Warteliste möglich" oder „Anmeldung nicht mehr möglich" mit dem Grund („Anmeldeschluss abgelaufen" bzw. „ausgebucht"). Ist keine Anmeldung möglich, wird der Anmelde-Button ausgeblendet.
+
+Öffnet die Anmeldung erst später, können angemeldete Benutzer auf der Turnierseite und in der Turnierliste **Erinnern** wählen („Benachrichtigen, wenn Anmeldung öffnet"). Sobald die Anmeldung freigegeben wird, erhalten sie eine Postbox- und – falls eingerichtet – Push-Nachricht. Ein erneuter Klick deaktiviert die Erinnerung.
+
+## Registrierte Spieler auswählen
+
+Angemeldete Benutzer bekommen beim Tippen von Vor- oder Nachname eines Mitspielers Vorschläge aus den registrierten Benutzern; die Vorschlagsliste erscheint unter dem Feld, in dem gerade getippt wird. Wird ein Vorschlag gewählt, übernimmt das Formular E-Mail und Lizenz und verknüpft den Mitspieler beim Speichern mit seinem Konto. Er sieht das Turnier dann auch unter **Live → Meine Turniere**.
+
+Eine freie Eingabe bleibt immer möglich, etwa für Spieler ohne Konto. Wird der Name nach der Auswahl geändert, löst das die Verknüpfung mit dem ausgewählten Konto wieder.
 
 ## Nachricht an die Turnierleitung
 
@@ -18,4 +32,6 @@ Im Anmeldeformular kann eine kurze private Nachricht an die Turnierleitung einge
 
 ## Stornieren
 
-Die Bestätigungsmail enthält einen persönlichen Link zur Stornierung. Damit kann eine Anmeldung ohne Passwort zurückgezogen werden. Bei Fragen zu Startgeld, Nachrücken oder einem bereits begonnenen Turnier bitte direkt den angegebenen Veranstalter kontaktieren.
+Die Bestätigungsmail enthält einen persönlichen Link zur Stornierung. Damit kann eine Anmeldung ohne Passwort zurückgezogen werden. Ist die Anmeldung mit dem eigenen Benutzerkonto verknüpft, steht in der Teilnehmerliste der Turnierseite neben der eigenen Meldung außerdem **Absagen**.
+
+Eine noch nicht bestätigte Anmeldung ist in der öffentlichen Teilnehmerliste nur für den Anmeldenden selbst sichtbar („Deine Anmeldung wartet noch auf die Bestätigung der Turnierleitung"). Bei Fragen zu Startgeld, Nachrücken oder einem bereits begonnenen Turnier bitte direkt den angegebenen Veranstalter kontaktieren.

@@ -1,6 +1,6 @@
 # Anmeldungen und Warteliste
 
-Im Bereich „Anmeldungen" wird zunächst ein eigenes Turnier ausgewählt. Die Liste enthält die zugehörigen Meldungen mit ihrem Status und den für die Durchführung notwendigen Angaben.
+Im Bereich „Anmeldungen" wird zunächst ein eigenes Turnier ausgewählt. Die Turnierauswahl ist durchsuchbar; mit dem Stern lassen sich häufig genutzte Turniere als Favoriten oben anheften. Die Liste enthält die zugehörigen Meldungen mit ihrem Status und den für die Durchführung notwendigen Angaben; Zeilen sind zur besseren Lesbarkeit abwechselnd hinterlegt.
 
 ## Mögliche Status
 
@@ -10,8 +10,19 @@ Im Bereich „Anmeldungen" wird zunächst ein eigenes Turnier ausgewählt. Die L
 | Bestätigt | Der Startplatz ist bestätigt. |
 | Warteliste | Die Meldung rückt nach, sobald ein Platz frei wird. |
 | Storniert | Die Meldung nimmt nicht mehr teil. |
+| Abgelehnt | Die Turnierleitung hat die Meldung abgelehnt. |
 
-Die Turnierleitung kann Meldungen bestätigen, auf die Warteliste setzen oder stornieren. Wird ein Startplatz frei, sollte die Warteliste zeitnah geprüft und der Status des nachrückenden Teams angepasst werden.
+Die Turnierleitung kann Meldungen bestätigen, auf die Warteliste setzen, stornieren oder ablehnen. Wird ein Startplatz frei, sollte die Warteliste zeitnah geprüft und der Status des nachrückenden Teams angepasst werden.
+
+## Meldungen ablehnen
+
+Offene Meldungen lassen sich direkt in der Liste mit **Ablehnen** zurückweisen – nicht nur im Freigabe-Eingang, der über die Postbox geöffnet wird. Im Dialog **Anmeldung ablehnen** kann ein **Ablehnungsgrund** angegeben werden; er ist optional und wird nur dem betroffenen Team mitgeteilt.
+
+Abgelehnte Meldungen gelten als inaktiv: Sie blockieren keinen Teamnamen, zählen nicht als Teilnehmer und haben keinen Zugang zur Live-Ansicht. Wird der Status später wieder geändert, entfallen Grund und Zeitpunkt der Ablehnung.
+
+## Filter
+
+Über der Liste stehen eine Suche (**Name oder Team suchen**) und Filter für Status, Tarif, Teilnehmerfragen, Nachrichten an die Turnierleitung und VIP (**Alle Meldungen**, **Nur VIP**, **Ohne VIP**). Alle Filter werden gemeinsam zurückgesetzt und beim Wechsel des Turniers geleert.
 
 ## Meldungen bearbeiten
 
@@ -23,11 +34,17 @@ Freiwillige Teilnehmerfragen werden für Hauptspieler und – bei Formée-Teams 
 
 Die Funktion „Alle bestätigen" ist sinnvoll, wenn keine manuelle Prüfung erforderlich ist und die offenen Meldungen bereits vollständig kontrolliert wurden. Bei Lizenzpflicht, unvollständigen Teams oder besonderen Zahlungsbedingungen sollten Meldungen einzeln geprüft werden.
 
-Eine als VIP markierte Meldung wird in der Verwaltungsansicht besonders gekennzeichnet. Diese Kennzeichnung ist eine organisatorische Hilfe und ersetzt nicht die aktive Teilnehmerprüfung vor dem Start des Turniers.
+Mit **VIP an** bzw. **VIP aus** wird eine Meldung als VIP markiert, etwa für Ehrengäste, Sponsoren oder Titelverteidiger. VIP-Meldungen tragen in der Verwaltung und in der öffentlichen Teilnehmerliste ein goldenes VIP-Badge. Die Kennzeichnung ist eine organisatorische Hilfe und ersetzt nicht die aktive Teilnehmerprüfung vor dem Start des Turniers.
+
+Bei Anmeldungen mit hinterlegter **Setzposition** berücksichtigt die Mêlée- und Supermêlée-Auslosung diese: Spieler mit gleicher Setzposition kommen nicht ins selbe Team (siehe [Turnier starten](Turnier-starten#besonderheit-mêlée)).
+
+## Nachricht an ein Team
+
+Mit **Nachricht an Team** schreibt die Turnierleitung allen Mitgliedern einer einzelnen Meldung. Die Nachricht geht per E-Mail an alle Teammitglieder und in die Postbox verknüpfter Konten; der Link zum Turnier wird mitgeschickt. Für eine Nachricht an alle Teilnehmer gibt es den [Turnier-Broadcast](App-und-Benachrichtigungen#nachricht-an-alle-teilnehmer-eines-turniers).
 
 ## Export und manuelle Meldungen
 
-Die Anmeldeliste kann als CSV exportiert werden. Zusätzlich lassen sich Teilnehmer für eigene Turniere manuell erfassen – etwa für Meldungen, die am Telefon oder am Spielort eingehen.
+Die Anmeldeliste kann als CSV exportiert werden. Zusätzlich lassen sich Teilnehmer für eigene Turniere manuell erfassen – etwa für Meldungen, die am Telefon oder am Spielort eingehen. Beim Tippen von Vor- oder Nachname schlägt das Formular registrierte Benutzer vor (siehe [Online-Anmeldung](Online-Anmeldung#registrierte-spieler-auswählen)); eine freie Eingabe bleibt jederzeit möglich.
 
 Private Hinweise aus einer Online-Anmeldung sind nur in dieser geschützten Verwaltungsansicht sichtbar. Für den Spieltag werden bestätigte Meldungen anschließend unter [Turnier starten](Turnier-starten) als aktiv oder inaktiv geführt.
 

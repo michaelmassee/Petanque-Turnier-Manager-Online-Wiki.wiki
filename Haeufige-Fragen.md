@@ -2,7 +2,7 @@
 
 ## Warum kann ich mich nicht anmelden?
 
-Prüfe, ob die Anmeldung bereits geöffnet ist, der Anmeldeschluss erreicht wurde oder das Turnier ausgebucht ist. Falls eine Warteliste aktiv und noch frei ist, kann dort eine Meldung möglich sein. Bei Unklarheiten hilft der auf der Turnierseite genannte Kontakt.
+Das farbige Status-Badge auf der Turnierseite nennt den Grund, etwa „Anmeldeschluss abgelaufen" oder „ausgebucht". Ist die Warteliste aktiv, steht dort „Anmeldung Warteliste möglich" und eine Meldung auf die Warteliste ist möglich. Öffnet die Anmeldung erst später, kannst du dich mit **Erinnern** benachrichtigen lassen. Bei Unklarheiten hilft der auf der Turnierseite genannte Kontakt.
 
 ## Warum ist ein Turnier nicht in der öffentlichen Liste?
 
@@ -14,7 +14,23 @@ Prüfe zunächst den Spam-Ordner. Falls die Mail weiterhin fehlt, wende dich mit
 
 ## Wie lösche oder ändere ich eine Anmeldung?
 
-Nutze den persönlichen Stornierungslink aus der Bestätigungsmail. Änderungen, die den Teamnamen oder Mitspieler betreffen, klärst du am besten direkt mit der Turnierleitung.
+Nutze den persönlichen Stornierungslink aus der Bestätigungsmail oder – bei einer mit deinem Konto verknüpften Anmeldung – **Absagen** in der Teilnehmerliste der Turnierseite. Änderungen, die den Teamnamen oder Mitspieler betreffen, klärst du am besten direkt mit der Turnierleitung.
+
+## Warum sehe ich in der Live-Ansicht keine Paarungen?
+
+Die Turnierleitung muss die Live-Ansicht für ihr Turnier freischalten. Ist sie nicht freigeschaltet, zeigt der Live-Link „Live-Ansicht nicht aktiviert". Details stehen unter [Live-Ansicht](Live-Ansicht).
+
+## Warum kann ich die Formation meines Turniers nicht mehr ändern?
+
+Sobald Anmeldungen oder Wartelistenplätze vorliegen, ist die Formation gesperrt, damit bestehende Teams gültig bleiben. Siehe [Turnierverwaltung](Turnierverwaltung#formation).
+
+## Warum lässt sich mein Turnier nicht online durchführen?
+
+Online ausgelost werden Schweizer, Formule X, Jeder gegen Jeden, K.-o. und Supermêlée. Andere Systeme führst du mit dem LibreOffice-Turnierdokument durch; ist es verbunden, erscheinen Spielplan und Rangliste trotzdem online. Siehe [Turnier starten](Turnier-starten).
+
+## Wie miete ich eine Bahn in einer Boulehalle?
+
+Unter **Platz mieten → Angebote ansehen** ein Angebot öffnen, im Kalender einen freien Termin wählen und die Reservierung anfragen. Der Verein bestätigt sie. Siehe [Platz mieten](Platz-mieten).
 
 ## Wie melde ich einen fehlerhaften Bouleplatz?
 

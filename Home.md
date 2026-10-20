@@ -7,8 +7,10 @@ Der Pétanque Turnier Manager Online ergänzt den [Pétanque-Turnier-Manager fü
 - Öffentliche Turniere finden, filtern und in der Nähe suchen
 - Tête-à-tête-, Doublette-, Triplette- und Mêlée-Turniere online anmelden
 - Anmeldungen, Freigaben, Wartelisten und Teilnehmer zentral verwalten
-- Schweizer System sowie Mêlée und Supermêlée direkt im Browser durchführen
+- Schweizer, Formule X, Jeder gegen Jeden und K.-o. (auch als Mêlée) sowie Supermêlée direkt im Browser durchführen
+- Live-Ansicht für Spieler mit Paarungen, Rangliste und Ergebnismeldung; Endrangliste veröffentlichen und als PDF herunterladen
 - Vereine, Bouleplätze und Mitspieler im Boule-Treff entdecken
+- Bahnen in Boulehallen und auf Vereinsplätzen stundenweise mieten
 - Mehrsprachige Oberfläche: Deutsch, Niederländisch, Englisch, Spanisch und Französisch
 
 [Direkt zu ptmonline.org](https://ptmonline.org/)
@@ -30,9 +32,11 @@ Der Pétanque Turnier Manager Online ergänzt den [Pétanque-Turnier-Manager fü
 | [Flyer erstellen](Flyer-erstellen) | Turnierflyer mit QR-Code gestalten, lokal speichern und als PDF oder PNG herunterladen. |
 | [QR-Code für Turnieranmeldung](QR-Code-fuer-Turnieranmeldung) | Anmelde-QR-Code gestalten, testen, drucken und teilen. |
 | [Anmeldungen und Warteliste](Anmeldungen-und-Warteliste) | Meldungen bestätigen, Wartelisten pflegen und CSV exportieren. |
-| [Turnier starten](Turnier-starten) | Runden auslosen, Ergebnisse erfassen und Ranglisten anzeigen. |
+| [Turnier starten](Turnier-starten) | Runden auslosen, Ergebnisse erfassen, Turnier abschließen und Endrangliste veröffentlichen. |
+| [Live-Ansicht](Live-Ansicht) | Persönliche Spieltagsansicht mit Partien, Rangliste und Ergebnismeldung. |
 | [Vereine und Bouleplätze](Vereine-und-Bouleplaetze) | Spielorte und Vereine suchen, pflegen und mit Turnieren verbinden. |
 | [Boule-Treff](Spielerboerse) | Mitspieler für Turnier und Training finden. |
+| [Platz mieten](Platz-mieten) | Bahnen stundenweise anfragen oder als Verein vermieten. |
 
 ## Alle Wiki-Seiten
 
@@ -40,6 +44,7 @@ Der Pétanque Turnier Manager Online ergänzt den [Pétanque-Turnier-Manager fü
 
 - [Turniere finden](Turniere-finden)
 - [Online-Anmeldung](Online-Anmeldung)
+- [Live-Ansicht](Live-Ansicht)
 - [Benutzerkonto und Profil](Benutzerkonto-und-Profil)
 - [Gespeicherte Suchen und Turniere teilen](Gespeicherte-Suchen-und-Teilen)
 - [Turnier und Bouleplatz melden](Turnier-und-Bouleplatz-melden)
@@ -60,5 +65,6 @@ Der Pétanque Turnier Manager Online ergänzt den [Pétanque-Turnier-Manager fü
 - [Community: Vereine, Plätze und Boule-Treff](Community)
 - [Vereine und Bouleplätze](Vereine-und-Bouleplaetze)
 - [Boule-Treff](Spielerboerse)
+- [Platz mieten](Platz-mieten)
 - [Datenschutz und Sicherheit](Datenschutz-und-Sicherheit)
 - [Häufige Fragen](Haeufige-Fragen)

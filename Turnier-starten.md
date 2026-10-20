@@ -2,12 +2,23 @@
 
 Für geeignete eigene Turniere steht im Hauptmenü der Bereich „Turnier starten" zur Verfügung. Hier wird aus den bestätigten Meldungen der tatsächliche Spieltag vorbereitet: Teilnehmer werden als aktiv oder inaktiv markiert, Runden erzeugt, Ergebnisse erfasst und die Rangliste fortgeschrieben.
 
-Ein Turnier erscheint nur dann in der Auswahl dieses Bereichs, wenn eine von zwei Konstellationen aus Turniersystem, Anmeldetyp und Formation zutrifft:
+Ein Turnier erscheint in der Auswahl dieses Bereichs, wenn sein Turniersystem online durchgeführt werden kann:
 
-- Turniersystem **Schweizer** mit Anmeldetyp **Formée** (jede Formation) oder Anmeldetyp **Mêlée** (Doublette oder Triplette, feste Teams über das ganze Turnier; bei Formation „Andere" werden die Mêlée-Teams wie bei Doublette zu zweit gebildet), oder
-- Turniersystem **Rangliste** mit Anmeldetyp **Supermêlée** (Doublette, Triplette oder „Andere" – bei „Andere" gilt dieselbe Grundteamgröße wie bei Triplette; Supermêlée verwendet immer Rangliste, siehe [Turnierverwaltung](Turnierverwaltung#formation-anmeldeart-und-turniersystem)). Die Teamgröße wird dabei pro Runde automatisch an die aktive Teilnehmerzahl angepasst: Geht die Anzahl nicht glatt in 2er- bzw. 3er-Teams auf, bildet die Auslosung einzelne „Ausnahme-Spiele" mit einer abweichenden Teamgröße, damit alle aktiven Spieler eingeteilt werden.
+| Turniersystem | Anmeldetyp | Mindestanzahl für eine Runde |
+|---|---|---|
+| **Schweizer** | Formée oder Mêlée | 6 Teams |
+| **Formule X** | Formée oder Mêlée | 4 Teams |
+| **Jeder gegen Jeden** | Formée oder Mêlée | 3 Teams |
+| **K.-o.** | Formée oder Mêlée | 2 Teams |
+| **Rangliste** | Supermêlée | 4 Spieler |
 
-Alle anderen Turniersysteme (K.-o., Liga, Formule X, Poule A/B, Maastrichter, Jeder-gegen-Jeden, Kaskaden-KO und Trip-Tête) lassen sich beim Anlegen eines Turniers zwar auswählen (siehe dort die Tabelle „Gültige Kombinationen"), aber noch nicht online durch Runden führen. Für diese Formate steht der [Pétanque-Turnier-Manager für LibreOffice Calc](https://github.com/michaelmassee/Petanque-Turnier-Manager) zur Verfügung – die Desktop-Version, die alle Turniersysteme beherrscht.
+- Bei **Mêlée** melden sich Spieler einzeln an; die Teams werden vor der ersten Runde online ausgelost und bleiben danach fest (siehe [Besonderheit Mêlée](#besonderheit-mêlée)). Die Mindestanzahl gilt dann für die ausgelosten Teams.
+- Bei **Supermêlée** werden die Teams vor jeder Runde neu gebildet. Geht die Zahl der aktiven Spieler nicht glatt in 2er- bzw. 3er-Teams auf, bildet die Auslosung einzelne „Ausnahme-Spiele" mit abweichender Teamgröße, damit alle aktiven Spieler eingeteilt werden.
+- Bei **Formule X** legt die Turnierverwaltung die **Anzahl Runden** fest, bei **K.-o.** ob ein **Spiel um Platz 3** ausgetragen wird.
+
+Die übrigen Turniersysteme (Liga, Poule A/B, Maastrichter, Kaskaden-KO und Trip-Tête) lassen sich beim Anlegen eines Turniers zwar auswählen, aber noch nicht online durch Runden führen. Der Bereich nennt solche Turniere mit dem Hinweis, dass ihr Turniertyp nicht unterstützt wird. Für diese Formate steht der [Pétanque-Turnier-Manager für LibreOffice Calc](https://github.com/michaelmassee/Petanque-Turnier-Manager) zur Verfügung; über ein verbundenes Turnierdokument erscheinen auch sie mit Spielplan und Rangliste online (siehe [Desktop-Integration und API](Desktop-Integration-und-API)).
+
+> Ist ein Turnier mit einem LibreOffice-Turnierdokument verbunden, führt das Dokument das Turnier. Online-Start, Auslosung und Ergebniseingabe sind dann in diesem Bereich gesperrt; der Bereich zeigt den Hinweis „Dieses Turnier wird nicht online durchgeführt".
 
 ## Grundprinzip: bestätigt und aktiv
 
@@ -42,11 +53,17 @@ Der Start allein erzeugt noch keine Paarungen. So bleibt Zeit für einen letzten
 
 „Erste Runde starten" erzeugt die Paarungen anhand der aktiven Teilnehmer und des eingestellten Spielsystems. Die Anwendung prüft vorher die Mindestanzahl und die für die Formation notwendige Teamaufteilung. Falls etwas fehlt, wird der Grund direkt angezeigt.
 
-Bei Schweizer-Mêlée-Turnieren müssen vor der ersten Runde zunächst die Mêlée-Teams ausgelost werden. Erst anschließend kann die Runde erzeugt werden.
+Bei Mêlée-Turnieren müssen vor der ersten Runde zunächst die Mêlée-Teams ausgelost werden. Erst anschließend kann die Runde erzeugt werden.
 
 ### 4. Ergebnisse eintragen
 
-In der offenen Runde werden die Punkte beider Teams eingetragen und anschließend gespeichert. Unentschieden sind nicht zulässig. Ein bereits gespeichertes Ergebnis kann korrigiert werden.
+In der offenen Runde werden die Punkte beider Teams eingetragen. Unentschieden sind nicht zulässig.
+
+- **Ergebnis speichern** speichert eine einzelne Partie.
+- **Alle speichern** speichert alle eingetippten Ergebnisse der Runde auf einmal. Noch nicht gespeicherte Eingaben bleiben auch beim Aktualisieren der Seite erhalten.
+- **Ergebnis ändern** korrigiert ein bereits gespeichertes Ergebnis. Vor dem Überschreiben fragt die Anwendung nach („Für diese Partie liegt bereits ein Ergebnis vor: 13:7. Möchtest du es wirklich überschreiben?"). Hat inzwischen jemand anderes ein anderes Ergebnis gespeichert, wird das Überschreiben abgelehnt und muss erneut bestätigt werden.
+
+**Von Spielern gemeldete Ergebnisse:** Ist in der [Live-Ansicht](Live-Ansicht#ergebnis-melden) die Ergebnismeldung durch Spieler freigeschaltet, erscheinen gemeldete Ergebnisse direkt in der Runde mit dem Hinweis **Ergebnis gemeldet von …**. Meldungen, die seit dem Öffnen der Seite eingegangen sind, tragen zusätzlich die Markierung **Neu**; ein Hinweis oben („Neue Ergebnismeldungen von Teams: 3") verschwindet mit **Gesehen**. Eigentümer und Bearbeiter des Turniers mit eingeschalteten Push-Benachrichtigungen erhalten außerdem eine Push-Nachricht „Ergebnis gemeldet"; ein Klick darauf öffnet direkt den Spielbetrieb des Turniers. Speichert die Turnierleitung das Ergebnis selbst, wird der Hinweis auf den meldenden Spieler entfernt.
 
 Sind alle Begegnungen einer Runde erfasst, ist sie abgeschlossen. Erst dann wird „Nächste Runde starten" freigegeben. Das verhindert, dass Paarungen der folgenden Runde auf unvollständigen Ergebnissen beruhen.
 
@@ -54,7 +71,25 @@ Sind alle Begegnungen einer Runde erfasst, ist sie abgeschlossen. Erst dann wird
 
 Vor jeder weiteren Auslosung nochmals die aktiven Teilnehmer kontrollieren. Danach „Nächste Runde starten" wählen. Die Paarungen und die Rangliste werden mit den Ergebnissen der abgeschlossenen Runden fortgeschrieben.
 
-Vergangene Runden bleiben aufklappbar. Die Rangliste kann ebenfalls aufgeklappt werden. Im Schweizer System werden – je nach Turniereinstellung – Buchholz- und Feinbuchholz-Werte angezeigt.
+Vergangene Runden bleiben aufklappbar. Die Rangliste kann ebenfalls aufgeklappt werden. Sie zeigt je nach Turniersystem die passenden Wertungsspalten, etwa Siege, Niederlagen, Punktedifferenz sowie im Schweizer System – je nach Turniereinstellung – Buchholz und Feinbuchholz.
+
+### 6. Turnier abschließen
+
+Sobald mindestens eine Runde existiert, steht direkt unter „Nächste Runde starten" die Aktion **Turnier abschließen** bereit. Danach können keine weiteren Runden gestartet werden. Fehlen in der aktuellen Runde noch Ergebnisse, ist das Abschließen trotzdem möglich; die Rückfrage weist darauf hin, dass diese Spiele nicht für die Rangliste zählen. Beim Abschließen gehen die üblichen Statusbenachrichtigungen an die Teilnehmer, anschließend öffnet sich die Rangliste mit den Funktionen zum Veröffentlichen.
+
+### 7. Endrangliste veröffentlichen
+
+Nach dem Turnierende kann die Turnierleitung im Bereich **Rangliste** die **Endrangliste veröffentlichen**:
+
+1. Rangliste prüfen.
+2. Optional **An alle bestätigten Teilnehmer senden (E-Mail, Postfach, Push)** ankreuzen.
+3. **Endrangliste veröffentlichen** wählen.
+
+Die veröffentlichte Endrangliste wird als feste Momentaufnahme gespeichert. Sie erscheint auf der Turnierseite im Reiter **Rangliste** – unabhängig davon, ob die Teilnehmerliste öffentlich ist – und zeigt Vereinslogo und PTM-Logo. Mit **PDF herunterladen** entsteht ein druckfertiges PDF direkt im Browser.
+
+Die Benachrichtigung geht als Postbox-Nachricht, Push und kurze E-Mail mit Link an alle bestätigten Teilnehmer; einen Anhang gibt es nicht. Ein zweiter Versand ist über **Endrangliste erneut veröffentlichen** möglich und muss ausdrücklich bestätigt werden. Bei privaten Turnieren setzt der Versand einen aktiven Freigabe-Link voraus, damit die Teilnehmer die Rangliste öffnen können.
+
+Wird ein abgeschlossenes Turnier wieder geöffnet, zieht die Anwendung die veröffentlichte Endrangliste zurück. Ein späterer erneuter Versand muss wieder bestätigt werden.
 
 ## Teilnehmer aktiv oder inaktiv setzen
 
@@ -85,14 +120,33 @@ Der neue Spieler wird als bestätigte Meldung angelegt und ist sofort aktiv. Er 
 
 Bei Doublette oder Triplette sollte eine Nachmeldung als vollständige, bestätigte Team-Meldung über die Anmeldungsverwaltung vorbereitet werden. Die Schnellaufnahme in diesem Bereich ist für einzelne Spieler ausgelegt.
 
-## Besonderheit Mêlée und Supermêlée
+## Besonderheit Mêlée
 
-Bei einem Schweizer-Mêlée-Turnier werden vor der ersten Runde die Mêlée-Teams per „Mêlée-Teams auslosen" gebildet. Dafür werden mindestens sechs Teams benötigt:
+Bei Mêlée-Turnieren (Schweizer, Formule X, Jeder gegen Jeden oder K.-o.) werden vor der ersten Runde die Teams per **Mêlée-Teams auslosen** gebildet. Die Mindestzahl des Turniersystems gilt für die Teams, beim Schweizer System also zum Beispiel:
 
-- Doublette: mindestens 12 aktive, bestätigte Spieler
-- Triplette: mindestens 18 aktive, bestätigte Spieler
+- Doublette: mindestens 12 aktive, bestätigte Spieler (6 Teams)
+- Triplette: mindestens 18 aktive, bestätigte Spieler (6 Teams)
 
-Erst nach der Team-Auslosung kann die erste Runde gestartet werden. Werden Teilnehmer später aktiv oder inaktiv gesetzt, sollte die Turnierleitung vor der nächsten Auslosung prüfen, ob die Teamaufteilung weiterhin sinnvoll ist.
+Die Auslosung folgt der Mêlée-Übernahme des LibreOffice-Hauptprogramms:
+
+- Gemischt werden nur aktive Spieler, die noch kein Team haben. Bereits ausgeloste Teams bleiben bestehen; neue Teams werden angehängt. Geht die Zahl nicht auf, bleiben die zuletzt angemeldeten Spieler vorerst ohne Team.
+- Spieler mit derselben Setzposition (größer 0) kommen nicht ins selbe Team; das Team erhält die niedrigste Setzposition seiner Mitglieder.
+- Die Durchführung zeigt vor Runde 1 die **Ausgelosten Mêlée-Teams** mit ihren Mitgliedern und einen Hinweis wie „6 Mêlée-Teams ausgelost, insgesamt 6 Teams. 1 aktive Spieler ohne Team."
+- **Auslosung zurücksetzen** löst alle Teams wieder auf.
+
+Verlässt ein ausgelostes Mitglied vor der ersten Runde das Feld (storniert, inaktiv gesetzt, gelöscht oder verdrängt), wird sein Team automatisch aufgelöst; die übrigen Mitglieder kommen in die nächste Auslosung. Neu hinzugefügte Spieler spielen erst mit, wenn sie per „Mêlée-Teams auslosen" einem Team zugeteilt sind.
+
+Ab der ersten Runde stehen die Teams fest. Neue Spieler werden dann keinem Team mehr zugeteilt und spielen nicht mit. Teampartner sehen ihr ausgelostes Team auch in der [Live-Ansicht](Live-Ansicht).
+
+## Besonderheit Supermêlée
+
+Bei Supermêlée wird vor jeder Runde neu ausgelost. Die Auslosung entspricht der des LibreOffice-Hauptprogramms:
+
+- Niemand spielt zweimal mit demselben Partner, und Spieler mit derselben Setzposition (größer 0) kommen nicht ins selbe Team.
+- Spieler, die sich schon in einer früheren Partie gegenüberstanden, werden möglichst getrennt; Gegnerwiederholungen werden minimiert.
+- Ausnahme-Teams mit abweichender Teamgröße werden fair auf die Spieler verteilt, die bisher am seltensten davon betroffen waren.
+
+In der Rangliste stehen alle aktiven Spieler, auch wenn sie noch keine Partie gespielt haben. Eine vollständig eingetragene Runde, in der ein aktiver Spieler nicht gespielt hat, zählt für ihn als 0:13.
 
 ## Praxisbeispiel: Schweizer System
 
@@ -108,6 +162,6 @@ Für ein Doublette-Supermêlée stehen 16 Spieler bereit. Alle werden aktiv gese
 - Stimmen die aktiven Teilnehmer mit den tatsächlich anwesenden Spielern überein?
 - Sind Nachrücker oder neue Teilnehmer ergänzt und aktive Kontrollkästchen korrekt gesetzt?
 - Erfüllt die aktive Spielerzahl die Anforderungen von System und Formation?
-- Wurde bei Schweizer Mêlée die Team-Auslosung vorgenommen?
+- Wurde bei Mêlée die Team-Auslosung vorgenommen?
 
-Die öffentliche Turnieransicht kann verwendet werden, um Ergebnisse und Ranglisten während des Turniers sichtbar zu machen.
+Während des Turniers zeigt die öffentliche Turnierseite im Reiter **Spielplan** die Runden und den aktuellen Stand; gemeldete Spieler sehen ihre Partien in der [Live-Ansicht](Live-Ansicht), sofern sie in der Turnierverwaltung freigeschaltet ist. Nach dem Turnier ersetzt die veröffentlichte Endrangliste den Spielplan auf der Turnierseite.

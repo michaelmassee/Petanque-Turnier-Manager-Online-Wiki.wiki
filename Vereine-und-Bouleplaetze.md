@@ -11,6 +11,8 @@ Der Bereich „Boule-Plätze / Vereine" verbindet eine Karten- und Listenansicht
 
 Besucher können Karte und Liste durchsuchen sowie nach Ort und Umkreis filtern. Ein Platz zeigt – sofern gepflegt – Name, Organisation, Adresse, Platzanzahl, Ausstattung, Barrierefreiheit und weitere Hinweise. Über die Detailansicht kann der Standort in einer Karten-App geöffnet werden.
 
+Mit **Teilen** erhält jeder Platz und jeder Verein einen direkten Link. Ein geteilter Platz-Link öffnet Karte und Liste gefiltert auf genau diesen Spielort; ein geteilter Vereins-Link zeigt den Verein mit allen seinen Spielorten. Der Filter lässt sich mit **Entfernen** wieder aufheben. Dieselbe Filterung nutzen die Spielort-Links auf Turnierseiten und in Mietangeboten.
+
 Angemeldete Benutzer können veröffentlichte Plätze bewerten beziehungsweise als Favorit markieren. Öffentliche Besucher sehen nur die freigegebenen Standortinformationen.
 
 Ohne Internetverbindung bleibt der Bereich geöffnet und kennzeichnet den Offline-Modus deutlich. Bereits geladene Platz- und Vereinsdaten können angezeigt werden, sind aber möglicherweise nicht aktuell. Neue Meldungen, Bewertungen, Favoriten und Änderungen sind erst nach Wiederverbindung möglich; Details stehen unter [App, Postbox und Benachrichtigungen](App-und-Benachrichtigungen#offline-modus).
@@ -19,9 +21,9 @@ Organisations-Spielorte sind auf der Karte durch einen grünen Marker mit 🏛-B
 
 ## Meine Organisationen
 
-Angemeldete Benutzer finden unter „Meine Organisationen" ihre Vereine/Gruppen mit den zugehörigen Spielorten sowie getrennt davon eigene, unabhängige Bouleplätze. Wer eine Organisation anlegt, wird deren Owner und kann Organisationsdaten und Spielorte bearbeiten oder löschen.
+Angemeldete Benutzer finden über den Menüeintrag **Meine Vereine** die Seite „Meine Organisationen" mit ihren Vereine/Gruppen mit den zugehörigen Spielorten sowie getrennt davon eigene, unabhängige Bouleplätze. Wer eine Organisation anlegt, wird deren Owner und kann Organisationsdaten und Spielorte bearbeiten oder löschen.
 
-1. Organisation anlegen: Typ wählen (**Verein** oder **Gruppe**) und die Basisdaten eintragen. Kontaktname und -E-Mail werden dabei automatisch mit dem eingeloggten Benutzer vorbelegt und können angepasst werden.
+1. Organisation anlegen: Typ wählen (**Verein** oder **Gruppe**) und die Basisdaten eintragen. Kontaktname und -E-Mail werden dabei automatisch mit dem eingeloggten Benutzer vorbelegt und können angepasst werden; da die Organisation einen Owner hat, sind sie optional.
 2. Beim Anlegen direkt den ersten Spielort mit erfassen; danach über „Spielort hinzufügen" einen zweiten ergänzen – eine Organisation kann höchstens einen Außen- (Bouleplatz) und einen Innen-Spielort (Boulehalle) besitzen.
 3. Adresse, Platzanzahl, Ausstattungsmerkmale und Barrierefreiheit sorgfältig pflegen.
 4. Änderungen speichern; neue oder geänderte öffentliche Daten werden gegebenenfalls geprüft.
@@ -34,7 +36,11 @@ Für die Zusammenarbeit kann eine Organisation über „Bearbeiter" weitere regi
 
 ## Spielort mit einem Turnier verbinden
 
-Beim Anlegen eines eigenen Turniers kann ein veröffentlichter Bouleplatz oder ein Organisations-Spielort ausgewählt werden. Die Auswahlliste kennzeichnet Organisations-Spielorte ausdrücklich. Adresse und Koordinaten werden übernommen; das verbessert Turniersuche, Umkreisanzeige und Navigation für Teilnehmer.
+Beim Anlegen eines eigenen Turniers sucht das Feld **Ort** gleichzeitig in veröffentlichten Bouleplätzen, Organisations-Spielorten (nach Verein, Name und Adresse) und in Adressen. Wird ein Spielort gewählt, übernimmt das Turnier Adresse, Koordinaten, Logo und den ausrichtenden Verein. Auch wenn nur eine Adresse eingegeben wird, die zu einem gespeicherten Spielort passt, verknüpft die Anwendung das Turnier mit diesem Spielort und bevorzugt dabei Vereins-Spielorte. Das verbessert Turniersuche, Umkreisanzeige und Navigation für Teilnehmer.
+
+## Bahnen vermieten
+
+Freigegebene Vereine mit freigegebenem Spielort können ihre Halle oder ihren Platz stundenweise vermieten. Owner und Bearbeiter des Vereins legen dazu Angebote unter **Platz mieten → Vermietung verwalten** an. Details stehen unter [Platz mieten](Platz-mieten).
 
 ## Prüfung und Moderation
 

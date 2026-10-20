@@ -89,4 +89,19 @@ Broadcasts stehen nur dem Ersteller eines eigenen Turniers mit Online-Anmeldung 
 
 In der Postbox kann die Browser-Berechtigung für Push-Benachrichtigungen angefordert werden. Die Berechtigung wird vom Browser verwaltet und kann dort jederzeit wieder entzogen werden. Wird sie abgelehnt oder unterstützt das Gerät keine Push-Nachrichten, bleibt die Postbox innerhalb der Anwendung verfügbar.
 
-Gespeicherte Suchen können neue passende Turniere zusätzlich über Postbox und Push melden. Details dazu stehen unter [Gespeicherte Suchen und Turniere teilen](Gespeicherte-Suchen-und-Teilen).
+Push-Nachrichten gibt es unter anderem für:
+
+| Anlass | Empfänger | Einschalten |
+|---|---|---|
+| Neue Postbox-Nachricht oder Turnier-Broadcast | Empfänger | Push in der Postbox aktivieren |
+| Neuer Treffer einer gespeicherten Suche | Ersteller der Suche | [Gespeicherte Suchen](Gespeicherte-Suchen-und-Teilen) |
+| Anmeldung eines Turniers öffnet | Benutzer, die **Erinnern** gewählt haben | Turnierseite oder Turnierliste, siehe [Online-Anmeldung](Online-Anmeldung#wann-ist-eine-anmeldung-möglich) |
+| Neue Runde ausgelost | gemeldete Spieler | [Live-Ansicht](Live-Ansicht#benachrichtigung-bei-neuer-runde) |
+| Ein Team hat ein Ergebnis gemeldet | Eigentümer und Bearbeiter des Turniers | Push in der Postbox aktivieren |
+| Endrangliste veröffentlicht | bestätigte Teilnehmer | wird beim Veröffentlichen von der Turnierleitung ausgelöst |
+| Neues Mitspielgesuch im Boule-Treff | Benutzer mit eingeschalteter Option | [Boule-Treff](Spielerboerse#benachrichtigung-bei-neuen-gesuchen) |
+| Antwort auf eine Platzreservierung | Mieter | [Platz mieten](Platz-mieten) |
+
+## E-Mails
+
+Transaktions-E-Mails – etwa Anmeldebestätigung, Statusänderung, Reservierungsbestätigung oder Endrangliste – enthalten die wichtigsten Aktionen als Buttons, zum Beispiel „Turnier ansehen", „Live-Ansicht öffnen", „Anfahrt planen", „Anmeldung stornieren", „WhatsApp-Gruppe öffnen" oder „Nachricht an Turnierleitung". In der Nur-Text-Fassung stehen die Links ausgeschrieben. Eine bestätigte Platzreservierung enthält zusätzlich einen Kalendereintrag (`termin.ics`).

@@ -3,6 +3,7 @@
 [Home](Home)
 [Turniere finden](Turniere-finden)
 [Online-Anmeldung](Online-Anmeldung)
+[Live-Ansicht](Live-Ansicht)
 [Benutzerkonto und Profil](Benutzerkonto-und-Profil)
 [Gespeicherte Suchen und Teilen](Gespeicherte-Suchen-und-Teilen)
 [Turnier und Bouleplatz melden](Turnier-und-Bouleplatz-melden)
@@ -23,6 +24,7 @@
 [Community: Vereine, Plätze und Boule-Treff](Community)
 [Vereine und Bouleplätze](Vereine-und-Bouleplaetze)
 [Boule-Treff](Spielerboerse)
+[Platz mieten](Platz-mieten)
 [Datenschutz und Sicherheit](Datenschutz-und-Sicherheit)
 [Häufige Fragen](Haeufige-Fragen)
 

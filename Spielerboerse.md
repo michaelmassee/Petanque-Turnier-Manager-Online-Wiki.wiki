@@ -41,6 +41,10 @@ Der Reiter ist vor allem für Spieler gedacht, denen noch ein Partner für eine 
 6. Standardmäßig ist **„Gesuch löschen, wenn das Turnier beendet ist"** aktiviert. Lass diese Option aktiv, wenn die Suche nach dem Turnier nicht mehr gebraucht wird; sie kann bei Bedarf ausgeschaltet werden.
 7. Wähle **Veröffentlichen**. Das Gesuch erscheint im Reiter **Mitspieler** dieses Turniers und gleichzeitig im öffentlichen Boule-Treff.
 
+### Benachrichtigung bei neuen Gesuchen
+
+Angemeldete Benutzer können im Reiter **Mitspieler** eines Turniers **Bei neuen Mitspielgesuchen benachrichtigen** einschalten. Sobald jemand ein neues Gesuch für dieses Turnier veröffentlicht, kommt eine Push-Benachrichtigung; dafür muss Push im Browser eingerichtet sein (siehe [Push-Benachrichtigungen](App-und-Benachrichtigungen#push-benachrichtigungen)). Die Option lässt sich dort jederzeit wieder ausschalten.
+
 Ein versehentlich falsch ausgewähltes Turnier kann im Formular über **Kein Turnier verknüpfen** wieder gelöst oder durch ein anderes Turnier ersetzt werden. Eigene Gesuche bleiben unter **Meine Mitspielgesuche** bearbeitbar und können dort jederzeit gelöscht werden.
 
 ### Antworten und Anzeigen öffnen
@@ -49,7 +53,7 @@ Angemeldete Benutzer können bei einem fremden Gesuch **Nachricht senden** wähl
 
 Ein Klick auf Titel oder Kurzangaben eines Gesuchs öffnet die vollständige Anzeige im Boule-Treff. Dort stehen Beschreibung, Entfernung (falls ein Standort verwendet wird), die verknüpfte Turnierseite und die Teilen-Funktion zur Verfügung. Der Link zum Teilen führt direkt zu genau dieser Anzeige; auch Gäste können ihn öffnen und weitergeben.
 
-Nach Beginn des Turniers wird der Reiter **Mitspieler** nicht mehr angezeigt. Die Turnierseite stellt dann – sofern verfügbar – den Spielplan in den Vordergrund. Nicht mehr passende Gesuche lassen sich weiterhin unter **Meine Mitspielgesuche** verwalten.
+Der Reiter **Mitspieler** wird nur angezeigt, solange eine Anmeldung zum Turnier noch möglich ist; bei reinen Kalendereinträgen bleibt er bis zum Turniertag sichtbar. Danach zeigt die Turnierseite an dieser Stelle – sofern verfügbar – den Spielplan und nach dem Turnier die Endrangliste. Nicht mehr passende Gesuche lassen sich weiterhin unter **Meine Mitspielgesuche** verwalten.
 
 ### Beispiel: Partner für eine Doublette finden
 

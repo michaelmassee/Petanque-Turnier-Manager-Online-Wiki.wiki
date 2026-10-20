@@ -12,4 +12,26 @@ Ein API-Zugang ist auf die Turniere seines Besitzers beschränkt. Er gewährt ke
 
 Autorisierte Programme können Turnierdaten, Anmeldungen und Ergebnisse übertragen bzw. abgleichen. Vor einer produktiven Synchronisierung sollte immer mit einem einzelnen Testturnier geprüft werden, welche Datenquelle für die jeweiligen Felder maßgeblich ist.
 
+## Verbundenes Turnierdokument ist führend
+
+Sobald ein Online-Turnier mit einem LibreOffice-Turnierdokument verbunden ist – nicht erst, wenn das Dokument das Turnier startet –, ist das Dokument die maßgebliche Quelle:
+
+- Online-Start, Auslosung und Ergebniseingabe unter [Turnier starten](Turnier-starten) sind gesperrt.
+- Formation, Schweizer Ranglistenmodus, Anzahl Runden bei Formule X und das Spiel um Platz 3 werden aus dem Dokument übernommen.
+- Die vom Dokument übertragene Rangliste gilt auch dann, wenn der Online-Start zurückgesetzt wird.
+- Die öffentliche Turnierseite zeigt den Spielplan verbundener Turniere mit Bahn, Stufe, Rangliste und Datenstand – auch für Systeme, die online nicht selbst ausgelost werden können, etwa Poule A/B, Kaskaden-KO, Maastrichter und Trip-Tête.
+- Die [Live-Ansicht](Live-Ansicht) zeigt dieselben Inhalte wie bei einem Online-Turnier, einschließlich Bahn unter „Meine Partien".
+
+Liegen bereits Anmeldungen vor, kann auch das Dokument die Formation nicht mehr ändern.
+
+Mit **Vom Turnierdokument trennen** in der Turnierverwaltung wird die Verbindung gelöst. Meldeliste, Runden und Rangliste werden danach online geführt; bisher übertragene Runden bleiben erhalten.
+
+## Ergebnismeldungen von Spielern
+
+Ist die Ergebnismeldung durch Spieler eingeschaltet, können Spieler auch bei verbundenem Dokument in der Live-Ansicht ein Ergebnis melden. Die Meldung wird als offene Meldung gespeichert – je Partie höchstens eine – und wartet auf die Entscheidung der Turnierleitung im Turnierdokument. Das Dokument ruft offene Meldungen ab und nimmt sie an oder verwirft sie. Überträgt das Dokument ein Ergebnis für die Partie oder wird die Runde gelöscht, ist die offene Meldung erledigt.
+
+## Zuordnung von Anmeldungen
+
+Das Turnierdokument kann für jede Online-Anmeldung seine lokale Meldungs-ID beim Server hinterlegen, ohne dabei Anmeldedaten zu ändern. So kennt der Server die Zuordnung auch bei importierten Anmeldungen, und das Dokument kann sie wiederherstellen, wenn eine lokale Zeile gelöscht wurde. Eine ID, die bereits einer anderen Anmeldung zugeordnet ist, bleibt dort und wird als Konflikt gemeldet.
+
 API-Schlüssel gehören nicht in öffentliche Dokumente, Screenshots, E-Mails oder Quellcode. Bei einem Verdacht auf Verlust sollte der Zugang widerrufen und neu beantragt werden.

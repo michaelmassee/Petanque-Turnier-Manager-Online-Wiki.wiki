@@ -1,6 +1,6 @@
 # Turnierverwaltung
 
-Nach der Anmeldung steht im Bereich „Turnierverwaltung" die Liste der eigenen Turniere zur Verfügung. Dort lassen sich Turniere anlegen, bearbeiten, veröffentlichen, teilen, mit einem Anmelde-QR-Code verbreiten und für den Spielbetrieb vorbereiten.
+Nach der Anmeldung steht im Bereich „Turnierverwaltung" die Liste der eigenen Turniere zur Verfügung. Jede Karte zeigt einen farbigen Status, der den tatsächlichen Anmeldestand wiedergibt (siehe [Status und Sichtbarkeit](#status-und-sichtbarkeit)). Dort lassen sich Turniere anlegen, bearbeiten, veröffentlichen, teilen, mit einem Anmelde-QR-Code verbreiten und für den Spielbetrieb vorbereiten.
 
 Diese Seite beschreibt alle Einstellungen eines regulären Turniers mit Online-Anmeldung. Ein reiner Kalendereintrag, der über „Turnier melden" eingereicht wurde, hat bewusst weniger Einstellungen, weil er keine Anmeldungen verwaltet.
 
@@ -16,16 +16,16 @@ Diese Seite beschreibt alle Einstellungen eines regulären Turniers mit Online-A
 
 | Einstellung | Bedeutung und Empfehlung |
 |---|---|
-| **Name** | Öffentlicher Turniername, zum Beispiel „Linden Open 2026". Er erscheint in Suche, Detailseite und Bestätigungen. |
+| **Name** | Öffentlicher Turniername, zum Beispiel „Linden Open 2026". Er erscheint in Suche, Detailseite und Bestätigungen und ist immer einzeilig. |
 | **Datum** | Turniertag. Vergangene Turniere werden nicht in der öffentlichen Suche geführt. |
 | **Startzeit** | Geplante Startzeit; sie wird zusammen mit dem Ort angezeigt. |
-| **Bouleplatz / Vereins-Spielfläche** | Ein veröffentlichter Bouleplatz oder eine Vereins-Spielfläche kann ausgewählt werden. Die Auswahl kennzeichnet Vereins-Spielflächen; Adresse, Koordinaten und gegebenenfalls das Vereinslogo werden übernommen. |
-| **Ort** | Freier Standort mit Vorschlägen bei der Eingabe. Ein bestätigter Ort ermöglicht die Karten- und Umkreissuche. |
+| **Ort** | Ein Suchfeld für beides: Es schlägt beim Tippen gespeicherte Bouleplätze und Vereins-Spielorte (gesucht wird nach Verein, Name und Adresse) sowie gefundene Adressen vor. Ein gewählter Spielort übernimmt Adresse, Koordinaten und gegebenenfalls das Vereinslogo. Ein bestätigter Ort ermöglicht die Karten- und Umkreissuche. |
+| **Verein** | Ausrichtender Verein. Er wird beim Wählen eines Vereins-Spielorts vorbelegt, beim Tippen aus bekannten Vereinen vorgeschlagen und – falls leer – beim Speichern aus dem verknüpften Spielort ergänzt. Auf der Turnierseite steht er zwischen Datum und Ort. |
 | **Koordinaten manuell anpassen** | Nur verwenden, wenn die automatisch ermittelten Koordinaten nicht exakt sind. Breitengrad und Längengrad bestimmen den Kartenpunkt und die Entfernungssuche. |
 | **Beschreibung** | Öffentliche Informationen wie Einschreibung, Verpflegung, Spielmodus, Parken oder Zeitplan. |
 | **Interne Notizen** | Nur für die Turnierverwaltung; niemals für Informationen verwenden, die Teilnehmer sehen sollen. |
 
-**Beispiel:** Für einen Vereinsspieltag wird die Vereins-Spielfläche gewählt. Dadurch erscheinen Adresse und Kartenposition automatisch korrekt. Die Spielfläche ist nur dann ein eigener Marker in der Platzkarte, wenn sie räumlich getrennt vom Verein gepflegt wurde. In die Beschreibung kommt „Einschreibung bis 09:30 Uhr, Spielbeginn 10:00 Uhr; Verpflegung vor Ort".
+**Beispiel:** Für einen Vereinsspieltag wird im Feld „Ort" der Vereinsname eingetippt und der Vereins-Spielort aus den Vorschlägen gewählt. Dadurch erscheinen Verein, Adresse und Kartenposition automatisch korrekt; beim späteren Bearbeiten bleibt die Verknüpfung mit dem Spielort erhalten, und manuell angepasste Koordinaten gehen bei einer Ortsänderung nicht verloren. Die Spielfläche ist nur dann ein eigener Marker in der Platzkarte, wenn sie räumlich getrennt vom Verein gepflegt wurde. In die Beschreibung kommt „Einschreibung bis 09:30 Uhr, Spielbeginn 10:00 Uhr; Verpflegung vor Ort".
 
 ## Formation, Anmeldeart und Turniersystem
 
@@ -44,6 +44,8 @@ Diese drei Einstellungen gehören zusammen:
 - **Triplette:** drei Spieler pro Team.
 - **Andere:** für Sonderformate; die genaue Zusammensetzung gehört in die Beschreibung. Anmeldetyp und Turniersystem sind frei wählbar wie bei Doublette/Triplette; bei der Anmeldung gibt es weiterhin kein Partner-Feld.
 
+Sobald für das Turnier aktive Anmeldungen oder Wartelistenplätze vorliegen, ist die Formation gesperrt: Das Feld ist ausgegraut mit dem Hinweis „Die Formation kann nicht mehr geändert werden, weil bereits Anmeldungen vorliegen." Das gilt auch für Änderungen aus einem verbundenen Turnierdokument.
+
 ### Anmeldetyp
 
 - **Formée:** Spieler melden sich bereits als feste Mannschaft an. Geeignet für klassische Doublette- und Triplette-Turniere.
@@ -52,11 +54,11 @@ Diese drei Einstellungen gehören zusammen:
 
 ### Turniersystem
 
-Zur Auswahl stehen Formule X, Jeder gegen Jeden, K.-o., Kaskaden-KO, Liga, Maastrichter, Poule A/B, Rangliste, Schweizer und Trip-Tête. Nicht jedes System wird derzeit online durchgeführt; für [Turnier starten](Turnier-starten) stehen geeignete Schweizer- sowie Mêlée-/Supermêlée-Konfigurationen bereit.
+Zur Auswahl stehen Formule X, Jeder gegen Jeden, K.-o., Kaskaden-KO, Liga, Maastrichter, Poule A/B, Rangliste, Schweizer und Trip-Tête. Online durchführen lassen sich Schweizer, Formule X, Jeder gegen Jeden und K.-o. (jeweils mit Formée oder Mêlée) sowie Supermêlée; Details stehen unter [Turnier starten](Turnier-starten). Bei Formule X wird zusätzlich die **Anzahl Runden** festgelegt, bei K.-o. ob ein **Spiel um Platz 3 austragen** werden soll.
 
 Bei **Schweizer** lässt sich der Ranglistenmodus wählen:
 
-- **Mit Buchholz:** Rangfolge berücksichtigt zusätzlich die Stärke der Gegner über Buchholz und Feinbuchholz.
+- **Mit Buchholz und Feinbuchholz:** Rangfolge berücksichtigt zusätzlich die Stärke der Gegner über Buchholz und Feinbuchholz.
 - **Ohne Buchholz:** Rangfolge ohne diese Zusatzwerte.
 
 Dieser Modus kann nicht mehr geändert werden, sobald das Turnier läuft oder abgeschlossen ist.
@@ -87,6 +89,27 @@ Die Anwendung verhindert unzulässige Kombinationen bereits im Formular: Bei Tê
 | **Abgeschlossen** | Das Turnier ist beendet und wird nicht mehr als kommendes Turnier geführt. |
 
 Der Status „Anmeldung offen" allein genügt nicht: Ein eingestellter Anmeldebeginn darf nicht in der Zukunft liegen und eine Meldefrist darf nicht überschritten sein.
+
+### Angezeigter Anmeldestand
+
+In der Turnierliste, auf den Turnierkarten der Startseite und auf der Turnierseite zeigt ein farbiges Status-Badge, was für Interessierte tatsächlich gilt:
+
+| Farbe | Beispiel | Bedeutung |
+|---|---|---|
+| Grün | „12 von 32 Plätzen frei" bzw. „12 angemeldet" | Es sind noch Startplätze frei (ohne Obergrenze wird die Zahl der Anmeldungen genannt). |
+| Orange | „Anmeldung Warteliste möglich" | Alle Plätze sind belegt, die Warteliste ist aber aktiviert und nimmt Meldungen an – auch wenn noch niemand darauf steht. |
+| Rot | „Anmeldung nicht mehr möglich", „Anmeldung geschlossen" | Meldefrist abgelaufen oder ausgebucht ohne Warteliste (der Grund „Anmeldeschluss abgelaufen" bzw. „ausgebucht" steht unter dem Text), manuell geschlossen oder Turnier begonnen. |
+| Blau | „Anmeldung ab 01.05.2026 08:00" | Die Anmeldung öffnet zu einem späteren Zeitpunkt. |
+
+Entwurf, laufende und abgeschlossene Turniere behalten ihr normales Status-Label. Ist keine Anmeldung möglich, wird der Anmelde-Button auf der Turnierseite ausgeblendet.
+
+### Anmeldung schließen und wieder öffnen
+
+Bei Turnieren mit Status „Anmeldung offen" steht in der Turnierliste **Anmeldung schließen**. Es sperrt neue Anmeldungen einschließlich Warteliste; Sichtbarkeit und bestehende Wartelistenplätze bleiben unverändert. **Anmeldung öffnen** hebt die Sperre wieder auf. Ein Hinweis neben dem Button erklärt, was aktuell gilt, und die Meldung nach dem Umschalten nennt, ob danach wirklich wieder Anmeldungen möglich sind – etwa „Die manuelle Anmeldesperre wurde aufgehoben. Die Meldefrist ist abgelaufen. Für neue Anmeldungen muss sie angepasst werden."
+
+### Laufstatus zurücksetzen
+
+Ein versehentlich gestartetes Turnier lässt sich mit **Laufstatus zurücksetzen** wieder in die Anmeldephase bringen, solange online noch kein Rundenergebnis vorliegt. Die Anmeldung bleibt danach geschlossen, bis sie wieder geöffnet wird.
 
 ### Sichtbarkeit
 
@@ -152,13 +175,15 @@ Die Fragen erscheinen bei der Online- und der manuellen Anmeldung für jeden tat
 
 Nicht mehr benötigte Fragen lassen sich mit **Frage entfernen** löschen. Bereits gespeicherte Antworten zu dieser Frage werden dann aus den Anmeldungen entfernt; deshalb sollte eine Frage erst nach der Auswertung gelöscht werden.
 
-## Angaben im Anmeldeformular
+## Angaben im Anmeldeformular und Live-Ansicht
 
 | Einstellung | Wirkung |
 |---|---|
 | **Lizenznummer erforderlich** | Jede Online-Meldung muss eine Lizenznummer angeben. Auch bei der Schnellaufnahme unter [Turnier starten](Turnier-starten) wird sie dann verlangt. |
 | **Teamname abfragen** | Ergänzt das Anmeldeformular um einen Teamnamen. Sinnvoll für Formée-Teams. |
-| **Teilnehmerliste öffentlich sichtbar** | Erlaubt die öffentliche Anzeige der Teilnehmerliste. Der Turnierersteller bestätigt dabei, für die Veröffentlichung verantwortlich zu sein und Teilnehmer entsprechend zu informieren. |
+| **Teilnehmerliste öffentlich sichtbar** | Erlaubt die öffentliche Anzeige der Teilnehmerliste. Der Turnierersteller bestätigt dabei, für die Veröffentlichung verantwortlich zu sein und Teilnehmer entsprechend zu informieren. Unbestätigte Meldungen erscheinen dort nicht; die Warteliste wird als eigener Abschnitt angezeigt. |
+| **Live-Ansicht freischalten** | Gemeldete Spieler sehen über ihren persönlichen Link Paarungen, Ergebnisse und Rangliste in der [Live-Ansicht](Live-Ansicht). Bei neuen Turnieren ausgeschaltet. |
+| **Spieler dürfen Ergebnisse ihrer laufenden Partie in der Live-Ansicht melden** | Nur mit freigeschalteter Live-Ansicht wählbar. Gemeldete Ergebnisse erscheinen sofort im Spielbetrieb und sind dort gekennzeichnet. |
 
 Private Hinweise aus der Anmeldung bleiben ausschließlich in der geschützten [Anmeldungsverwaltung](Anmeldungen-und-Warteliste).
 
@@ -172,12 +197,15 @@ Private Hinweise aus der Anmeldung bleiben ausschließlich in der geschützten [
 | **Website** | Link zu Turnier-, Vereins- oder Ausschreibungsseite. |
 | **Logo-Bildlink** | Öffentliche URL zu einem Turnier- oder Vereinslogo. |
 | **Flyer-Bildlink** | Öffentliche URL zu einem Flyer oder Veranstaltungsbild. |
+| **WhatsApp-Gruppe (Einladungslink)** | Einladungslink zu einer WhatsApp-Gruppe des Turniers. Er wird nicht öffentlich angezeigt, sondern in jede E-Mail an die Gemeldeten und ihre Teammitglieder eingefügt. |
+
+Die Kontakt-Telefonnummer wird beim Anlegen aus der Mobilnummer im eigenen [Profil](Benutzerkonto-und-Profil) vorbelegt, sofern dort eine hinterlegt ist. Ist eine Kontakt-E-Mail eingetragen, bietet die Turnierseite den Besuchern **E-Mail an die Turnierleitung** an.
 
 Für Website und Bilder nur dauerhaft erreichbare `https://`-Links verwenden. Keine privaten Dateien oder Zugangsdaten in URLs eintragen.
 
 ## Berechtigungen und Zusammenarbeit
 
-Der Ersteller ist Eigentümer des Turniers und kann die zugehörigen Anmeldungen verwalten. Der Eigentümer kann weitere Bearbeiter einbinden; diese dürfen das Turnier im freigegebenen Umfang mitbetreuen.
+Der Ersteller ist Eigentümer des Turniers und kann die zugehörigen Anmeldungen verwalten. Der Eigentümer kann weitere Bearbeiter einbinden; diese dürfen das Turnier im freigegebenen Umfang mitbetreuen. Im Bearbeiten-Dialog wählt er dafür registrierte Benutzer aus; Benutzer erscheinen mit ihrem eindeutigen Benutzernamen (@name), damit gleichnamige Personen unterscheidbar sind. Die Turnierseite nennt, von wem das Turnier erstellt wurde.
 
 Administratoren können bei Bedarf den Eigentümer eines Turniers wechseln. Das ist beispielsweise sinnvoll, wenn die Turnierleitung wechselt. Der Eigentümerwechsel sollte erst erfolgen, nachdem geprüft wurde, dass der neue Eigentümer das richtige Benutzerkonto hat.
 

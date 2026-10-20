@@ -23,7 +23,9 @@ Die Vorlagen **Modern**, **Sportlich** und **Klassisch** liefern unterschiedlich
 
 Für den **Zusatztext** steht derselbe einfache Rich-Text-Editor wie an anderen Stellen der Anwendung bereit: fett, kursiv, unterstrichen, durchgestrichen, Überschrift sowie Aufzählungen und nummerierte Listen. Nutze ihn sparsam – besonders auf A5 bleibt ein kurzer, klarer Text am besten lesbar.
 
-Bei **Angaben anzeigen** können Datum, Ort, Turnierform, Startgeld, Kapazität, Anmeldeschluss, Status und Beschreibung einzeln ein- oder ausgeblendet werden. Der Turniername und der Anmelde-QR-Code bleiben Teil des Flyers.
+Bei **Angaben anzeigen** können Datum, Ort, Turnierform, Startgeld, Kapazität, Anmeldeschluss, Status, Lizenzpflicht („Lizenznummer erforderlich: Ja/Nein"), Website, Kontaktname, Kontakt-E-Mail, Kontakt-Telefon und Beschreibung einzeln ein- oder ausgeblendet werden. Der Turniername und der Anmelde-QR-Code bleiben Teil des Flyers.
+
+Mit **Zusatztext ausblenden** verschwindet der Zusatztext in allen Vorlagen, ohne dass er gelöscht wird. Die Angaben fließen in jeder Vorlage unabhängig voneinander um den QR-Code herum; ohne Zusatztext steht der Informationsbereich vergrößert zur Verfügung.
 
 ## Eigenes Hintergrundbild
 
