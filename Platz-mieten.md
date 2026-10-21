@@ -55,7 +55,7 @@ Wird ein Angebot **nur komplett** vermietet, sind nur Stunden wählbar, in denen
 
 Die Anfrage hat zunächst den Status **Angefragt**. Der Verein erhält eine E-Mail an die Kontakt-E-Mail des Angebots sowie eine Postbox-Nachricht und entscheidet. Sobald er bestätigt oder ablehnt, bekommst du eine E-Mail und eine Postbox-Nachricht. Eine bestätigte Reservierung enthält einen Kalendereintrag (`termin.ics`) zum Import in den eigenen Kalender sowie Links zur Reservierung, zum Angebot, zur Anfahrt und zum Stornieren.
 
-Pro Angebot kann jeder Benutzer höchstens fünf offene Anfragen gleichzeitig haben (noch nicht entschieden und in der Zukunft). Darüber hinaus erscheint „Du hast für dieses Angebot schon zu viele offene Anfragen". Sobald der Verein entscheidet, du eine Anfrage stornierst oder ihr Termin vorbei ist, ist wieder Platz.
+Pro Angebot kann jeder Benutzer höchstens zehn offene Anfragen gleichzeitig haben (noch nicht entschieden und in der Zukunft). Darüber hinaus erscheint „Du hast für dieses Angebot schon zu viele offene Anfragen". Sobald der Verein entscheidet, du eine Anfrage stornierst oder ihr Termin vorbei ist, ist wieder Platz.
 
 **Beispiel:** Ein Doublette-Team möchte am Mittwochabend vor einem Turnier in der Halle trainieren. Es wählt im Kalender Mittwoch 18:00 Uhr, 2 Stunden, 1 Bahn, schreibt „Turniervorbereitung, 2 Personen" und fragt an. Der Verein bestätigt am nächsten Tag; die Bestätigungsmail enthält den Termin für den Handykalender.
 
