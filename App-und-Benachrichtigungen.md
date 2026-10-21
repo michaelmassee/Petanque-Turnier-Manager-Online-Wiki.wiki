@@ -100,8 +100,9 @@ Push-Nachrichten gibt es unter anderem für:
 | Ein Team hat ein Ergebnis gemeldet | Eigentümer und Bearbeiter des Turniers | Push in der Postbox aktivieren |
 | Endrangliste veröffentlicht | bestätigte Teilnehmer | wird beim Veröffentlichen von der Turnierleitung ausgelöst |
 | Neues Mitspielgesuch im Boule-Treff | Benutzer mit eingeschalteter Option | [Boule-Treff](Spielerboerse#benachrichtigung-bei-neuen-gesuchen) |
+| Neue Reservierungsanfrage oder Storno durch den Mieter | Verwalter des vermietenden Vereins | Push in der Postbox aktivieren, siehe [Platz mieten](Platz-mieten) |
 | Antwort auf eine Platzreservierung | Mieter | [Platz mieten](Platz-mieten) |
 
 ## E-Mails
 
-Transaktions-E-Mails – etwa Anmeldebestätigung, Statusänderung, Reservierungsbestätigung oder Endrangliste – enthalten die wichtigsten Aktionen als Buttons, zum Beispiel „Turnier ansehen", „Live-Ansicht öffnen", „Anfahrt planen", „Anmeldung stornieren", „WhatsApp-Gruppe öffnen" oder „Nachricht an Turnierleitung". In der Nur-Text-Fassung stehen die Links ausgeschrieben. Eine bestätigte Platzreservierung enthält zusätzlich einen Kalendereintrag (`termin.ics`).
+Transaktions-E-Mails – etwa Anmeldebestätigung, Statusänderung, Reservierungsbestätigung oder Endrangliste – enthalten die wichtigsten Aktionen als Buttons, zum Beispiel „Turnier ansehen", „Live-Ansicht öffnen", „Anfahrt planen", „Anmeldung stornieren", „WhatsApp-Gruppe öffnen" oder „Nachricht an Turnierleitung". In der Nur-Text-Fassung stehen die Links ausgeschrieben. Eine bestätigte Platzreservierung enthält zusätzlich einen Kalendereintrag (`termin.ics`); storniert der Verein sie später, enthält die Mail eine passende Absage, damit der Termin aus dem Kalender verschwindet.

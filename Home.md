@@ -36,7 +36,7 @@ Der Pétanque Turnier Manager Online ergänzt den [Pétanque-Turnier-Manager fü
 | [Live-Ansicht](Live-Ansicht) | Persönliche Spieltagsansicht mit Partien, Rangliste und Ergebnismeldung. |
 | [Vereine und Bouleplätze](Vereine-und-Bouleplaetze) | Spielorte und Vereine suchen, pflegen und mit Turnieren verbinden. |
 | [Boule-Treff](Spielerboerse) | Mitspieler für Turnier und Training finden. |
-| [Platz mieten](Platz-mieten) | Bahnen stundenweise anfragen oder als Verein vermieten. |
+| [Platz mieten](Platz-mieten) | Einzelne Bahnen oder die komplette Halle bzw. den kompletten Platz stundenweise anfragen oder als Verein vermieten. |
 
 ## Alle Wiki-Seiten
 
