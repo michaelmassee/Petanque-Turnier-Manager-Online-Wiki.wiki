@@ -21,6 +21,7 @@ Auf der Detailseite eines Angebots stehen:
 - der Name des Spielorts als Link: Er öffnet die Karte unter [Vereine und Bouleplätze](Vereine-und-Bouleplaetze), gefiltert auf genau diesen Spielort,
 - **Teilen** für einen direkten Link auf das Angebot (nur bei öffentlichen Angeboten),
 - **Nachricht an Vermieter** (siehe unten),
+- für Verwalter des Vereins **Angebot bearbeiten**: öffnet direkt den Bearbeiten-Dialog dieses Angebots unter **Vermietung verwalten**,
 - der Wochenkalender.
 
 ## Kalender und Monatsübersicht
