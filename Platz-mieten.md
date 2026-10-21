@@ -1,6 +1,6 @@
 # Platz mieten
 
-Im Bereich **Platz mieten** vermieten Vereine Bahnen in ihrer Boulehalle oder auf ihrem Bouleplatz stundenweise. Spieler fragen einen Wunschtermin im Kalender an, der Verein bestätigt oder lehnt die Anfrage ab. Die Plattform verwaltet nur die Reservierung; Bezahlung und Schlüsselübergabe klären Mieter und Verein direkt.
+Im Bereich **Platz mieten** vermieten Vereine stundenweise einzelne Bahnen oder die komplette Boulehalle bzw. den kompletten Bouleplatz. Spieler fragen einen Wunschtermin im Kalender an, der Verein bestätigt oder lehnt die Anfrage ab. Die Plattform verwaltet nur die Reservierung; Bezahlung und Schlüsselübergabe klären Mieter und Verein direkt.
 
 Das Menü **Platz mieten** enthält drei Einträge:
 
@@ -12,7 +12,7 @@ Das Menü **Platz mieten** enthält drei Einträge:
 
 ## Angebote finden
 
-**Angebote ansehen** zeigt alle Mietangebote. Über die Suche und die Filter **Nur Boulehallen** bzw. **Nur Bouleplätze** lässt sich die Liste eingrenzen. Jedes Angebot nennt Spielort, Verein, Adresse, Anzahl der Bahnen und den Preis-Hinweis. Ist kein Preis eingetragen, steht dort **Preis auf Anfrage**; ein Preis von 0 wird als **kostenlos** angezeigt.
+**Angebote ansehen** zeigt alle Mietangebote. Über die Suche und die Filter **Nur Boulehallen** bzw. **Nur Bouleplätze** lässt sich die Liste eingrenzen. Jedes Angebot nennt Spielort, Verein, Adresse, Anzahl der Bahnen und den Preis. Ist kein Preis eingetragen, steht dort **Preis auf Anfrage**; ein Preis von 0 wird als **kostenlos** angezeigt. Vermietet ein Angebot auch komplett, steht der Komplettpreis dabei, zum Beispiel „Einzelne Bahnen: 10,00 € pro Bahn und Stunde · Komplette Halle: 35,00 € pro Stunde".
 
 Auf der Detailseite eines Angebots stehen:
 
@@ -20,7 +20,7 @@ Auf der Detailseite eines Angebots stehen:
 - die Buchungsregeln, etwa „Buchbar in vollen Stunden, 1 bis 3 Stunden am Stück, bis 60 Tage im Voraus",
 - der Name des Spielorts als Link: Er öffnet die Karte unter [Vereine und Bouleplätze](Vereine-und-Bouleplaetze), gefiltert auf genau diesen Spielort,
 - **Teilen** für einen direkten Link auf das Angebot,
-- **Nachricht an Vermieter** (nur für angemeldete Benutzer, siehe unten),
+- **Nachricht an Vermieter** (siehe unten),
 - der Wochenkalender.
 
 ## Kalender und Monatsübersicht
@@ -39,17 +39,27 @@ Mit **Vorherige Woche** und **Nächste Woche** blätterst du wochenweise. Ein Kl
 
 Teilen sich mehrere Angebote denselben Spielort, teilen sie sich auch dessen Bahnen. Der Kalender und die Buchung berücksichtigen deshalb immer die Belegung des gesamten Spielorts.
 
+Wird ein Angebot **nur komplett** vermietet, sind nur Stunden wählbar, in denen alle Bahnen frei sind; teilweise belegte Stunden erscheinen dann wie ausgebuchte. Im Monatskalender gilt ein Tag ohne eine solche Stunde als ausgebucht.
+
 ## Reservierung anfragen
 
 1. Melde dich an oder registriere dich kostenlos. Ohne Konto ist der Kalender nur lesbar.
 2. Klicke im Kalender auf die gewünschte Startstunde.
-3. Wähle **Dauer** und Anzahl **Bahnen**. Ist ab der gewählten Uhrzeit nicht einmal die Mindestdauer frei, weist die Anwendung darauf hin.
+3. Wähle die **Dauer** und – je nach Angebot – den **Umfang**:
+   - **Einzelne Bahnen**: Wähle zusätzlich die Anzahl **Bahnen**.
+   - **Komplette Halle** bzw. **Kompletter Platz**: Reserviert alle Bahnen des Angebots. Das geht nur, wenn im gewählten Zeitraum alle Bahnen frei sind; sonst erscheint „In diesem Zeitraum sind nicht alle Bahnen frei.".
+
+   Vermietet ein Angebot nur einzelne Bahnen oder nur komplett, entfällt die Auswahl. Ist ab der gewählten Uhrzeit nicht einmal die Mindestdauer frei, weist die Anwendung darauf hin.
 4. Ergänze bei Bedarf eine **Nachricht an den Verein**, zum Beispiel „Vereinstraining mit 12 Personen".
 5. Wähle **Reservierung anfragen**.
 
-Die Anfrage hat zunächst den Status **Angefragt**. Der Verein erhält eine Nachricht und entscheidet. Sobald er bestätigt oder ablehnt, bekommst du eine E-Mail und eine Postbox-Nachricht. Eine bestätigte Reservierung enthält einen Kalendereintrag (`termin.ics`) zum Import in den eigenen Kalender sowie Links zur Reservierung, zum Angebot, zur Anfahrt und zum Stornieren.
+Die Anfrage hat zunächst den Status **Angefragt**. Der Verein erhält eine E-Mail an die Kontakt-E-Mail des Angebots sowie eine Postbox-Nachricht und entscheidet. Sobald er bestätigt oder ablehnt, bekommst du eine E-Mail und eine Postbox-Nachricht. Eine bestätigte Reservierung enthält einen Kalendereintrag (`termin.ics`) zum Import in den eigenen Kalender sowie Links zur Reservierung, zum Angebot, zur Anfahrt und zum Stornieren.
+
+Pro Angebot kann jeder Benutzer höchstens fünf offene Anfragen gleichzeitig haben (noch nicht entschieden und in der Zukunft). Darüber hinaus erscheint „Du hast für dieses Angebot schon zu viele offene Anfragen". Sobald der Verein entscheidet, du eine Anfrage stornierst oder ihr Termin vorbei ist, ist wieder Platz.
 
 **Beispiel:** Ein Doublette-Team möchte am Mittwochabend vor einem Turnier in der Halle trainieren. Es wählt im Kalender Mittwoch 18:00 Uhr, 2 Stunden, 1 Bahn, schreibt „Turniervorbereitung, 2 Personen" und fragt an. Der Verein bestätigt am nächsten Tag; die Bestätigungsmail enthält den Termin für den Handykalender.
+
+**Beispiel Komplettmiete:** Ein Verein richtet am Samstag ein internes Turnier aus und braucht die ganze Halle. Er wählt Samstag 9:00 Uhr, 4 Stunden, Umfang **Komplette Halle** und fragt an.
 
 ## Meine Reservierungen
 
@@ -66,7 +76,7 @@ Angefragte und bestätigte Reservierungen lassen sich bis zum Beginn mit **Storn
 
 ## Nachricht an Vermieter
 
-Angemeldete Benutzer, die das Angebot nicht selbst verwalten, finden auf der Angebotsseite **Nachricht an Vermieter**. Die Nachricht geht als direkte Postbox-Nachricht an alle Verwalter des Vereins und zusätzlich per E-Mail an die Kontaktadresse des Vereins. Die Antwort erscheint in deiner [Postbox](App-und-Benachrichtigungen#postbox). Pro Absender und Verein sind höchstens fünf Nachrichten pro Stunde möglich.
+**Nachricht an Vermieter** auf der Angebotsseite öffnet dein E-Mail-Programm mit einer neuen Mail an die Kontakt-E-Mail des Angebots; der Betreff ist der Titel des Angebots. Das funktioniert auch ohne Anmeldung. Wer das Angebot selbst verwaltet, sieht den Button nicht.
 
 ## Vermietung verwalten (für Vereine)
 
@@ -84,11 +94,14 @@ Mit **Neues Angebot** werden diese Angaben erfasst:
 | Feld | Bedeutung |
 |---|---|
 | **Titel** | Zum Beispiel „Boulehalle – Bahnen stundenweise". |
+| **Kontakt-E-Mail** | Pflichtfeld. An diese Adresse gehen Reservierungsanfragen, Stornos und **Nachricht an Vermieter**. Bei einem neuen Angebot ist sie mit der Kontakt-E-Mail des Vereins vorbelegt (falls vorhanden) und kann abweichen, etwa für eine eigene Hallenadresse. |
 | **Spielort** | Ein freigegebener Spielort des Vereins. |
 | **Anzahl Bahnen** | Wie viele Bahnen dieses Angebot höchstens gleichzeitig vergibt. |
+| **Vermietung** | **Einzelne Bahnen**, **Nur komplett** (Komplette Halle bzw. Kompletter Platz) oder **Einzelne Bahnen oder komplett**. Komplett bedeutet: alle Bahnen dieses Angebots auf einmal. |
 | **Mindestdauer / Höchstdauer (Stunden)** | Buchbare Dauer am Stück. |
 | **Buchbar im Voraus (Tage)** | Wie weit in die Zukunft Anfragen möglich sind. |
-| **Preis**, **Währung**, **Preis-Hinweis** | Preis leer = „Preis auf Anfrage"; der Hinweis erklärt etwa „pro Bahn und Stunde". |
+| **Preis**, **Währung**, **Preis-Hinweis** | Preis für einzelne Bahnen. Preis leer = „Preis auf Anfrage"; der Hinweis erklärt etwa „pro Bahn und Stunde". |
+| **Preis komplett**, **Preis-Hinweis komplett** | Nur bei Komplettmiete: eigener Preis für die komplette Halle bzw. den kompletten Platz, etwa „pro Stunde". |
 | **Beschreibung** | Formatierter Text mit demselben Editor wie bei Vereinen und Turnieren. |
 | **Öffnungszeiten** | Pro Wochentag an/aus mit Uhrzeit von–bis. |
 | **Status** | **Aktiv** (öffentlich buchbar) oder **Pausiert**. |
@@ -97,6 +110,8 @@ Ein aktives Angebot ist öffentlich sichtbar, sobald Verein und Spielort freigeg
 
 Sobald Reservierungen bestehen, verhindert die Anwendung Änderungen, die diese ungültig machen würden – etwa weniger Bahnen, ein anderer Spielort oder kürzere Öffnungszeiten. Mindest- und Höchstdauer bleiben änderbar.
 
+**Tipp:** Soll „komplett“ wirklich die ganze Halle sein, lege das Angebot mit allen Bahnen der Halle an. Gibt es am selben Spielort mehrere Angebote, belegt eine Komplettbuchung nur die Bahnen des gebuchten Angebots.
+
 ### Anfragen bearbeiten
 
-Unter **Offene Anfragen** stehen alle neuen Reservierungswünsche. Für jede Anfrage gibt es **Bestätigen** und **Ablehnen**; bestätigte Reservierungen lassen sich unter **Bestätigte Reservierungen** wieder **Stornieren**. Zu jeder Entscheidung kann eine **Nachricht an den Mieter** mitgeschickt werden. Beim Bestätigen prüft die Anwendung erneut, ob die Bahnen noch frei sind; hat sich die Anfrage inzwischen geändert, erscheint eine entsprechende Fehlermeldung.
+Unter **Offene Anfragen** stehen alle neuen Reservierungswünsche; Komplettbuchungen sind als **Komplette Halle** bzw. **Kompletter Platz** gekennzeichnet. Für jede Anfrage gibt es **Bestätigen** und **Ablehnen**; bestätigte Reservierungen lassen sich unter **Bestätigte Reservierungen** wieder **Stornieren**. Zu jeder Entscheidung kann eine **Nachricht an den Mieter** mitgeschickt werden. Beim Bestätigen prüft die Anwendung erneut, ob die Bahnen noch frei sind; hat sich die Anfrage inzwischen geändert, erscheint eine entsprechende Fehlermeldung.

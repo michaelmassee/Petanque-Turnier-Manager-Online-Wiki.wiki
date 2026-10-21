@@ -40,7 +40,7 @@ Beim Anlegen eines eigenen Turniers sucht das Feld **Ort** gleichzeitig in verö
 
 ## Bahnen vermieten
 
-Freigegebene Vereine mit freigegebenem Spielort können ihre Halle oder ihren Platz stundenweise vermieten. Owner und Bearbeiter des Vereins legen dazu Angebote unter **Platz mieten → Vermietung verwalten** an. Details stehen unter [Platz mieten](Platz-mieten).
+Freigegebene Vereine mit freigegebenem Spielort können einzelne Bahnen oder ihre komplette Halle bzw. ihren kompletten Platz stundenweise vermieten. Owner und Bearbeiter des Vereins legen dazu Angebote unter **Platz mieten → Vermietung verwalten** an. Details stehen unter [Platz mieten](Platz-mieten).
 
 ## Prüfung und Moderation
 

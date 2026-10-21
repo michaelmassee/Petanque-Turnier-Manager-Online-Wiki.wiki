@@ -10,7 +10,7 @@ Der Pétanque Turnier Manager Online ergänzt den [Pétanque-Turnier-Manager fü
 - Schweizer, Formule X, Jeder gegen Jeden und K.-o. (auch als Mêlée) sowie Supermêlée direkt im Browser durchführen
 - Live-Ansicht für Spieler mit Paarungen, Rangliste und Ergebnismeldung; Endrangliste veröffentlichen und als PDF herunterladen
 - Vereine, Bouleplätze und Mitspieler im Boule-Treff entdecken
-- Bahnen in Boulehallen und auf Vereinsplätzen stundenweise mieten
+- Bahnen oder komplette Boulehallen und Vereinsplätze stundenweise mieten
 - Mehrsprachige Oberfläche: Deutsch, Niederländisch, Englisch, Spanisch und Französisch
 
 [Direkt zu ptmonline.org](https://ptmonline.org/)

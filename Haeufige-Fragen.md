@@ -30,7 +30,7 @@ Online ausgelost werden Schweizer, Formule X, Jeder gegen Jeden, K.-o. und Super
 
 ## Wie miete ich eine Bahn in einer Boulehalle?
 
-Unter **Platz mieten → Angebote ansehen** ein Angebot öffnen, im Kalender einen freien Termin wählen und die Reservierung anfragen. Der Verein bestätigt sie. Siehe [Platz mieten](Platz-mieten).
+Unter **Platz mieten → Angebote ansehen** ein Angebot öffnen, im Kalender einen freien Termin wählen, einzelne Bahnen oder – falls angeboten – die komplette Halle wählen und die Reservierung anfragen. Der Verein bestätigt sie. Siehe [Platz mieten](Platz-mieten).
 
 ## Wie melde ich einen fehlerhaften Bouleplatz?
 
