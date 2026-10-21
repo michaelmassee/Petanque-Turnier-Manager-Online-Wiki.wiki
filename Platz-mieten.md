@@ -45,8 +45,8 @@ Wird ein Angebot **nur komplett** vermietet, sind nur Stunden wählbar, in denen
 ## Reservierung anfragen
 
 1. Melde dich an oder registriere dich kostenlos. Ohne Anmeldung kannst du den Kalender ansehen und eine Startzeit anklicken; statt des Formulars erscheint dann der Hinweis zum Anmelden.
-2. Klicke im Kalender auf die gewünschte Startstunde.
-3. Wähle die **Dauer** und – je nach Angebot – den **Umfang**:
+2. Klicke im Kalender auf die gewünschte Startstunde. Direkt an der Stunde öffnet sich ein kleines Popup **Dauer** mit den Längen, die ab dort frei und erlaubt sind, etwa **1 Std.**, **2 Std.** oder **3 Std.**. Ein Klick darauf markiert den Block im Kalender und springt zum Anfrageformular; Escape oder ein Klick daneben schließt das Popup. Ist ab der Stunde nicht einmal die Mindestdauer frei, steht dort ein Hinweis.
+3. Im Formular lässt sich die **Dauer** noch ändern; wähle außerdem – je nach Angebot – den **Umfang**:
    - **Einzelne Bahnen**: Wähle zusätzlich die Anzahl **Bahnen**.
    - **Komplette Halle** bzw. **Kompletter Platz**: Reserviert alle Bahnen des Angebots. Das geht nur, wenn im gewählten Zeitraum alle Bahnen frei sind; sonst erscheint „In diesem Zeitraum sind nicht alle Bahnen frei.".
 
