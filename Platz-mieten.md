@@ -8,7 +8,7 @@ Das Menü **Platz mieten** enthält drei Einträge:
 |---|---|---|
 | **Angebote ansehen** | alle Besucher | Liste aller öffentlichen Mietangebote mit Kalender |
 | **Meine Reservierungen** | angemeldete Benutzer | eigene Anfragen und Reservierungen, Stornieren |
-| **Vermietung verwalten** | angemeldete Benutzer; nutzbar für Vereinsverwalter und Admins | Angebote anlegen, Anfragen bestätigen oder ablehnen |
+| **Vermietung verwalten** | angemeldete Benutzer; nutzbar für Vereinsverwalter, Angebotsverwalter und Admins | Angebote anlegen, Anfragen bestätigen oder ablehnen |
 
 ## Angebote finden
 
@@ -21,7 +21,7 @@ Auf der Detailseite eines Angebots stehen:
 - der Name des Spielorts als Link: Er öffnet die Karte unter [Vereine und Bouleplätze](Vereine-und-Bouleplaetze), gefiltert auf genau diesen Spielort,
 - **Teilen** für einen direkten Link auf das Angebot (nur bei öffentlichen Angeboten),
 - **Nachricht an Vermieter** (siehe unten),
-- für Verwalter des Vereins **Angebot bearbeiten**: öffnet direkt den Bearbeiten-Dialog dieses Angebots unter **Vermietung verwalten**,
+- für Verwalter des Vereins oder des Angebots **Angebot bearbeiten**: öffnet direkt den Bearbeiten-Dialog dieses Angebots unter **Vermietung verwalten**,
 - der Wochenkalender.
 
 ## Kalender und Monatsübersicht
@@ -113,6 +113,19 @@ Ein aktives Angebot ist öffentlich sichtbar, solange Verein und Spielort freige
 Sobald Reservierungen bestehen, verhindert die Anwendung Änderungen, die diese ungültig machen würden – etwa weniger Bahnen, ein anderer Spielort oder kürzere Öffnungszeiten. Mindest- und Höchstdauer bleiben änderbar.
 
 **Tipp:** Soll „komplett“ wirklich die ganze Halle sein, lege das Angebot mit allen Bahnen der Halle an. Gibt es am selben Spielort mehrere Angebote, belegt eine Komplettbuchung nur die Bahnen des gebuchten Angebots.
+
+### Verwalter für einzelne Angebote
+
+Wie bei Turnieren lassen sich einem Angebot weitere **Verwalter** zuordnen, zum Beispiel dem Hallenwart, der nicht den ganzen Verein verwalten soll. Owner und Bearbeiter des Vereins (und Admins) öffnen dazu das Angebot mit **Bearbeiten** und wählen unter **Bearbeitungsrechte verwalten** bei **Benutzer hinzufügen** einen registrierten Benutzer aus; **Entfernen** nimmt die Rechte wieder weg.
+
+Ein Angebotsverwalter
+
+- sieht unter **Vermietung verwalten** den Verein und darin nur die ihm zugeordneten Angebote mit deren Anfragen und Reservierungen,
+- kann diese Angebote bearbeiten und löschen sowie Anfragen bestätigen, ablehnen und stornieren,
+- erhält zu neuen Anfragen und Stornos dieser Angebote eine Postbox-Nachricht,
+- kann keine neuen Angebote anlegen und keine weiteren Verwalter vergeben.
+
+Owner und Bearbeiter des Vereins haben immer Zugriff auf alle Angebote und müssen nicht zusätzlich eingetragen werden.
 
 ### Anfragen bearbeiten
 
