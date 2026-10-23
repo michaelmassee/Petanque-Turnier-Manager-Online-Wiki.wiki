@@ -45,7 +45,7 @@ Wird ein Angebot **nur komplett** vermietet, sind nur Stunden wählbar, in denen
 ## Reservierung anfragen
 
 1. Melde dich an oder registriere dich kostenlos. Ohne Anmeldung kannst du den Kalender ansehen und eine Startzeit anklicken; statt des Formulars erscheint dann der Hinweis zum Anmelden.
-2. Klicke im Kalender auf die gewünschte Startstunde. Direkt an der Stunde öffnet sich ein kleines Popup **Dauer** mit den Längen, die ab dort frei und erlaubt sind, etwa **1 Std.**, **2 Std.** oder **3 Std.**. Ein Klick darauf markiert den Block im Kalender und springt zum Anfrageformular; Escape oder ein Klick daneben schließt das Popup. Ist ab der Stunde nicht einmal die Mindestdauer frei, steht dort ein Hinweis.
+2. Klicke im Kalender auf die gewünschte Startstunde. Direkt an der Stunde öffnet sich ein kleines Popup **Dauer** mit den Längen, die ab dort frei und erlaubt sind, etwa **1 Std.**, **2 Std.** oder **3 Std.**. Ein Klick darauf markiert den Block im Kalender und springt zum Anfrageformular; Escape oder ein Klick daneben schließt das Popup. Ist ab der Stunde nicht einmal die Mindestdauer frei, steht dort ein Hinweis. Ist die komplette Öffnungszeit des Tages durchgehend frei und liegt sie innerhalb von Mindest- und Höchstdauer des Angebots, steht oben zusätzlich **Ganzer Tag** (zum Beispiel „Ganzer Tag (00:00–24:00)“): Er wählt unabhängig von der angeklickten Stunde die gesamte Öffnungszeit dieses Tages.
 3. Im Formular lässt sich die **Dauer** noch ändern; wähle außerdem – je nach Angebot – den **Umfang**:
    - **Einzelne Bahnen**: Wähle zusätzlich die Anzahl **Bahnen**.
    - **Komplette Halle** bzw. **Kompletter Platz**: Reserviert alle Bahnen des Angebots. Das geht nur, wenn im gewählten Zeitraum alle Bahnen frei sind; sonst erscheint „In diesem Zeitraum sind nicht alle Bahnen frei.".
@@ -104,7 +104,7 @@ Mit **Neues Angebot** werden diese Angaben erfasst:
 | **Währung** | Gilt für beide Preise. |
 | **Preis**, **Preis-Hinweis** | Preis für einzelne Bahnen. Preis leer = „Preis auf Anfrage"; der Hinweis erklärt etwa „pro Bahn und Stunde". Entfällt bei **Nur komplett**. |
 | **Preis komplett**, **Preis-Hinweis komplett** | Nur bei Komplettmiete: eigener Preis für die komplette Halle bzw. den kompletten Platz, etwa „pro Stunde". |
-| **Mindestdauer / Höchstdauer (Stunden)** | Buchbare Dauer am Stück. |
+| **Mindestdauer / Höchstdauer (Stunden)** | Buchbare Dauer am Stück. Soll ein ganzer Tag buchbar sein, muss die Höchstdauer mindestens so lang sein wie die Öffnungszeit (bei 0–24 Uhr also 24). |
 | **Buchbar im Voraus (Tage)** | Wie weit in die Zukunft Anfragen möglich sind. |
 | **Öffnungszeiten** | Pro Wochentag an/aus mit Uhrzeit von–bis. |
 
