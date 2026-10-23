@@ -87,7 +87,7 @@ Broadcasts stehen nur dem Ersteller eines eigenen Turniers mit Online-Anmeldung 
 
 ## Push-Benachrichtigungen
 
-In der Postbox kann die Browser-Berechtigung für Push-Benachrichtigungen angefordert werden. Die Berechtigung wird vom Browser verwaltet und kann dort jederzeit wieder entzogen werden. Wird sie abgelehnt oder unterstützt das Gerät keine Push-Nachrichten, bleibt die Postbox innerhalb der Anwendung verfügbar.
+In der Postbox kann die Browser-Berechtigung für Push-Benachrichtigungen angefordert werden. Sind Push-Benachrichtigungen auf dem Gerät aktiv, zeigt die Postbox statt des Buttons nur eine kleine grüne Glocke neben der Überschrift **Postbox** (Tooltip „Push-Benachrichtigungen sind aktiviert.“). Die Berechtigung wird vom Browser verwaltet und kann dort jederzeit wieder entzogen werden. Wird sie abgelehnt oder unterstützt das Gerät keine Push-Nachrichten, bleibt die Postbox innerhalb der Anwendung verfügbar.
 
 Push-Nachrichten gibt es unter anderem für:
 

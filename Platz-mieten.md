@@ -90,7 +90,7 @@ Vermieten können Owner und Bearbeiter eines Vereins (siehe [Vereine und Boulepl
 - Der Verein ist von einem Administrator freigegeben.
 - Der Verein hat mindestens einen freigegebenen Spielort.
 
-Fehlt eine Voraussetzung, zeigt **Vermietung verwalten** einen Hinweis und den Weg zu **Meine Vereine**; **Neues Angebot** und **Bearbeiten** sind dann gesperrt. Verwaltet man mehrere Vereine, wählt man oben den Verein aus. Administratoren können über eine durchsuchbare Vereinsauswahl die Vermietung jedes Vereins betreuen.
+Fehlt eine Voraussetzung, zeigt **Vermietung verwalten** einen Hinweis und den Weg zu **Meine Vereine**; **Neues Angebot** und **Bearbeiten** sind dann gesperrt. Verwaltet man mehrere Vereine, wählt man oben den Verein aus. Administratoren können über eine durchsuchbare Vereinsauswahl die Vermietung jedes Vereins betreuen. In der Vereinsauswahl lassen sich häufig betreute Vereine mit dem Stern als **Favoriten** oben anheften; darunter stehen die **zuletzt verwendeten** Vereine. Favoriten und Verlauf werden pro Benutzer im jeweiligen Browser gespeichert.
 
 ### Angebot anlegen
 
