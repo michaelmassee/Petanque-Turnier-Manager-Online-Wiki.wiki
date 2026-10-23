@@ -18,7 +18,7 @@ Die Bestätigungsmail enthält den persönlichen Link zur [Live-Ansicht](Live-An
 
 Das farbige Status-Badge auf der Turnierseite zeigt den aktuellen Stand, zum Beispiel „12 von 32 Plätzen frei", „Anmeldung Warteliste möglich" oder „Anmeldung nicht mehr möglich" mit dem Grund („Anmeldeschluss abgelaufen" bzw. „ausgebucht"). Ist keine Anmeldung möglich, wird der Anmelde-Button ausgeblendet.
 
-Öffnet die Anmeldung erst später, können angemeldete Benutzer auf der Turnierseite und in der Turnierliste **Erinnern** wählen („Benachrichtigen, wenn Anmeldung öffnet"). Sobald die Anmeldung freigegeben wird, erhalten sie eine Postbox- und – falls eingerichtet – Push-Nachricht. Ein erneuter Klick deaktiviert die Erinnerung.
+Öffnet die Anmeldung erst später, können angemeldete Benutzer eine Erinnerung einschalten: in der Turnierliste mit **Erinnern**, in den Turnierdetails mit der kleinen Glocke direkt hinter **Anmeldung möglich ab** (Tooltip „Benachrichtigen, wenn Anmeldung öffnet"). Eine aktive Erinnerung ist an der gefüllten, blau hinterlegten Glocke bzw. an **Aktiv** zu erkennen. Sobald die Anmeldung freigegeben wird, erhalten sie eine Postbox- und – falls eingerichtet – Push-Nachricht. Ein erneuter Klick deaktiviert die Erinnerung.
 
 ## Registrierte Spieler auswählen
 
