@@ -33,10 +33,13 @@ Der Wochenkalender zeigt für jede Stunde, wie viele Bahnen noch frei sind, zum 
 | Grün | frei |
 | Orange | teilweise belegt – es sind noch Bahnen frei |
 | Rot | ausgebucht |
+| Gestrichelt und schraffiert | ein Teil der Belegung ist erst **angefragt** und noch nicht vom Verein bestätigt; die Stunde kann wieder frei werden |
 | Grau bzw. schraffiert | vergangen, geschlossen oder nicht buchbar |
 | Blau | deine aktuelle Auswahl |
 
 Mit **Vorherige Woche** und **Nächste Woche** blätterst du wochenweise. Ein Klick auf den angezeigten Zeitraum öffnet einen **Monatskalender**: Er markiert jeden Tag als frei, teilweise belegt, ausgebucht, geschlossen oder nicht buchbar. Ein gewählter Tag springt direkt zur Woche ab diesem Tag.
+
+Der Tooltip einer Stunde nennt zusätzlich, wie viele Bahnen davon nur angefragt sind, etwa „2 von 4 Bahnen frei, 2 angefragt“. Wer gebucht hat, sehen Besucher und Mieter nicht.
 
 Teilen sich mehrere Angebote denselben Spielort, teilen sie sich auch dessen Bahnen. Der Kalender und die Buchung berücksichtigen deshalb immer die Belegung des gesamten Spielorts.
 
@@ -128,6 +131,10 @@ Ein Angebotsverwalter
 
 Owner und Bearbeiter des Vereins haben immer Zugriff auf alle Angebote und müssen nicht zusätzlich eingetragen werden.
 
+### Belegung und Mieter (nur für Verwalter)
+
+Verwalter des Angebots (Owner und Bearbeiter des Vereins, Angebotsverwalter, Admins) sehen auf der Angebotsseite unter dem Kalender **Belegung dieser Woche**: Zeitraum, Mieter, Umfang, Personen und Status jeder Reservierung dieses Angebots, bei bestätigten Reservierungen außerdem „Bestätigt von … am …“. Am Desktop nennt auch der Tooltip einer belegten Stunde den Mieter. Aus Datenschutzgründen bekommen nur Verwalter diese Namen vom Server; öffentlich erscheinen ausschließlich Zahlen.
+
 ### Anfragen bearbeiten
 
-Unter **Offene Anfragen** stehen alle neuen Reservierungswünsche mit Mieter, Umfang und Anzahl Personen; Komplettbuchungen sind als **Komplette Halle** bzw. **Kompletter Platz** gekennzeichnet. Für jede Anfrage gibt es **Bestätigen** und **Ablehnen**; bestätigte Reservierungen lassen sich unter **Bestätigte Reservierungen** bis zu ihrem Ende wieder **Stornieren**. Zu jeder Entscheidung kann eine **Nachricht an den Mieter (optional)** mitgeschickt werden. Beim Bestätigen prüft die Anwendung erneut, ob die Bahnen noch frei sind; sonst erscheint „Für diesen Zeitraum sind nicht mehr genug Bahnen frei". Hat jemand anderes die Anfrage inzwischen bearbeitet oder der Mieter sie storniert, erscheint „Die Reservierung wurde bereits bearbeitet".
+Unter **Offene Anfragen** stehen alle neuen Reservierungswünsche mit Mieter, Umfang und Anzahl Personen; Komplettbuchungen sind als **Komplette Halle** bzw. **Kompletter Platz** gekennzeichnet. Für jede Anfrage gibt es **Bestätigen** und **Ablehnen**; bestätigte Reservierungen lassen sich unter **Bestätigte Reservierungen** bis zu ihrem Ende wieder **Stornieren**. Dort steht jeweils, welcher Verwalter wann bestätigt hat. Zu jeder Entscheidung kann eine **Nachricht an den Mieter (optional)** mitgeschickt werden. Beim Bestätigen prüft die Anwendung erneut, ob die Bahnen noch frei sind; sonst erscheint „Für diesen Zeitraum sind nicht mehr genug Bahnen frei". Hat jemand anderes die Anfrage inzwischen bearbeitet oder der Mieter sie storniert, erscheint „Die Reservierung wurde bereits bearbeitet".
