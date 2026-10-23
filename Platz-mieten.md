@@ -51,16 +51,17 @@ Wird ein Angebot **nur komplett** vermietet, sind nur Stunden wählbar, in denen
    - **Komplette Halle** bzw. **Kompletter Platz**: Reserviert alle Bahnen des Angebots. Das geht nur, wenn im gewählten Zeitraum alle Bahnen frei sind; sonst erscheint „In diesem Zeitraum sind nicht alle Bahnen frei.".
 
    Vermietet ein Angebot nur einzelne Bahnen oder nur komplett, entfällt die Auswahl. Ist ab der gewählten Uhrzeit nicht einmal die Mindestdauer frei, weist die Anwendung darauf hin.
-4. Ergänze bei Bedarf eine **Nachricht an den Verein**, zum Beispiel „Vereinstraining mit 12 Personen".
-5. Wähle **Reservierung anfragen**.
+4. Gib die **Anzahl Personen** an (Pflichtfeld, 1 bis 500). Der Verein sieht sie bei der Anfrage und in allen Mails zur Reservierung, etwa für Preise pro Person.
+5. Ergänze bei Bedarf eine **Nachricht an den Verein**, zum Beispiel „Vereinstraining, bitte Licht an".
+6. Wähle **Reservierung anfragen**.
 
 Die Anfrage hat zunächst den Status **Angefragt**. Der Verein erhält eine E-Mail an die Kontakt-E-Mail des Angebots, seine Verwalter zusätzlich eine Postbox-Nachricht; dann entscheidet er. Sobald er bestätigt oder ablehnt, bekommst du eine E-Mail und eine Postbox-Nachricht. Eine bestätigte Reservierung enthält einen Kalendereintrag (`termin.ics`) zum Import in den eigenen Kalender sowie Links zur Reservierung, zum Angebot, zur Anfahrt und zum Stornieren.
 
 Pro Angebot kann jeder Benutzer höchstens zehn offene Anfragen gleichzeitig haben (noch nicht entschieden und in der Zukunft). Darüber hinaus erscheint „Du hast für dieses Angebot schon zu viele offene Anfragen". Sobald der Verein entscheidet, du eine Anfrage stornierst oder ihr Termin vorbei ist, ist wieder Platz.
 
-**Beispiel:** Ein Doublette-Team möchte am Mittwochabend vor einem Turnier in der Halle trainieren. Es wählt im Kalender Mittwoch 18:00 Uhr, 2 Stunden, 1 Bahn, schreibt „Turniervorbereitung, 2 Personen" und fragt an. Der Verein bestätigt am nächsten Tag; die Bestätigungsmail enthält den Termin für den Handykalender.
+**Beispiel:** Ein Doublette-Team möchte am Mittwochabend vor einem Turnier in der Halle trainieren. Es wählt im Kalender Mittwoch 18:00 Uhr, 2 Stunden, 1 Bahn, gibt 2 Personen an, schreibt „Turniervorbereitung" und fragt an. Der Verein bestätigt am nächsten Tag; die Bestätigungsmail enthält den Termin für den Handykalender.
 
-**Beispiel Komplettmiete:** Ein Verein richtet am Samstag ein internes Turnier aus und braucht die ganze Halle. Er wählt Samstag 9:00 Uhr, 4 Stunden, Umfang **Komplette Halle** und fragt an.
+**Beispiel Komplettmiete:** Ein Verein richtet am Samstag ein internes Turnier aus und braucht die ganze Halle. Er wählt Samstag 9:00 Uhr, 4 Stunden, Umfang **Komplette Halle**, gibt 24 Personen an und fragt an.
 
 ## Meine Reservierungen
 
@@ -129,4 +130,4 @@ Owner und Bearbeiter des Vereins haben immer Zugriff auf alle Angebote und müss
 
 ### Anfragen bearbeiten
 
-Unter **Offene Anfragen** stehen alle neuen Reservierungswünsche; Komplettbuchungen sind als **Komplette Halle** bzw. **Kompletter Platz** gekennzeichnet. Für jede Anfrage gibt es **Bestätigen** und **Ablehnen**; bestätigte Reservierungen lassen sich unter **Bestätigte Reservierungen** bis zu ihrem Ende wieder **Stornieren**. Zu jeder Entscheidung kann eine **Nachricht an den Mieter (optional)** mitgeschickt werden. Beim Bestätigen prüft die Anwendung erneut, ob die Bahnen noch frei sind; sonst erscheint „Für diesen Zeitraum sind nicht mehr genug Bahnen frei". Hat jemand anderes die Anfrage inzwischen bearbeitet oder der Mieter sie storniert, erscheint „Die Reservierung wurde bereits bearbeitet".
+Unter **Offene Anfragen** stehen alle neuen Reservierungswünsche mit Mieter, Umfang und Anzahl Personen; Komplettbuchungen sind als **Komplette Halle** bzw. **Kompletter Platz** gekennzeichnet. Für jede Anfrage gibt es **Bestätigen** und **Ablehnen**; bestätigte Reservierungen lassen sich unter **Bestätigte Reservierungen** bis zu ihrem Ende wieder **Stornieren**. Zu jeder Entscheidung kann eine **Nachricht an den Mieter (optional)** mitgeschickt werden. Beim Bestätigen prüft die Anwendung erneut, ob die Bahnen noch frei sind; sonst erscheint „Für diesen Zeitraum sind nicht mehr genug Bahnen frei". Hat jemand anderes die Anfrage inzwischen bearbeitet oder der Mieter sie storniert, erscheint „Die Reservierung wurde bereits bearbeitet".
