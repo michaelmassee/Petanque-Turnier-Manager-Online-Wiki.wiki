@@ -54,7 +54,7 @@ Sobald für das Turnier aktive Anmeldungen oder Wartelistenplätze vorliegen, is
 
 ### Turniersystem
 
-Zur Auswahl stehen Formule X, Jeder gegen Jeden, K.-o., Kaskaden-KO, Liga, Maastrichter, Poule A/B, Rangliste, Schweizer und Trip-Tête. Online durchführen lassen sich Schweizer, Formule X, Jeder gegen Jeden und K.-o. (jeweils mit Formée oder Mêlée) sowie Supermêlée; Details stehen unter [Turnier starten](Turnier-starten). Bei K.-o. wird zusätzlich festgelegt, ob ein Spiel um Platz 3 ausgetragen wird (**Spiel um Platz 3 austragen**). Formule X hat keine feste Rundenzahl, die Turnierverwaltung schließt das Turnier selbst ab.
+Zur Auswahl stehen Formule X, Jeder gegen Jeden, K.-o., Kaskaden-KO, Liga, Maastrichter, Poule A/B, Schweizer und Trip-Tête. **Rangliste** gibt es nur zusammen mit dem Anmeldetyp Supermêlée, **Trip-Tête** nur mit der Formation Triplette (zwei Spieler eines Teams spielen Doublette, der dritte Tête). Online durchführen lassen sich Schweizer, Formule X, Jeder gegen Jeden und K.-o. (jeweils mit Formée oder Mêlée) sowie Supermêlée; siehe [Turniersystem und Online-Durchführung](#turniersystem-und-online-durchführung) und [Turnier starten](Turnier-starten). Bei K.-o. wird zusätzlich festgelegt, ob ein Spiel um Platz 3 ausgetragen wird (**Spiel um Platz 3 austragen**). Formule X hat keine feste Rundenzahl, die Turnierverwaltung schließt das Turnier selbst ab.
 
 Bei **Schweizer** lässt sich der Ranglistenmodus wählen:
 
@@ -69,13 +69,25 @@ Dieser Modus kann nicht mehr geändert werden, sobald das Turnier läuft oder ab
 
 | Formation | Anmeldetyp | Turniersystem |
 |---|---|---|
-| Tête | Formée | alle zehn Turniersysteme |
+| Tête | Formée | alle außer Rangliste und Trip-Tête |
 | Tête | Mêlée oder Supermêlée | **nicht möglich** |
-| Doublette / Triplette / Andere | Formée | alle zehn Turniersysteme |
-| Doublette / Triplette / Andere | Mêlée | alle zehn Turniersysteme |
-| Doublette / Triplette / Andere | Supermêlée | **nur Rangliste** |
+| Doublette / Andere | Formée oder Mêlée | alle außer Rangliste und Trip-Tête |
+| Triplette | Formée oder Mêlée | alle außer Rangliste |
+| Doublette / Triplette | Supermêlée | **nur Rangliste** |
 
-Die Anwendung verhindert unzulässige Kombinationen bereits im Formular: Bei Tête ist der Anmeldetyp fest auf Formée beschränkt; bei „Andere" ist er frei wählbar. Wird bei Tête Supermêlée gewählt, springt die Formation automatisch auf Doublette und das Turniersystem fest auf Rangliste. Ein direkter Versuch mit einer nicht erlaubten Kombination wird zusätzlich beim Speichern mit einer Fehlermeldung abgelehnt.
+Die Anwendung verhindert unzulässige Kombinationen bereits im Formular: Bei Tête ist der Anmeldetyp fest auf Formée beschränkt; bei „Andere" ist er frei wählbar. Wird bei Tête Supermêlée gewählt, springt die Formation automatisch auf Doublette und das Turniersystem fest auf Rangliste. Wechselst du von Supermêlée zu einem anderen Anmeldetyp, springt das Turniersystem auf Formule X. Wählst du Trip-Tête, springt die Formation auf Triplette und lässt sich nicht mehr umstellen. Ein direkter Versuch mit einer nicht erlaubten Kombination wird zusätzlich beim Speichern mit einer Fehlermeldung abgelehnt.
+
+Ältere Turniere, die noch mit einer heute nicht mehr erlaubten Kombination angelegt wurden, bleiben bearbeitbar, solange Formation, Anmeldetyp und Turniersystem unverändert bleiben.
+
+### Turniersystem und Online-Durchführung
+
+Liga, Poule A/B, Maastrichter, Kaskaden-KO und Trip-Tête lassen sich anlegen, und die Online-Anmeldung funktioniert auch für sie. Runden und Ergebnisse lassen sich online aber nicht führen; das übernimmt **PTM Desktop**, der [Pétanque-Turnier-Manager für LibreOffice Calc](https://github.com/michaelmassee/Petanque-Turnier-Manager). Damit das niemand erst am Turniertag merkt, ist es für die Turnierleitung deutlich gekennzeichnet:
+
+- **Im Formular** erscheint unter Formation, Anmeldetyp und Turniersystem ein roter Hinweis **✕ Nicht online durchführbar** mit den online unterstützten Systemen und dem Link **PTM Desktop entdecken**.
+- **In der Turnierliste** der Turnierverwaltung trägt das Turnier ein rotes Kennzeichen **✕ Nicht online durchführbar**.
+- **Unter [Turnier starten](Turnier-starten)** steht es rot markiert in der Auswahl; statt „Turnier starten" erscheint derselbe rote Hinweis.
+
+Turniere, die mit einem Turnierdokument verbunden sind, und Kalendereinträge sind nicht gekennzeichnet. Teilnehmer und Besucher sehen die Kennzeichnung nirgends.
 
 ## Status und Sichtbarkeit
 

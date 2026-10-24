@@ -73,7 +73,13 @@ Der Nachrichteneditor unterstützt einfache Formatierungen: **fett**, *kursiv*, 
 
 ### Direkte Nachrichten
 
-Eine direkte Nachricht wird an das ausgewählte Benutzerkonto in dessen Postbox zugestellt. Sie ist nicht öffentlich. Ist für dieses Konto eine Push-Benachrichtigung eingerichtet, kann der Browser zusätzlich über die neue Nachricht informieren. Direkte Postbox-Nachrichten werden nicht als E-Mail versendet.
+Eine direkte Nachricht wird an das ausgewählte Benutzerkonto in dessen Postbox zugestellt. Sie ist nicht öffentlich. Ist für dieses Konto eine Push-Benachrichtigung eingerichtet, kann der Browser zusätzlich über die neue Nachricht informieren. Direkte Postbox-Nachrichten werden nicht als E-Mail versendet – mit einer Ausnahme: Nachrichten an Administratoren gehen zusätzlich an deren bestätigte E-Mail-Adresse (siehe unten).
+
+### Nachricht an Admin
+
+Ganz oben in der Empfängerliste steht **Admin** („Nachricht an Admin"). Eine Nachricht an diesen Empfänger erreicht alle Administratoren auf einmal, etwa für Fragen zur Plattform, Fehlermeldungen oder die [Übernahme eines Vereins](Vereine-und-Bouleplaetze#verein-übernehmen). In deiner Postbox erscheint sie einmal als **Du → Admin**; jeder Administrator bekommt eine eigene Kopie mit eigenem Lesestatus. Die Antwort kommt als normale Postbox-Nachricht.
+
+Jeder Administrator erhält die Nachricht außerdem als E-Mail an seine bestätigte Adresse, in seiner Kontosprache, mit Absender, Nachrichtentext und einem Link zur App; geantwortet wird über die Postbox. Das gilt auch für direkte Nachrichten an einen einzelnen Administrator. Zusätzlich steht die Nachricht im [täglichen Statusbericht](Administration-und-API#tägliche-statusmail).
 
 ### Nachricht an alle Teilnehmer eines Turniers
 

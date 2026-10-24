@@ -2,7 +2,7 @@
 
 Für geeignete eigene Turniere steht im Hauptmenü der Bereich „Turnier starten" zur Verfügung. Hier wird aus den bestätigten Meldungen der tatsächliche Spieltag vorbereitet: Teilnehmer werden als aktiv oder inaktiv markiert, Runden erzeugt, Ergebnisse erfasst und die Rangliste fortgeschrieben.
 
-Ein Turnier erscheint in der Auswahl dieses Bereichs, wenn sein Turniersystem online durchgeführt werden kann:
+Online durchführen lassen sich diese Turniersysteme:
 
 | Turniersystem | Anmeldetyp | Mindestanzahl für eine Runde |
 |---|---|---|
@@ -17,7 +17,9 @@ Ein Turnier erscheint in der Auswahl dieses Bereichs, wenn sein Turniersystem on
 - Bei **K.-o.** legt die Turnierverwaltung fest, ob ein **Spiel um Platz 3** ausgetragen wird.
 - **Formule X** hat keine feste Rundenzahl: Die Turnierverwaltung lost so viele Runden aus, wie sie spielen möchte, und schließt das Turnier dann mit **Turnier abschließen** ab.
 
-Die übrigen Turniersysteme (Liga, Poule A/B, Maastrichter, Kaskaden-KO und Trip-Tête) lassen sich beim Anlegen eines Turniers zwar auswählen, aber noch nicht online durch Runden führen. Der Bereich nennt solche Turniere mit dem Hinweis, dass ihr Turniertyp nicht unterstützt wird. Für diese Formate steht der [Pétanque-Turnier-Manager für LibreOffice Calc](https://github.com/michaelmassee/Petanque-Turnier-Manager) zur Verfügung; über ein verbundenes Turnierdokument erscheinen auch sie mit Spielplan und Rangliste online (siehe [Desktop-Integration und API](Desktop-Integration-und-API)).
+Die übrigen Turniersysteme (Liga, Poule A/B, Maastrichter, Kaskaden-KO und Trip-Tête) lassen sich beim Anlegen eines Turniers auswählen, und die Online-Anmeldung funktioniert auch für sie. Runden und Ergebnisse lassen sich online aber nicht führen. Solche Turniere stehen trotzdem in der Turnierauswahl, sind dort aber rot mit **✕ Nicht online durchführbar** gekennzeichnet. Wählst du eines aus, erscheint statt „Turnier starten" ein roter Hinweis: Er nennt das Turniersystem, die online unterstützten Systeme und verweist auf **PTM Desktop**, den [Pétanque-Turnier-Manager für LibreOffice Calc](https://github.com/michaelmassee/Petanque-Turnier-Manager), der diese Systeme durchführt. Über ein verbundenes Turnierdokument erscheinen auch sie mit Spielplan und Rangliste online (siehe [Desktop-Integration und API](Desktop-Integration-und-API)). Vorausgewählt ist immer ein Turnier, das sich online durchführen lässt.
+
+Dieselbe Kennzeichnung siehst du schon beim Anlegen in der [Turnierverwaltung](Turnierverwaltung#turniersystem-und-online-durchführung). Teilnehmer und Besucher sehen davon nichts.
 
 > Ist ein Turnier mit einem LibreOffice-Turnierdokument verbunden, führt das Dokument das Turnier. Online-Start, Auslosung und Ergebniseingabe sind dann in diesem Bereich gesperrt; der Bereich zeigt den Hinweis „Dieses Turnier wird nicht online durchgeführt".
 
@@ -109,17 +111,21 @@ Die Teilnehmerliste hat bei jeder bestätigten Meldung ein Kontrollkästchen.
 
 ## Neue Teilnehmer am Turniertag hinzufügen
 
-Unterhalb der Teilnehmerliste können neue Spieler direkt erfasst werden. Das ist für Nachmeldungen am Platz gedacht.
+Unterhalb der Teilnehmerliste können Nachmeldungen direkt erfasst werden, auch wenn das Turnier schon läuft. Das Formular richtet sich nach der Anmeldeeinheit des Turniers:
 
-1. Vorname und Nachname eintragen.
-2. Bei Lizenzpflicht zusätzlich die Lizenznummer angeben.
-3. „Spieler hinzufügen" wählen.
+| Turnier | Erfasst wird | Button |
+|---|---|---|
+| Tête, Mêlée, Supermêlée | eine Person: Vorname, Nachname | **Spieler hinzufügen** |
+| Doublette (Formée) | Spieler und Partner, beide Pflicht | **Team hinzufügen** |
+| Triplette (Formée) | Spieler und Partner (Pflicht), Partner 2 optional | **Team hinzufügen** |
 
-Der neue Spieler wird als bestätigte Meldung angelegt und ist sofort aktiv. Er wird jedoch erst bei der **nächsten** erzeugten Runde ausgelost; eine bereits offene Runde bleibt unverändert.
+Bei Lizenzpflicht kommt je Person die Lizenznummer dazu. Trägst du bei Partner 2 etwas ein, muss der Name vollständig sein.
+
+Die Nachmeldung wird als bestätigte Meldung ohne E-Mail-Adresse angelegt und ist sofort aktiv. Sie wird jedoch erst bei der **nächsten** erzeugten Runde ausgelost; eine bereits offene Runde bleibt unverändert.
 
 **Beispiel:** Nach Runde 1 meldet sich Jana Müller nach. Die Ergebnisse von Runde 1 werden vollständig eingetragen. Jana wird unter „Teilnehmer" ergänzt und ist aktiv. Beim Start von Runde 2 berücksichtigt die Auslosung Jana automatisch.
 
-Bei Doublette oder Triplette sollte eine Nachmeldung als vollständige, bestätigte Team-Meldung über die Anmeldungsverwaltung vorbereitet werden. Die Schnellaufnahme in diesem Bereich ist für einzelne Spieler ausgelegt.
+Ist das Turnier mit einem Turnierdokument verbunden und dort gestartet, werden Nachmeldungen nur noch im Dokument erfasst.
 
 ## Besonderheit Mêlée
 
@@ -157,6 +163,18 @@ Ein Doublette-Turnier beginnt mit 32 bestätigten Teams. Beim Einschreiben fehle
 
 Für ein Doublette-Supermêlée stehen 16 Spieler bereit. Alle werden aktiv gesetzt und die erste Runde ausgelost. Nach Runde 2 muss ein Spieler gehen: Sein Häkchen wird entfernt, bevor Runde 3 erzeugt wird. Der Spieler bleibt mit seinen bisherigen Ergebnissen in der Historie, wird aber für die neue Runde nicht mehr eingeplant. Kommt später ein neuer Spieler hinzu, kann er über „Spieler hinzufügen" aufgenommen werden und spielt ab der folgenden Runde mit.
 
+## Turnierseite, Bildschirm-Anzeige und Ankündigung
+
+Unter der Turnierauswahl steht der Kasten **Turnierseite**:
+
+- **Öffnen** zeigt die Turnierseite mit Ankündigung, aktueller Runde, Rangliste und vergangenen Runden. Sie ist für Spieler und Zuschauer gedacht.
+- **Teilen** verschickt den Link zur Turnierseite. Spielplan und Rangliste sind dort für alle sichtbar, sobald die Teilnehmerliste öffentlich ist.
+- **Anzeige für Bildschirm** öffnet dieselben Inhalte als reine Anzeige **ohne Menü und ohne Bedienelemente**, z. B. für einen zweiten Bildschirm oder Beamer vor Ort. Auf großen Bildschirmen stehen aktuelle Runde und Rangliste nebeneinander, darunter der Turnierverlauf mit allen vergangenen Runden. Die Anzeige aktualisiert sich selbst. Der Button **Vollbild** oben rechts schaltet in den Vollbildmodus und verschwindet dann.
+
+**Private Turniere** (nicht in der öffentlichen Turnierliste): Der geteilte Link und die Bildschirm-Anzeige enthalten den Freigabe-Schlüssel des Turniers, damit sie auch ohne Anmeldung funktionieren, etwa auf einem Rechner vor Ort. Wer den Link hat, sieht Spielplan und Rangliste. Ein kurzer Hinweis im Kasten erklärt das. **Teilen** und **Anzeige für Bildschirm** aktivieren dafür den Freigabe-Link. Deaktivierst du ihn in der Turnierverwaltung, funktionieren diese Links nicht mehr; beim nächsten Teilen entsteht ein neuer Schlüssel.
+
+Darunter steht die **Ankündigung** („Mitteilung an alle Teilnehmer", höchstens 300 Zeichen). Du kannst sie schon **vor dem Turnierstart** schreiben, etwa „Einschreiben bis 9:30 Uhr". Sie erscheint in der [Live-Ansicht](Live-Ansicht), auf der Turnierseite und auf der Bildschirm-Anzeige, bis du sie löschst oder das Turnier abschließt. Spieler mit Live-Benachrichtigung erhalten sie sofort als Push.
+
 ## Checkliste vor jeder neuen Runde
 
 - Sind alle Ergebnisse der aktuellen Runde gespeichert?
@@ -165,4 +183,4 @@ Für ein Doublette-Supermêlée stehen 16 Spieler bereit. Alle werden aktiv gese
 - Erfüllt die aktive Spielerzahl die Anforderungen von System und Formation?
 - Wurde bei Mêlée die Team-Auslosung vorgenommen?
 
-Während des Turniers zeigt die öffentliche Turnierseite im Reiter **Spielplan** die Runden und den aktuellen Stand; gemeldete Spieler sehen ihre Partien in der [Live-Ansicht](Live-Ansicht), sofern sie in der Turnierverwaltung freigeschaltet ist. Nach dem Turnier ersetzt die veröffentlichte Endrangliste den Spielplan auf der Turnierseite.
+Während des Turniers zeigt die [Turnierseite](#turnierseite-bildschirm-anzeige-und-ankündigung) die Runden und den aktuellen Stand; gemeldete Spieler sehen ihre Partien in der [Live-Ansicht](Live-Ansicht), sofern sie in der Turnierverwaltung freigeschaltet ist. Nach dem Turnier ersetzt die veröffentlichte Endrangliste den Spielplan auf der Turnierseite.

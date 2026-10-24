@@ -34,6 +34,16 @@ Für die Spielort-Ausstattung stehen feste Merkmale zur Auswahl (Toilette, Unter
 
 Für die Zusammenarbeit kann eine Organisation über „Bearbeiter" weitere registrierte Benutzer per E-Mail selbst hinzufügen und wieder entfernen. Bearbeitungsrechte sollten nur an Personen vergeben werden, die die Daten tatsächlich pflegen dürfen. Administratoren können den Owner einer Organisation bei einem Zuständigkeitswechsel ändern. Das Löschen einer Organisation entfernt nicht ihre Spielorte – diese bleiben als eigenständige Einträge erhalten und sollten danach bei Bedarf angepasst werden.
 
+## Verein übernehmen
+
+Viele Vereine stammen aus den Vereinslisten der Landesverbände und werden zunächst von den Administratoren verwaltet. Ist das dein Verein, kannst du ihn übernehmen:
+
+1. Angemeldet im Bereich **Boule-Plätze / Vereine** den Verein aufklappen.
+2. **Verein übernehmen?** wählen. Der Button erscheint nur bei Vereinen, die ein Administrator verwaltet, und nur, wenn du den Verein nicht schon bearbeiten darfst.
+3. Den vorausgefüllten Text ergänzen, z. B. um deine Funktion im Verein, und **Senden** wählen.
+
+Die Anfrage geht als [Nachricht an Admin](App-und-Benachrichtigungen#nachricht-an-admin) an alle Administratoren. Ein Administrator prüft sie und überträgt dir den Verein im Moderationsbereich; die Antwort bekommst du in deiner Postbox. Danach erscheint der Verein unter **Meine Vereine**, und du kannst ihn wie eine eigene Organisation pflegen und Bearbeiter hinzufügen.
+
 ## Spielort mit einem Turnier verbinden
 
 Beim Anlegen eines eigenen Turniers sucht das Feld **Ort** gleichzeitig in veröffentlichten Bouleplätzen, Organisations-Spielorten (nach Verein, Name und Adresse) und in Adressen. Wird ein Spielort gewählt, übernimmt das Turnier Adresse, Koordinaten, Logo und den ausrichtenden Verein. Auch wenn nur eine Adresse eingegeben wird, die zu einem gespeicherten Spielort passt, verknüpft die Anwendung das Turnier mit diesem Spielort und bevorzugt dabei Vereins-Spielorte. Das verbessert Turniersuche, Umkreisanzeige und Navigation für Teilnehmer.

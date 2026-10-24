@@ -23,6 +23,8 @@ Wie die Besucherzählung datensparsam funktioniert, steht unter [Datenschutz und
 
 Jeder Administrator mit bestätigter E-Mail-Adresse erhält einmal täglich nach den nächtlichen Wartungsjobs einen Statusbericht in seiner Kontosprache. Er fasst Bestand und Neuzugänge der letzten 24 Stunden (Benutzerkonten, Turniere, Kalendereinträge, Anmeldungen nach Status), offene Freigaben, Besucher des Vortags, die Ergebnisse der Wartungsjobs und den Zustand der Mail-Warteschlange zusammen. Pro Tag wird der Bericht höchstens einmal versendet.
 
+Außerdem listet der Bericht die direkten Postbox-Nachrichten, die der Administrator im Berichtszeitraum erhalten hat, mit Absender, Zeitpunkt (UTC) und vollständigem Text als Klartext – auch Nachrichten an **Admin** (alle Administratoren, siehe [Postbox](App-und-Benachrichtigungen#nachricht-an-admin)). Nachrichten an andere Administratoren, Systemnachrichten und Turnier-Broadcasts gehören nicht dazu. Die Liste geht nicht verloren, wenn die Postbox ihre Begrenzung auf 25 Nachrichten erreicht: Die Plattform hält die Nachrichten an Administratoren dafür sieben Tage lang gesondert vor.
+
 ## Automatische Datenlöschung
 
 Mit **Automatische Löschung einschalten (täglich)** löscht die Plattform personenbezogene Daten beendeter Turniere nach Ablauf der Aufbewahrungsfrist (E-Mail-Adressen, Tarife, Antworten, Nachrichten; das Protokoll wird pseudonymisiert). Das Dashboard zeigt vorher, wie viele beendete Turniere ein Löschlauf betreffen würde; das Löschen lässt sich nicht rückgängig machen.
