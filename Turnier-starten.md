@@ -14,7 +14,8 @@ Ein Turnier erscheint in der Auswahl dieses Bereichs, wenn sein Turniersystem on
 
 - Bei **Mêlée** melden sich Spieler einzeln an; die Teams werden vor der ersten Runde online ausgelost und bleiben danach fest (siehe [Besonderheit Mêlée](#besonderheit-mêlée)). Die Mindestanzahl gilt dann für die ausgelosten Teams.
 - Bei **Supermêlée** werden die Teams vor jeder Runde neu gebildet. Geht die Zahl der aktiven Spieler nicht glatt in 2er- bzw. 3er-Teams auf, bildet die Auslosung einzelne „Ausnahme-Spiele" mit abweichender Teamgröße, damit alle aktiven Spieler eingeteilt werden.
-- Bei **Formule X** legt die Turnierverwaltung die **Anzahl Runden** fest, bei **K.-o.** ob ein **Spiel um Platz 3** ausgetragen wird.
+- Bei **K.-o.** legt die Turnierverwaltung fest, ob ein **Spiel um Platz 3** ausgetragen wird.
+- **Formule X** hat keine feste Rundenzahl: Die Turnierverwaltung lost so viele Runden aus, wie sie spielen möchte, und schließt das Turnier dann mit **Turnier abschließen** ab.
 
 Die übrigen Turniersysteme (Liga, Poule A/B, Maastrichter, Kaskaden-KO und Trip-Tête) lassen sich beim Anlegen eines Turniers zwar auswählen, aber noch nicht online durch Runden führen. Der Bereich nennt solche Turniere mit dem Hinweis, dass ihr Turniertyp nicht unterstützt wird. Für diese Formate steht der [Pétanque-Turnier-Manager für LibreOffice Calc](https://github.com/michaelmassee/Petanque-Turnier-Manager) zur Verfügung; über ein verbundenes Turnierdokument erscheinen auch sie mit Spielplan und Rangliste online (siehe [Desktop-Integration und API](Desktop-Integration-und-API)).
 

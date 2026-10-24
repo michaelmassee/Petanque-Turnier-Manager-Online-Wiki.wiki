@@ -54,7 +54,7 @@ Sobald für das Turnier aktive Anmeldungen oder Wartelistenplätze vorliegen, is
 
 ### Turniersystem
 
-Zur Auswahl stehen Formule X, Jeder gegen Jeden, K.-o., Kaskaden-KO, Liga, Maastrichter, Poule A/B, Rangliste, Schweizer und Trip-Tête. Online durchführen lassen sich Schweizer, Formule X, Jeder gegen Jeden und K.-o. (jeweils mit Formée oder Mêlée) sowie Supermêlée; Details stehen unter [Turnier starten](Turnier-starten). Bei Formule X wird zusätzlich die **Anzahl Runden** festgelegt, bei K.-o. ob ein **Spiel um Platz 3 austragen** werden soll.
+Zur Auswahl stehen Formule X, Jeder gegen Jeden, K.-o., Kaskaden-KO, Liga, Maastrichter, Poule A/B, Rangliste, Schweizer und Trip-Tête. Online durchführen lassen sich Schweizer, Formule X, Jeder gegen Jeden und K.-o. (jeweils mit Formée oder Mêlée) sowie Supermêlée; Details stehen unter [Turnier starten](Turnier-starten). Bei K.-o. wird zusätzlich festgelegt, ob ein Spiel um Platz 3 ausgetragen wird (**Spiel um Platz 3 austragen**). Formule X hat keine feste Rundenzahl, die Turnierverwaltung schließt das Turnier selbst ab.
 
 Bei **Schweizer** lässt sich der Ranglistenmodus wählen:
 
