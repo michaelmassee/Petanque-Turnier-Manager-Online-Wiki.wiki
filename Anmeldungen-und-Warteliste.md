@@ -75,7 +75,7 @@ Ergänzungen:
 
 - **VIP vergibt nur die Turnierleitung.** Bei Selbstanmeldungen wird ein VIP-Wunsch ignoriert, damit niemand andere Teams verdrängen kann.
 - **Verdrängt wird** die zuletzt gemeldete Meldung ohne VIP, die einen Startplatz belegt (Offen oder Bestätigt). Das betroffene Team erhält eine E-Mail. Belegen nur noch VIP-Meldungen die Plätze, verdrängt eine weitere VIP-Meldung niemanden. Sie landet dann wie eine normale Meldung auf der Warteliste oder wird abgewiesen.
-- **VIP nachträglich einschalten:** Steht die Meldung auf der Warteliste, bekommt sie einen Platz, sofern einer frei ist oder eine Nicht-VIP-Meldung verdrängt werden kann. Sie wird dann wie beim Nachrücken **Offen**, wenn eine Bestätigung erforderlich ist, sonst **Bestätigt**.
+- **VIP nachträglich einschalten:** Steht die Meldung auf der Warteliste, bekommt sie einen Platz, sofern einer frei ist oder eine Nicht-VIP-Meldung verdrängt werden kann. Sie wird dann wie beim Nachrücken **Offen**, wenn eine Bestätigung erforderlich ist, sonst **Bestätigt**. Stornierte oder abgelehnte Meldungen bleiben trotz VIP unverändert.
 - **Manuelle Meldungen der Turnierleitung** folgen derselben Matrix. Beim schnellen Hinzufügen unter [Turnier starten](Turnier-starten) wird die Meldung sofort bestätigt, auch wenn eine Bestätigung erforderlich ist.
 
 ### Nachrücken von der Warteliste
