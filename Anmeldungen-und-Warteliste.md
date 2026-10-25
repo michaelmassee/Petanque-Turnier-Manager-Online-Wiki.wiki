@@ -12,7 +12,7 @@ Im Bereich „Anmeldungen" wird zunächst ein eigenes Turnier ausgewählt. Die T
 | Storniert | Die Meldung nimmt nicht mehr teil. |
 | Abgelehnt | Die Turnierleitung hat die Meldung abgelehnt. |
 
-Die Turnierleitung kann Meldungen bestätigen, auf die Warteliste setzen, stornieren oder ablehnen. Wird ein Startplatz frei, sollte die Warteliste zeitnah geprüft und der Status des nachrückenden Teams angepasst werden.
+Die Turnierleitung kann Meldungen bestätigen, auf die Warteliste setzen, stornieren oder ablehnen. Wie Status, VIP, Warteliste und Bestätigung zusammenspielen, zeigt die [Anmeldelogik im Überblick](#anmeldelogik-im-überblick).
 
 ## Meldungen ablehnen
 
@@ -48,9 +48,58 @@ Die Anmeldeliste kann als CSV exportiert werden. Zusätzlich lassen sich Teilneh
 
 Private Hinweise aus einer Online-Anmeldung sind nur in dieser geschützten Verwaltungsansicht sichtbar. Für den Spieltag werden bestätigte Meldungen anschließend unter [Turnier starten](Turnier-starten) als aktiv oder inaktiv geführt.
 
-## Empfohlener Ablauf bei Warteliste
+## Anmeldelogik im Überblick
 
-1. Eine Stornierung oder Absage erfassen.
-2. Die erste geeignete Meldung auf der Warteliste prüfen.
-3. Den Status auf „Bestätigt" setzen und den Teilnehmer informieren.
-4. Vor Turnierbeginn die tatsächlich anwesenden bestätigten Teilnehmer unter „Turnier starten" aktiv setzen.
+Welchen Status eine neue Meldung bekommt, hängt von drei Turniereinstellungen und der VIP-Kennzeichnung ab:
+
+- **Max. Meldungen** – Anzahl der Startplätze; `0` bedeutet unbegrenzt. Ohne Begrenzung gibt es weder Warteliste noch VIP-Verdrängung.
+- **Anmeldungen vor der Bestätigung durch den Turnierleiter prüfen** (Bestätigung erforderlich).
+- **Warteliste ermöglichen** und optional **Automatisch von der Warteliste nachrücken**.
+
+Einen Startplatz belegen nur **Offen** und **Bestätigt**. Eine offene Meldung hält ihren Platz also schon vor der Freigabe. Warteliste, Storniert und Abgelehnt belegen keinen Platz.
+
+### Kombinationsmatrix
+
+| VIP | Bestätigung erforderlich | Warteliste | Plätze frei | Ausgebucht |
+|---|---|---|---|---|
+| nein | nein | nein | Bestätigt | wird abgewiesen („ausgebucht“) |
+| nein | nein | ja | Bestätigt | Warteliste |
+| nein | ja | nein | Offen | wird abgewiesen („ausgebucht“) |
+| nein | ja | ja | Offen | Warteliste |
+| ja | nein | nein | Bestätigt | Bestätigt; die zuletzt gemeldete Nicht-VIP-Meldung wird **storniert** |
+| ja | nein | ja | Bestätigt | Bestätigt; die zuletzt gemeldete Nicht-VIP-Meldung rückt auf die **Warteliste** |
+| ja | ja | nein | Offen | Offen; die zuletzt gemeldete Nicht-VIP-Meldung wird **storniert** |
+| ja | ja | ja | Offen | Offen; die zuletzt gemeldete Nicht-VIP-Meldung rückt auf die **Warteliste** |
+
+Ergänzungen:
+
+- **VIP vergibt nur die Turnierleitung.** Bei Selbstanmeldungen wird ein VIP-Wunsch ignoriert, damit niemand andere Teams verdrängen kann.
+- **Verdrängt wird** die zuletzt gemeldete Meldung ohne VIP, die einen Startplatz belegt (Offen oder Bestätigt). Das betroffene Team erhält eine E-Mail. Belegen nur noch VIP-Meldungen die Plätze, verdrängt eine weitere VIP-Meldung niemanden. Sie landet dann wie eine normale Meldung auf der Warteliste oder wird abgewiesen.
+- **VIP nachträglich einschalten:** Steht die Meldung auf der Warteliste, bekommt sie einen Platz (Status Offen), sofern einer frei ist oder eine Nicht-VIP-Meldung verdrängt werden kann.
+- **Manuelle Meldungen der Turnierleitung** folgen derselben Matrix. Beim schnellen Hinzufügen unter [Turnier starten](Turnier-starten) wird die Meldung sofort bestätigt, auch wenn eine Bestätigung erforderlich ist.
+
+### Nachrücken von der Warteliste
+
+| Frage | Antwort |
+|---|---|
+| Wann? | Wenn ein Startplatz frei wird: Absage oder Stornierung, Ablehnung, Löschen, Statuswechsel weg von Offen/Bestätigt oder Erhöhen von **Max. Meldungen**. Setzt die Turnierleitung selbst eine Meldung auf die Warteliste, rückt niemand nach. |
+| Voraussetzung | **Automatisch von der Warteliste nachrücken** ist eingeschaltet, Startplätze sind begrenzt, und das Turnier ist weder Entwurf noch gestartet oder beendet und wird nicht von einem Turnierdokument geführt. |
+| Reihenfolge | Nach Meldezeitpunkt. VIP spielt auf der Warteliste keine Rolle. |
+| Neuer Status | **Offen**, wenn eine Bestätigung erforderlich ist, sonst **Bestätigt**. Das Team wird per E-Mail und Postbox informiert. |
+
+Ist das automatische Nachrücken ausgeschaltet, setzt die Turnierleitung den Status der nächsten Meldung selbst.
+
+### Sichtbarkeit in der öffentlichen Teilnehmerliste
+
+| Status | Abschnitt in der Teilnehmerliste | Sichtbar |
+|---|---|---|
+| Bestätigt | Meldeliste | immer |
+| Warteliste | **Warteliste** | immer |
+| Offen | **Wartet auf Bestätigung** (am Ende) | nur wenn eine Bestätigung erforderlich ist |
+| Storniert, Abgelehnt | – | nie |
+
+Die Zusammenfassung unter der Liste zeigt die Anzahl je Status und **Gesamt**. Der Wert **Offen** erscheint nur bei Turnieren mit Bestätigung. **Absagen** sieht nur, wer zur jeweiligen Meldung gehört.
+
+## Vor dem Turnierstart
+
+Vor Turnierbeginn die tatsächlich anwesenden bestätigten Teilnehmer unter [Turnier starten](Turnier-starten) aktiv setzen.
