@@ -95,10 +95,10 @@ Ist das automatische Nachrücken ausgeschaltet, setzt die Turnierleitung den Sta
 |---|---|---|
 | Bestätigt | Meldeliste | immer |
 | Warteliste | **Warteliste** | immer |
-| Offen | **Wartet auf Bestätigung** (am Ende) | nur wenn eine Bestätigung erforderlich ist |
+| Offen | **Wartet auf Bestätigung** (am Ende) | sobald es offene Meldungen gibt (regulär nur bei Bestätigungspflicht) |
 | Storniert, Abgelehnt | – | nie |
 
-Die Zusammenfassung unter der Liste zeigt die Anzahl je Status und **Gesamt**. Der Wert **Offen** erscheint nur bei Turnieren mit Bestätigung. **Absagen** sieht nur, wer zur jeweiligen Meldung gehört.
+Die Zusammenfassung unter der Liste zeigt die Anzahl je Status und **Gesamt**. Offene Meldungen zählt sie unter **Wartet auf Bestätigung**. Diesen Wert zeigt sie bei Turnieren mit Bestätigung immer, sonst nur, wenn es offene Meldungen gibt. **Absagen** sieht nur, wer zur jeweiligen Meldung gehört.
 
 ## Vor dem Turnierstart
 
