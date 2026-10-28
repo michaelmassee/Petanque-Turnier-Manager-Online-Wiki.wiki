@@ -80,7 +80,19 @@ Sind alle Begegnungen einer Runde erfasst, ist sie abgeschlossen. Erst dann wird
 
 Vor jeder weiteren Auslosung nochmals die aktiven Teilnehmer kontrollieren. Danach „Nächste Runde starten" wählen. Die Paarungen und die Rangliste werden mit den Ergebnissen der abgeschlossenen Runden fortgeschrieben.
 
-Vergangene Runden bleiben aufklappbar. Die Rangliste kann ebenfalls aufgeklappt werden. Sie zeigt je nach Turniersystem die passenden Wertungsspalten, etwa Siege, Niederlagen, Punktedifferenz sowie im Schweizer System – je nach Turniereinstellung – Buchholz und Feinbuchholz.
+Vergangene Runden bleiben aufklappbar. Die Rangliste kann ebenfalls aufgeklappt werden. Sie zeigt je nach Turniersystem alle Spalten, die für die Wertung zählen (siehe [Spalten der Rangliste](#spalten-der-rangliste)).
+
+#### Spalten der Rangliste
+
+Live-Ansicht, Turnierseite, Spielverwaltung und das PDF der Endrangliste zeigen dieselben Spalten. Der Tabellenkopf ist zweizeilig: Einzelspalten wie Platz und Team gehen über beide Zeilen, **Spiele** und **Punkte** sind Gruppen mit den Unterspalten `+` (gewonnen bzw. erzielt), `−` (erhaltene Punkte) und `Δ` (Differenz). Differenzen stehen mit Vorzeichen, z. B. `+3` oder `−2`.
+
+| Turniersystem | Spalten (in der Reihenfolge der Wertung) |
+|---|---|
+| **Schweizer**, Maastrichter | Siege, BHZ, FBHZ (nur mit Buchholz), Punkte `+` `−` `Δ` |
+| **Formule X** | Siege, Wertung, Punkte `+` `−` `Δ` |
+| **Supermêlée**, **Jeder gegen Jeden**, **K.-o.** | Spiele `+` (Siege) `Δ` (Spieldifferenz), Punkte `+` `−` `Δ` |
+
+Gewertet wird zuerst nach Siegen, dann nach den weiteren Spalten von links nach rechts; bei den Punkten zählt erst die Differenz `Δ`, dann die erzielten Punkte `+`. Niederlagen sind kein Wertungskriterium und werden deshalb nicht angezeigt. Bei Formule X entscheidet bei Gleichstand zweier Teams zusätzlich der direkte Vergleich.
 
 ### 6. Turnier abschließen
 
@@ -94,7 +106,7 @@ Nach dem Turnierende kann die Turnierleitung im Bereich **Rangliste** die **Endr
 2. Optional **An alle bestätigten Teilnehmer senden (E-Mail, Postfach, Push)** ankreuzen.
 3. **Endrangliste veröffentlichen** wählen.
 
-Die veröffentlichte Endrangliste wird als feste Momentaufnahme gespeichert. Sie erscheint auf der Turnierseite im Reiter **Rangliste** – unabhängig davon, ob die Teilnehmerliste öffentlich ist – und zeigt Vereinslogo und PTM-Logo. Mit **PDF herunterladen** entsteht ein druckfertiges PDF direkt im Browser.
+Die veröffentlichte Endrangliste wird als feste Momentaufnahme gespeichert. Sie erscheint auf der Turnierseite im Reiter **Rangliste** – unabhängig davon, ob die Teilnehmerliste öffentlich ist – und zeigt Vereinslogo und PTM-Logo. Mit **PDF herunterladen** entsteht ein druckfertiges PDF direkt im Browser, mit denselben Spalten wie am Bildschirm (siehe [Spalten der Rangliste](#spalten-der-rangliste)).
 
 Die Benachrichtigung geht als Postbox-Nachricht, Push und kurze E-Mail mit Link an alle bestätigten Teilnehmer; einen Anhang gibt es nicht. Ein zweiter Versand ist über **Endrangliste erneut veröffentlichen** möglich und muss ausdrücklich bestätigt werden. Bei privaten Turnieren setzt der Versand einen aktiven Freigabe-Link voraus, damit die Teilnehmer die Rangliste öffnen können.
 

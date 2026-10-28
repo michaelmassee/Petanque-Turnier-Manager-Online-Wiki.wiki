@@ -24,7 +24,7 @@ Der Live-Link ist persönlich. Er sollte nicht öffentlich geteilt werden, weil 
 | **Meine Anmeldung** | Anmeldestatus, Team und Mitspieler. Bei Mêlée-Turnieren werden auch online ausgeloste Teampartner genannt. |
 | **Aktuelle Partie** | Runde, Gegner, Bahn und – falls schon erfasst – das Ergebnis. Ein **Freilos** wird als solches angezeigt. |
 | **Meine Partien** | Alle bisherigen Partien mit Ergebnis, Sieg oder Niederlage. |
-| **Rangliste** | Eigener Platz sowie die vollständige Rangliste mit den Wertungsspalten des Turniersystems, zum Beispiel Siege, Punktedifferenz und Buchholz/Feinbuchholz beim Schweizer System. Bei K.-o.-Turnieren entfällt die Rangliste. |
+| **Rangliste** | Eigener Platz sowie die vollständige Rangliste mit den Wertungsspalten des Turniersystems, zum Beispiel Siege, Punktedifferenz und Buchholz/Feinbuchholz beim Schweizer System (siehe [Spalten der Rangliste](Turnier-starten#spalten-der-rangliste)). Bei K.-o.-Turnieren entfällt die Rangliste. |
 
 Zusätzlich zeigt die Ansicht Hinweise wie „Das Turnier hat noch nicht begonnen", „Du pausierst gerade. Für neue Runden wirst du nicht ausgelost." oder „Das Turnier ist beendet." Über **Aktualisieren** lässt sich der Stand jederzeit neu laden.
 
