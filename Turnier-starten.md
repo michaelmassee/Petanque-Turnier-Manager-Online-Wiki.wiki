@@ -23,6 +23,16 @@ Dieselbe Kennzeichnung siehst du schon beim Anlegen in der [Turnierverwaltung](T
 
 > Ist ein Turnier mit einem LibreOffice-Turnierdokument verbunden, führt das Dokument das Turnier. Online-Start, Auslosung und Ergebniseingabe sind dann in diesem Bereich gesperrt; der Bereich zeigt den Hinweis „Dieses Turnier wird nicht online durchgeführt".
 
+## Schnellstart
+
+Für ein spontanes Turnier – etwa einen Trainingsabend – gibt es im Menü unter „Turniere" den Eintrag **⚡ Schnellstart**. Dort wählst du eine Vorlage, und das Turnier wird ohne weitere Fragen angelegt und sofort gestartet:
+
+- Supermêlée Doublette oder Triplette
+- Schweizer Tête, Doublette oder Triplette
+- Formule X Doublette, Jeder gegen Jeden Doublette, K.O. Doublette
+
+Ein Schnellstart-Turnier ist immer **privat**, es erscheint also nicht in der öffentlichen Turnierliste. Es heißt wie die Vorlage mit dem heutigen Datum (z. B. „Supermêlée Doublette 2026-10-28"), als Ort wird dein Verein aus dem Profil eingetragen (ohne Verein „Schnellstart"). Danach landest du direkt hier in „Turnier starten": Spieler über [Neue Teilnehmer am Turniertag hinzufügen](#neue-teilnehmer-am-turniertag-hinzufügen) nachmelden und die erste Runde auslosen. Name, Ort und alle weiteren Einstellungen kannst du jederzeit in der [Turnierverwaltung](Turnierverwaltung) ändern.
+
 ## Grundprinzip: bestätigt und aktiv
 
 Für eine Auslosung zählen nur **bestätigte und aktive** Meldungen.
