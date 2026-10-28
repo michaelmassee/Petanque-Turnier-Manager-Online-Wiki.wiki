@@ -25,13 +25,9 @@ Dieselbe Kennzeichnung siehst du schon beim Anlegen in der [Turnierverwaltung](T
 
 ## Schnellstart
 
-Für ein spontanes Turnier – etwa einen Trainingsabend – gibt es im Menü unter „Turniere" den Eintrag **⚡ Schnellstart**. Dort wählst du eine Vorlage, und das Turnier wird ohne weitere Fragen angelegt und sofort gestartet:
+Für ein spontanes Turnier – etwa einen Trainingsabend – gibt es im Menü unter „Turniere" den Eintrag **⚡ Schnellstart**. Dort wählst du zuerst die **Formation** (Tête, Doublette oder Triplette, vorausgewählt ist Doublette) und dann das **System** – Supermêlée, Schweizer, Formule X, Jeder gegen Jeden oder K.O. Supermêlée gibt es nicht als Tête und wird dann ausgeblendet. Mit dem Klick auf das System wird das Turnier ohne weitere Fragen angelegt und sofort gestartet.
 
-- Supermêlée Doublette oder Triplette
-- Schweizer Tête, Doublette oder Triplette
-- Formule X Doublette, Jeder gegen Jeden Doublette, K.O. Doublette
-
-Ein Schnellstart-Turnier ist immer **privat**, es erscheint also nicht in der öffentlichen Turnierliste. Es heißt wie die Vorlage mit dem heutigen Datum (z. B. „Supermêlée Doublette 2026-10-28"), als Ort wird dein Verein aus dem Profil eingetragen (ohne Verein „Schnellstart"). Danach landest du direkt hier in „Turnier starten": Spieler über [Neue Teilnehmer am Turniertag hinzufügen](#neue-teilnehmer-am-turniertag-hinzufügen) nachmelden und die erste Runde auslosen. Name, Ort und alle weiteren Einstellungen kannst du jederzeit in der [Turnierverwaltung](Turnierverwaltung) ändern.
+Ein Schnellstart-Turnier ist immer **privat**, es erscheint also nicht in der öffentlichen Turnierliste. Es heißt wie System und Formation mit dem heutigen Datum (z. B. „Supermêlée Doublette 2026-10-28"), als Ort wird dein Verein aus dem Profil eingetragen (ohne Verein „Schnellstart"). Danach landest du direkt hier in „Turnier starten": Spieler über [Neue Teilnehmer am Turniertag hinzufügen](#neue-teilnehmer-am-turniertag-hinzufügen) nachmelden und die erste Runde auslosen. Name, Ort und alle weiteren Einstellungen kannst du jederzeit in der [Turnierverwaltung](Turnierverwaltung) ändern.
 
 ## Grundprinzip: bestätigt und aktiv
 
