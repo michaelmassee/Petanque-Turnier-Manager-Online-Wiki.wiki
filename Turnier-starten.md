@@ -139,7 +139,9 @@ Unterhalb der Teilnehmerliste können Nachmeldungen direkt erfasst werden, auch 
 
 Bei Lizenzpflicht kommt je Person die Lizenznummer dazu. Trägst du bei Partner 2 etwas ein, muss der Name vollständig sein.
 
-Die Nachmeldung wird als bestätigte Meldung ohne E-Mail-Adresse angelegt und ist sofort aktiv. Sie wird jedoch erst bei der **nächsten** erzeugten Runde ausgelost; eine bereits offene Runde bleibt unverändert.
+Beim Tippen von Vor- oder Nachname erscheinen Vorschläge aus den registrierten Benutzern, wie bei der [Online-Anmeldung](Online-Anmeldung#registrierte-spieler-auswählen). Wählst du einen Vorschlag, übernimmt das Formular Name und Lizenznummer und verknüpft die Meldung mit dem Konto: Der Spieler sieht das Turnier dann unter **Live → Meine Turniere** und bekommt eine Bestätigungsmail mit seinem Live-Link. Eine freie Eingabe bleibt möglich, etwa für Spieler ohne Konto; ändert sich der Name nach der Auswahl, wird die Verknüpfung wieder gelöst. Beim Wechsel zu einem anderen Turnier wird das Formular geleert.
+
+Ohne ausgewähltes Konto wird die Nachmeldung als bestätigte Meldung ohne E-Mail-Adresse angelegt. In beiden Fällen ist sie sofort aktiv. Sie wird jedoch erst bei der **nächsten** erzeugten Runde ausgelost; eine bereits offene Runde bleibt unverändert.
 
 **Beispiel:** Nach Runde 1 meldet sich Jana Müller nach. Die Ergebnisse von Runde 1 werden vollständig eingetragen. Jana wird unter „Teilnehmer" ergänzt und ist aktiv. Beim Start von Runde 2 berücksichtigt die Auslosung Jana automatisch.
 
