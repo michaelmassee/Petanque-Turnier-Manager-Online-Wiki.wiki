@@ -181,17 +181,16 @@ Ein Doublette-Turnier beginnt mit 32 bestätigten Teams. Beim Einschreiben fehle
 
 Für ein Doublette-Supermêlée stehen 16 Spieler bereit. Alle werden aktiv gesetzt und die erste Runde ausgelost. Nach Runde 2 muss ein Spieler gehen: Sein Häkchen wird entfernt, bevor Runde 3 erzeugt wird. Der Spieler bleibt mit seinen bisherigen Ergebnissen in der Historie, wird aber für die neue Runde nicht mehr eingeplant. Kommt später ein neuer Spieler hinzu, kann er über „Spieler hinzufügen" aufgenommen werden und spielt ab der folgenden Runde mit.
 
-## Turnierseite, Bildschirm-Anzeige und Ankündigung
+## Turnierseite und Ankündigung
 
-Unter der Turnierauswahl steht der Kasten **Turnierseite**:
+Unter der Turnierauswahl steht der Kasten mit der Turnierseite. Es gibt nur eine Turnierseite: eine reine Anzeige **ohne Menü und ohne Bedienelemente**, gedacht für Spieler und Zuschauer am Handy ebenso wie für einen zweiten Bildschirm oder Beamer vor Ort.
 
-- **Öffnen** zeigt die Turnierseite mit Ankündigung, aktueller Runde, Rangliste und vergangenen Runden. Sie ist für Spieler und Zuschauer gedacht.
+- **Anzeige für Bildschirm** öffnet die Turnierseite mit Ankündigung, aktueller Runde und Rangliste. Auf großen Bildschirmen im Querformat stehen Runde und Rangliste nebeneinander und laufen von selbst durch. Die Seite aktualisiert sich selbst. Der Button **Vollbild** oben rechts schaltet in den Vollbildmodus und verschwindet dann; auf dem Handy wird er nicht angezeigt.
 - **Teilen** verschickt den Link zur Turnierseite. Spielplan und Rangliste sind dort für alle sichtbar, sobald die Teilnehmerliste öffentlich ist.
-- **Anzeige für Bildschirm** öffnet dieselben Inhalte als reine Anzeige **ohne Menü und ohne Bedienelemente**, z. B. für einen zweiten Bildschirm oder Beamer vor Ort. Auf großen Bildschirmen stehen aktuelle Runde und Rangliste nebeneinander, darunter der Turnierverlauf mit allen vergangenen Runden. Die Anzeige aktualisiert sich selbst. Der Button **Vollbild** oben rechts schaltet in den Vollbildmodus und verschwindet dann.
 
-**Private Turniere** (nicht in der öffentlichen Turnierliste): Der geteilte Link und die Bildschirm-Anzeige enthalten den Freigabe-Schlüssel des Turniers, damit sie auch ohne Anmeldung funktionieren, etwa auf einem Rechner vor Ort. Wer den Link hat, sieht Spielplan und Rangliste. Ein kurzer Hinweis im Kasten erklärt das. **Teilen** und **Anzeige für Bildschirm** aktivieren dafür den Freigabe-Link. Deaktivierst du ihn in der Turnierverwaltung, funktionieren diese Links nicht mehr; beim nächsten Teilen entsteht ein neuer Schlüssel.
+**Private Turniere** (nicht in der öffentlichen Turnierliste): Die Anzeige und der geteilte Link enthalten den Freigabe-Schlüssel des Turniers, damit sie auch ohne Anmeldung funktionieren, etwa auf einem Rechner vor Ort. Wer den Link hat, sieht Spielplan und Rangliste. Ein kurzer Hinweis im Kasten erklärt das. **Teilen** und **Anzeige für Bildschirm** aktivieren dafür den Freigabe-Link. Deaktivierst du ihn in der Turnierverwaltung, funktionieren diese Links nicht mehr; beim nächsten Teilen entsteht ein neuer Schlüssel.
 
-Darunter steht die **Ankündigung** („Mitteilung an alle Teilnehmer", höchstens 300 Zeichen). Du kannst sie schon **vor dem Turnierstart** schreiben, etwa „Einschreiben bis 9:30 Uhr". Sie erscheint in der [Live-Ansicht](Live-Ansicht), auf der Turnierseite und auf der Bildschirm-Anzeige, bis du sie löschst oder das Turnier abschließt. Spieler mit Live-Benachrichtigung erhalten sie sofort als Push.
+Darunter steht die **Ankündigung** („Mitteilung an alle Teilnehmer", höchstens 300 Zeichen). Du kannst sie schon **vor dem Turnierstart** schreiben, etwa „Einschreiben bis 9:30 Uhr". Sie erscheint in der [Live-Ansicht](Live-Ansicht) und auf der Turnierseite, bis du sie löschst oder das Turnier abschließt. Spieler mit Live-Benachrichtigung erhalten sie sofort als Push.
 
 ## Checkliste vor jeder neuen Runde
 
@@ -201,4 +200,4 @@ Darunter steht die **Ankündigung** („Mitteilung an alle Teilnehmer", höchste
 - Erfüllt die aktive Spielerzahl die Anforderungen von System und Formation?
 - Wurde bei Mêlée die Team-Auslosung vorgenommen?
 
-Während des Turniers zeigt die [Turnierseite](#turnierseite-bildschirm-anzeige-und-ankündigung) die Runden und den aktuellen Stand; gemeldete Spieler sehen ihre Partien in der [Live-Ansicht](Live-Ansicht), sofern sie in der Turnierverwaltung freigeschaltet ist. Nach dem Turnier ersetzt die veröffentlichte Endrangliste den Spielplan auf der Turnierseite.
+Während des Turniers zeigt die [Turnierseite](#turnierseite-und-ankündigung) die Runden und den aktuellen Stand; gemeldete Spieler sehen ihre Partien in der [Live-Ansicht](Live-Ansicht), sofern sie in der Turnierverwaltung freigeschaltet ist. Nach dem Turnier ersetzt die veröffentlichte Endrangliste den Spielplan auf der Turnierseite.
