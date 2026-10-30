@@ -148,7 +148,7 @@ Die vollständige Schritt-für-Schritt-Anleitung mit Beispiel, Hintergrundbild, 
 
 | Einstellung | Wirkung |
 |---|---|
-| **Max. Meldungen** | Obergrenze für Meldungen. Der Wert `0` bedeutet keine feste Begrenzung. Bei Formée zählt eine Anmeldung als Team; bei Einzelanmeldungen zählt die einzelne Meldung. |
+| **Max. Meldungen** | Obergrenze für Meldungen. Der Wert `0` bedeutet keine feste Begrenzung. Bei Formée zählt eine Anmeldung als Team; bei Einzelanmeldungen zählt die einzelne Meldung. Zum Schutz vor Missbrauch nimmt ein Turnier unabhängig davon höchstens so viele Meldungen an (inkl. Warteliste), wie das **Teilnehmer-Limit** deines Kontos erlaubt – standardmäßig 70; mehr kann ein Admin in der Benutzerverwaltung freigeben. |
 | **Warteliste ermöglichen** | Ist die Obergrenze erreicht, können neue Meldungen auf die Warteliste gelangen. Ohne Warteliste ist die Anmeldung bei voller Kapazität geschlossen. |
 | **Anmeldung möglich ab** | Startzeitpunkt der Online-Anmeldung. Vorher sehen Interessierte noch keine aktive Anmeldung. |
 | **Meldefrist** | Endzeitpunkt der Online-Anmeldung. Danach werden keine neuen Online-Meldungen angenommen. |
