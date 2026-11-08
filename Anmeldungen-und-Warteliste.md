@@ -30,7 +30,9 @@ In der geschützten Liste lassen sich die Angaben einer Anmeldung prüfen und be
 
 Der gewählte Tarif wird mit Name und Betrag bei der Anmeldung gespeichert. Auch wenn ein Veranstalter einen Tarif später umbenennt, deaktiviert oder entfernt, bleiben bereits gespeicherte Tarifangaben nachvollziehbar.
 
-Freiwillige Teilnehmerfragen werden für Hauptspieler und – bei Formée-Teams – für die jeweiligen Partner getrennt angezeigt. Die Antworten sind in der Liste und im CSV-Export sichtbar. Wird eine Frage in der Turnierverwaltung entfernt, entfernt die Anwendung auch die dazugehörigen Antworten aus bestehenden Anmeldungen.
+Teilnehmerfragen werden für Hauptspieler und – bei Formée-Teams – für die jeweiligen Partner getrennt angezeigt. Die Antworten sind in der Liste und im CSV-Export sichtbar. Wird eine Frage in der Turnierverwaltung entfernt, entfernt die Anwendung auch die dazugehörigen Antworten aus bestehenden Anmeldungen.
+
+Bei Auswahlfragen (z. B. Essen) zeigt die Liste darüber die Zählung je Eintrag über offene und bestätigte Meldungen, ohne Warteliste, und wie viele Spieler noch **ohne Auswahl** sind – etwa ältere oder von der Turnierleitung eingetragene Meldungen. Der Filter **Frage beantwortet** bietet jeden Eintrag einzeln an, der CSV-Export enthält den gewählten Eintrag.
 
 Die Funktion „Alle bestätigen" ist sinnvoll, wenn keine manuelle Prüfung erforderlich ist und die offenen Meldungen bereits vollständig kontrolliert wurden. Bei Lizenzpflicht, unvollständigen Teams oder besonderen Zahlungsbedingungen sollten Meldungen einzeln geprüft werden.
 
