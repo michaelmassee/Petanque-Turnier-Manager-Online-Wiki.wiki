@@ -22,7 +22,7 @@ Abgelehnte Meldungen gelten als inaktiv: Sie blockieren keinen Teamnamen, zähle
 
 ## Filter
 
-Über der Liste stehen eine Suche (**Name oder Team suchen**) und Filter für Status, Tarif, Teilnehmerfragen, Nachrichten an die Turnierleitung und VIP (**Alle Meldungen**, **Nur VIP**, **Ohne VIP**). Alle Filter werden gemeinsam zurückgesetzt und beim Wechsel des Turniers geleert.
+Über der Liste stehen eine Suche (**Name oder Team suchen**) und Filter für Status, Tarif, Teilnehmerfragen, Nachrichten an die Turnierleitung und VIP (**Alle Meldungen**, **Nur VIP**, **Ohne VIP**, **VIP Gold**, **VIP Silber**, **VIP Bronze**). Alle Filter werden gemeinsam zurückgesetzt und beim Wechsel des Turniers geleert.
 
 ## Meldungen bearbeiten
 
@@ -36,7 +36,7 @@ Bei Auswahlfragen (z. B. Essen) zeigt die Liste darüber die Zählung je Eintrag
 
 Die Funktion „Alle bestätigen" ist sinnvoll, wenn keine manuelle Prüfung erforderlich ist und die offenen Meldungen bereits vollständig kontrolliert wurden. Bei Lizenzpflicht, unvollständigen Teams oder besonderen Zahlungsbedingungen sollten Meldungen einzeln geprüft werden.
 
-Mit **VIP an** bzw. **VIP aus** wird eine Meldung als VIP markiert, etwa für Ehrengäste, Sponsoren oder Titelverteidiger. VIP-Meldungen tragen in der Verwaltung und in der öffentlichen Teilnehmerliste ein goldenes VIP-Badge. Die Kennzeichnung ist eine organisatorische Hilfe und ersetzt nicht die aktive Teilnehmerprüfung vor dem Start des Turniers.
+Über die Auswahl **VIP-Stufe** in jeder Zeile (oder im Bearbeiten-Dialog) bekommt eine Meldung Vorrang, etwa für Ehrengäste, Sponsoren oder Titelverteidiger. Es gibt drei Stufen: **VIP Gold** vor **VIP Silber** vor **VIP Bronze** vor Meldungen **ohne VIP**. Die Zwischenstufen passen z. B., wenn bei einer Doublette nur ein Spieler Vorrang hat („halbes VIP“). VIP-Meldungen tragen in der Verwaltung und in der öffentlichen Teilnehmerliste ein Badge in der Farbe ihrer Stufe; das **?** neben der Auswahl erklärt die Regeln. Die Kennzeichnung ist eine organisatorische Hilfe und ersetzt nicht die aktive Teilnehmerprüfung vor dem Start des Turniers.
 
 Bei Anmeldungen mit hinterlegter **Setzposition** berücksichtigt die Mêlée- und Supermêlée-Auslosung diese: Spieler mit gleicher Setzposition kommen nicht ins selbe Team (siehe [Turnier starten](Turnier-starten#besonderheit-mêlée)).
 
@@ -68,16 +68,17 @@ Einen Startplatz belegen nur **Offen** und **Bestätigt**. Eine offene Meldung h
 | nein | nein | ja | Bestätigt | Warteliste |
 | nein | ja | nein | Offen | wird abgewiesen („ausgebucht“) |
 | nein | ja | ja | Offen | Warteliste |
-| ja | nein | nein | Bestätigt | Bestätigt; die zuletzt gemeldete Nicht-VIP-Meldung wird **storniert** |
-| ja | nein | ja | Bestätigt | Bestätigt; die zuletzt gemeldete Nicht-VIP-Meldung rückt auf die **Warteliste** |
-| ja | ja | nein | Offen | Offen; die zuletzt gemeldete Nicht-VIP-Meldung wird **storniert** |
-| ja | ja | ja | Offen | Offen; die zuletzt gemeldete Nicht-VIP-Meldung rückt auf die **Warteliste** |
+| ja | nein | nein | Bestätigt | Bestätigt; eine niedriger eingestufte Meldung (siehe unten) wird **storniert** |
+| ja | nein | ja | Bestätigt | Bestätigt; eine niedriger eingestufte Meldung (siehe unten) rückt auf die **Warteliste** |
+| ja | ja | nein | Offen | Offen; eine niedriger eingestufte Meldung (siehe unten) wird **storniert** |
+| ja | ja | ja | Offen | Offen; eine niedriger eingestufte Meldung (siehe unten) rückt auf die **Warteliste** |
 
 Ergänzungen:
 
 - **VIP vergibt nur die Turnierleitung.** Bei Selbstanmeldungen wird ein VIP-Wunsch ignoriert, damit niemand andere Teams verdrängen kann.
-- **Verdrängt wird** die zuletzt gemeldete Meldung ohne VIP, die einen Startplatz belegt (Offen oder Bestätigt). Das betroffene Team erhält eine E-Mail. Belegen nur noch VIP-Meldungen die Plätze, verdrängt eine weitere VIP-Meldung niemanden. Sie landet dann wie eine normale Meldung auf der Warteliste oder wird abgewiesen.
-- **VIP nachträglich einschalten:** Steht die Meldung auf der Warteliste, bekommt sie einen Platz, sofern einer frei ist oder eine Nicht-VIP-Meldung verdrängt werden kann. Sie wird dann wie beim Nachrücken **Offen**, wenn eine Bestätigung erforderlich ist, sonst **Bestätigt**. Stornierte oder abgelehnte Meldungen bleiben trotz VIP unverändert.
+- **Verdrängt wird** unter den Meldungen mit Startplatz (Offen oder Bestätigt) die mit der niedrigsten Stufe unterhalb der eigenen – zuerst Meldungen ohne VIP, dann Bronze, dann Silber –, bei gleicher Stufe die zuletzt gemeldete. Das betroffene Team erhält eine E-Mail. Gleiche oder höhere Stufen werden nie verdrängt: Belegen nur noch gleich- oder höherrangige Meldungen die Plätze, landet die neue Meldung wie eine normale auf der Warteliste oder wird abgewiesen.
+- **Reihenfolge der Warteliste:** Höhere Stufen stehen vorn, innerhalb einer Stufe zählt der Meldezeitpunkt. In dieser Reihenfolge rücken Meldungen nach.
+- **VIP nachträglich vergeben oder hochstufen:** Steht die Meldung auf der Warteliste, bekommt sie einen Platz, sofern einer frei ist oder eine Meldung mit niedrigerer Stufe verdrängt werden kann. Sie wird dann wie beim Nachrücken **Offen**, wenn eine Bestätigung erforderlich ist, sonst **Bestätigt**. Stornierte oder abgelehnte Meldungen bleiben trotz VIP unverändert. Herabstufen oder Ausschalten ändert nur die Stufe; niemand wird verschoben.
 - **Manuelle Meldungen der Turnierleitung** folgen derselben Matrix. Beim schnellen Hinzufügen unter [Turnier starten](Turnier-starten) wird die Meldung sofort bestätigt, auch wenn eine Bestätigung erforderlich ist.
 
 ### Nachrücken von der Warteliste
