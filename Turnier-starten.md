@@ -80,7 +80,7 @@ Sind alle Begegnungen einer Runde erfasst, ist sie abgeschlossen. Erst dann wird
 
 Vor jeder weiteren Auslosung nochmals die aktiven Teilnehmer kontrollieren. Danach „Nächste Runde starten" wählen. Die Paarungen und die Rangliste werden mit den Ergebnissen der abgeschlossenen Runden fortgeschrieben.
 
-Vergangene Runden bleiben aufklappbar. Die Rangliste kann ebenfalls aufgeklappt werden. Sie zeigt je nach Turniersystem alle Spalten, die für die Wertung zählen (siehe [Spalten der Rangliste](#spalten-der-rangliste)).
+Vergangene Runden bleiben aufklappbar. Ist das Turnier **beendet**, stehen alle Runden nur noch zugeklappt unter **Runden**, jeweils als Tabelle wie die Spielrunde im PTM Desktop (ggf. Bahn bzw. Stufe, Team A, Team B, Ergebnis) und ohne Eingabefelder; Ergebnisse lassen sich erst nach **Turnier wieder aufnehmen** ändern. Die Rangliste kann ebenfalls aufgeklappt werden. Sie zeigt je nach Turniersystem alle Spalten, die für die Wertung zählen (siehe [Spalten der Rangliste](#spalten-der-rangliste)).
 
 #### Spalten der Rangliste
 
