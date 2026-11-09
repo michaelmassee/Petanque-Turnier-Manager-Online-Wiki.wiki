@@ -26,6 +26,12 @@ Angemeldete Benutzer bekommen beim Tippen von Vor- oder Nachname eines Mitspiele
 
 Eine freie Eingabe bleibt immer möglich, etwa für Spieler ohne Konto. Wird der Name nach der Auswahl geändert, löst das die Verknüpfung mit dem ausgewählten Konto wieder.
 
+## Teilnehmerfragen beantworten
+
+Hat der Veranstalter Auswahlfragen eingerichtet, wähle für jeden gemeldeten Spieler genau einen Eintrag pro Frage. Zum Beispiel kann bei einer Doublette eine Person Schinken-Salami-Pizzabrötchen und die andere vegetarische Pizzabrötchen wählen. Wenn du nichts möchtest, wähle den dafür vorgesehenen Eintrag, etwa **Ich möchte nichts essen**. **Bitte wählen …** ist noch keine Antwort; Auswahlfragen müssen vor dem Absenden beantwortet sein. Unabhängige Ankreuzfragen bleiben freiwillig.
+
+Ein Beispiel und die Einrichtung für Veranstalter stehen unter [Fragetyp „Auswahl“](Fragetyp-Auswahl).
+
 ## Nachricht an die Turnierleitung
 
 Im Anmeldeformular kann eine kurze private Nachricht an die Turnierleitung eingetragen werden. Sie ist ausschließlich in der geschützten Anmeldungsverwaltung sichtbar und erscheint nicht in öffentlichen Teilnehmerlisten.

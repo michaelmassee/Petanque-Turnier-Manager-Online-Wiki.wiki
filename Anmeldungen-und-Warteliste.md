@@ -26,13 +26,15 @@ Abgelehnte Meldungen gelten als inaktiv: Sie blockieren keinen Teamnamen, zähle
 
 ## Meldungen bearbeiten
 
-In der geschützten Liste lassen sich die Angaben einer Anmeldung prüfen und bei Bedarf korrigieren. Je nach Turnierkonfiguration gehören dazu Spieler- und Teamnamen, Verein, Lizenznummern, Kontaktdaten, Startgeld-Tarife pro Spieler, freiwillige Teilnehmerfragen und private Nachricht an die Turnierleitung.
+In der geschützten Liste lassen sich die Angaben einer Anmeldung prüfen und bei Bedarf korrigieren. Je nach Turnierkonfiguration gehören dazu Spieler- und Teamnamen, Verein, Lizenznummern, Kontaktdaten, Startgeld-Tarife pro Spieler, zusätzliche Teilnehmerfragen und private Nachricht an die Turnierleitung.
 
 Der gewählte Tarif wird mit Name und Betrag bei der Anmeldung gespeichert. Auch wenn ein Veranstalter einen Tarif später umbenennt, deaktiviert oder entfernt, bleiben bereits gespeicherte Tarifangaben nachvollziehbar.
 
 Teilnehmerfragen werden für Hauptspieler und – bei Formée-Teams – für die jeweiligen Partner getrennt angezeigt. Die Antworten sind in der Liste und im CSV-Export sichtbar. Wird eine Frage in der Turnierverwaltung entfernt, entfernt die Anwendung auch die dazugehörigen Antworten aus bestehenden Anmeldungen.
 
 Bei Auswahlfragen (z. B. Essen) zeigt die Liste darüber die Zählung je Eintrag über offene und bestätigte Meldungen, ohne Warteliste, und wie viele Spieler noch **ohne Auswahl** sind – etwa ältere oder von der Turnierleitung eingetragene Meldungen. Der Filter **Frage beantwortet** bietet jeden Eintrag einzeln an, der CSV-Export enthält den gewählten Eintrag.
+
+Das Beispiel [Fragetyp „Auswahl“: Pizzabrötchen für den Turniertag](Fragetyp-Auswahl) erklärt die Einrichtung, getrennte Antworten pro Spieler und die Mengenplanung für den Thekendienst.
 
 Die Funktion „Alle bestätigen" ist sinnvoll, wenn keine manuelle Prüfung erforderlich ist und die offenen Meldungen bereits vollständig kontrolliert wurden. Bei Lizenzpflicht, unvollständigen Teams oder besonderen Zahlungsbedingungen sollten Meldungen einzeln geprüft werden.
 

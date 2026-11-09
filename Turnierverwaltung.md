@@ -188,11 +188,13 @@ Gibt es mehrere aktive Tarife, wählt jede angemeldete Person ihren Tarif selbst
 
 ## Zusätzliche Teilnehmerfragen
 
-Unter **Zusätzliche Teilnehmerfragen** können bis zu zehn freiwillige Checkbox-Fragen angelegt werden, etwa „Vegetarisches Essen?" oder „Ich benötige einen Stellplatz." Jede Frage hat einen **Fragetext** als Pflichtfeld (2 bis 250 Zeichen). Die Nummerierung „Frage 1", „Frage 2" und so weiter dient nur der Bearbeitung; maßgeblich für Teilnehmer ist der eingegebene Fragetext.
+Unter **Zusätzliche Teilnehmerfragen** können bis zu zehn Fragen angelegt werden: freiwillige Ankreuzfragen, etwa „Ich benötige einen Stellplatz“, oder Auswahlfragen mit genau einer Antwort pro Spieler, etwa zur Essensart. Jede Frage hat einen **Fragetext** als Pflichtfeld (2 bis 250 Zeichen). Die Nummerierung „Frage 1", „Frage 2" und so weiter dient nur der Bearbeitung; maßgeblich für Teilnehmer ist der eingegebene Fragetext.
 
 Die Fragen erscheinen bei der Online- und der manuellen Anmeldung für jeden tatsächlich gemeldeten Spieler: Hauptspieler sowie – bei Formée-Teams – Partner und Partner 2. Eine nicht angekreuzte Checkbox bedeutet keine bejahende Antwort; sie blockiert die Anmeldung nicht. Die Turnierleitung sieht bejahte Antworten mit der zugehörigen Person in der Anmeldungsverwaltung und im CSV-Export.
 
 Über den **Fragetyp** wird aus einer Frage eine **Auswahl (Pflicht)**, etwa „Essen“ mit den Einträgen „Schinken-Salami-Pizzabrötchen“, „Vegetarische Pizzabrötchen“ und „Ich möchte nichts essen“. Eine Auswahlfrage hat 2 bis 20 Einträge (je bis 80 Zeichen), die mit **Eintrag hinzufügen** und **Eintrag entfernen** gepflegt werden. Bei der Online-Anmeldung muss jeder gemeldete Spieler genau einen Eintrag wählen; das Feld startet leer mit „Bitte wählen …“, damit niemand ungefragt einem Eintrag zugerechnet wird. Trägt die Turnierleitung eine Meldung selbst ein, ist die Auswahl freiwillig. In den **Anmeldungen** steht über der Liste die Zählung je Eintrag (z. B. für den Einkauf) sowie die Zahl der Spieler **ohne Auswahl**.
+
+Die Schritt-für-Schritt-Anleitung [Fragetyp „Auswahl“: eine Antwort pro Spieler](Fragetyp-Auswahl) zeigt am Pizzabrötchen-Beispiel, wie drei einzelne Checkboxen durch eine eindeutige Auswahl ersetzt werden und wie der Thekendienst die Mengen abliest.
 
 Nicht mehr benötigte Fragen lassen sich mit **Frage entfernen** löschen. Bereits gespeicherte Antworten zu dieser Frage – bzw. bei **Eintrag entfernen** zu diesem Eintrag – werden dann aus den Anmeldungen entfernt; deshalb sollte eine Frage erst nach der Auswertung gelöscht werden.
 

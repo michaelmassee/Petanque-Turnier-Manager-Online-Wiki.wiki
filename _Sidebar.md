@@ -11,6 +11,7 @@
 **Für Turnierleiter**
 
 [Turnierverwaltung](Turnierverwaltung)
+[Fragetyp „Auswahl“](Fragetyp-Auswahl)
 [Flyer erstellen](Flyer-erstellen)
 [QR-Code für Turnieranmeldung](QR-Code-fuer-Turnieranmeldung)
 [Anmeldungen und Warteliste](Anmeldungen-und-Warteliste)
