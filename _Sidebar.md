@@ -14,6 +14,7 @@
 [Flyer erstellen](Flyer-erstellen)
 [QR-Code für Turnieranmeldung](QR-Code-fuer-Turnieranmeldung)
 [Anmeldungen und Warteliste](Anmeldungen-und-Warteliste)
+[VIP-Stufen: Gold, Silber und Bronze](VIP-Stufen)
 [Turnier starten](Turnier-starten)
 [App, Postbox und Benachrichtigungen](App-und-Benachrichtigungen)
 [Desktop-Integration und API](Desktop-Integration-und-API)

@@ -30,6 +30,14 @@ Eine freie Eingabe bleibt immer möglich, etwa für Spieler ohne Konto. Wird der
 
 Im Anmeldeformular kann eine kurze private Nachricht an die Turnierleitung eingetragen werden. Sie ist ausschließlich in der geschützten Anmeldungsverwaltung sichtbar und erscheint nicht in öffentlichen Teilnehmerlisten.
 
+## VIP und Reihenfolge der Warteliste
+
+VIP-Stufen vergibt ausschließlich die Turnierleitung für die gesamte Meldung. Bei der Selbstanmeldung kannst du keine VIP-Stufe wählen. Für Warteliste und automatisches Nachrücken gilt **Gold → Silber → Bronze → ohne VIP**, innerhalb derselben Stufe zählt der frühere Meldezeitpunkt.
+
+Bei einem vollen Turnier kann eine von der Turnierleitung vergebene höhere VIP-Stufe eine Meldung mit niedrigerer Stufe verdrängen. Die betroffene Meldung kommt auf die Warteliste oder wird, wenn es keine Warteliste gibt, storniert; das Team wird per E-Mail informiert. Gleiche oder höhere Stufen werden nicht verdrängt. VIP garantiert keinen Startplatz und ersetzt keine erforderliche Bestätigung durch die Turnierleitung.
+
+Die ausführlichen Regeln und Beispiele stehen unter [VIP-Stufen: Gold, Silber und Bronze](VIP-Stufen). Bei Fragen zu deiner Einstufung oder deinem Anmeldestatus wende dich an die Turnierleitung.
+
 ## Stornieren
 
 Die Bestätigungsmail enthält einen persönlichen Link zur Stornierung. Damit kann eine Anmeldung ohne Passwort zurückgezogen werden. Ist die Anmeldung mit dem eigenen Benutzerkonto verknüpft, steht in der Teilnehmerliste der Turnierseite neben der eigenen Meldung außerdem **Absagen**.

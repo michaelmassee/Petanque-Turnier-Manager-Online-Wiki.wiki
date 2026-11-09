@@ -16,6 +16,18 @@ Prüfe zunächst den Spam-Ordner. Falls die Mail weiterhin fehlt, wende dich mit
 
 Nutze den persönlichen Stornierungslink aus der Bestätigungsmail oder – bei einer mit deinem Konto verknüpften Anmeldung – **Absagen** in der Teilnehmerliste der Turnierseite. Änderungen, die den Teamnamen oder Mitspieler betreffen, klärst du am besten direkt mit der Turnierleitung.
 
+## Was bedeuten VIP Gold, Silber und Bronze?
+
+Die Turnierleitung vergibt eine Stufe für die gesamte Meldung. Die Reihenfolge ist **Gold → Silber → Bronze → ohne VIP**. Sie gilt für Warteliste und Nachrücken; innerhalb derselben Stufe zählt der Meldezeitpunkt. Bei voller Kapazität kann eine höhere Stufe eine niedrigere verdrängen. Bisherige VIP-Meldungen wurden zu Gold. Ausführliche Regeln: [VIP-Stufen](VIP-Stufen).
+
+## Kann meine bestätigte Meldung durch VIP verdrängt werden?
+
+Ja, eine Meldung mit niedrigerer Stufe kann bei voller Kapazität durch eine höhere VIP-Stufe verdrängt werden. Bei mehreren Kandidaten trifft es die neueste Meldung der niedrigsten Stufe. Sie kommt auf die Warteliste oder wird ohne Warteliste storniert; das Team wird per E-Mail informiert. Gleiche oder höhere Stufen bleiben geschützt. Siehe [Verdrängung bei vollem Turnier](VIP-Stufen#verdrängung-bei-vollem-turnier).
+
+## Muss ich die neue VIP-Logik vor meinem Turnier testen?
+
+Ja. Prüfe sie zuerst in einem privaten Testturnier mit Testmeldungen und eigenen E-Mail-Adressen. Teste insbesondere Verdrängung mit und ohne Warteliste, die Nachrückreihenfolge und nachträgliche Stufenänderungen. Die Auswahl in der Meldezeile speichert sofort. Den Testablauf findest du unter [Vor dem Turniereinsatz testen](VIP-Stufen#vor-dem-turniereinsatz-testen).
+
 ## Warum sehe ich in der Live-Ansicht keine Paarungen?
 
 Die Turnierleitung muss die Live-Ansicht für ihr Turnier freischalten. Ist sie nicht freigeschaltet, zeigt der Live-Link „Live-Ansicht nicht aktiviert". Details stehen unter [Live-Ansicht](Live-Ansicht).

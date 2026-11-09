@@ -8,7 +8,7 @@ Im Bereich „Anmeldungen" wird zunächst ein eigenes Turnier ausgewählt. Die T
 |---|---|
 | Offen | Die Meldung wartet auf die Freigabe durch die Turnierleitung. |
 | Bestätigt | Der Startplatz ist bestätigt. |
-| Warteliste | Die Meldung rückt nach, sobald ein Platz frei wird. |
+| Warteliste | Die Meldung wartet auf einen Startplatz; Nachrücken richtet sich nach VIP-Stufe, Meldezeitpunkt und Turniereinstellungen. |
 | Storniert | Die Meldung nimmt nicht mehr teil. |
 | Abgelehnt | Die Turnierleitung hat die Meldung abgelehnt. |
 
@@ -36,7 +36,9 @@ Bei Auswahlfragen (z. B. Essen) zeigt die Liste darüber die Zählung je Eintrag
 
 Die Funktion „Alle bestätigen" ist sinnvoll, wenn keine manuelle Prüfung erforderlich ist und die offenen Meldungen bereits vollständig kontrolliert wurden. Bei Lizenzpflicht, unvollständigen Teams oder besonderen Zahlungsbedingungen sollten Meldungen einzeln geprüft werden.
 
-Über die Auswahl **VIP-Stufe** in jeder Zeile (oder im Bearbeiten-Dialog) bekommt eine Meldung Vorrang, etwa für Ehrengäste, Sponsoren oder Titelverteidiger. Es gibt drei Stufen: **VIP Gold** vor **VIP Silber** vor **VIP Bronze** vor Meldungen **ohne VIP**. Die Zwischenstufen passen z. B., wenn bei einer Doublette nur ein Spieler Vorrang hat („halbes VIP“). VIP-Meldungen tragen in der Verwaltung und in der öffentlichen Teilnehmerliste ein Badge in der Farbe ihrer Stufe; das **?** neben der Auswahl erklärt die Regeln. Die Kennzeichnung ist eine organisatorische Hilfe und ersetzt nicht die aktive Teilnehmerprüfung vor dem Start des Turniers.
+Über die Auswahl **VIP-Stufe** in jeder Zeile (oder im Bearbeiten-Dialog) bekommt eine Meldung Vorrang, etwa für Ehrengäste, Sponsoren oder Titelverteidiger. Es gibt drei Stufen: **VIP Gold** vor **VIP Silber** vor **VIP Bronze** vor Meldungen **ohne VIP**. Die Zwischenstufen passen z. B., wenn bei einer Doublette nur ein Spieler Vorrang hat („halbes VIP“). Die Stufe gilt für die gesamte Meldung und wird von der Turnierleitung vergeben; sie wird nicht automatisch aus den Spielern ermittelt. Bisherige VIP-Meldungen wurden bei der Umstellung zu Gold. VIP-Meldungen tragen in der Verwaltung und in der öffentlichen Teilnehmerliste ein Badge in der Farbe ihrer Stufe; das **?** neben der Auswahl erklärt die Regeln.
+
+> **Die Auswahl in der Meldezeile speichert sofort. Prüfe die neue VIP-Logik vor dem Einsatz im Turnier in einem privaten Testturnier.** VIP kann andere Meldungen verdrängen und ohne Warteliste stornieren. Die vollständige Anleitung mit Rangfolge, Beispielen und Testfällen steht unter [VIP-Stufen: Gold, Silber und Bronze](VIP-Stufen).
 
 Bei Anmeldungen mit hinterlegter **Setzposition** berücksichtigt die Mêlée- und Supermêlée-Auslosung diese: Spieler mit gleicher Setzposition kommen nicht ins selbe Team (siehe [Turnier starten](Turnier-starten#besonderheit-mêlée)).
 
@@ -62,6 +64,8 @@ Einen Startplatz belegen nur **Offen** und **Bestätigt**. Eine offene Meldung h
 
 ### Kombinationsmatrix
 
+Die VIP-Zeilen gelten für von der Turnierleitung vergebene Stufen Gold, Silber und Bronze. Die Verdrängung bei voller Kapazität setzt voraus, dass eine Meldung mit **niedrigerer** Stufe einen Startplatz belegt. Andernfalls landet die neue Meldung auf der Warteliste oder wird ohne Warteliste abgewiesen.
+
 | VIP | Bestätigung erforderlich | Warteliste | Plätze frei | Ausgebucht |
 |---|---|---|---|---|
 | nein | nein | nein | Bestätigt | wird abgewiesen („ausgebucht“) |
@@ -78,7 +82,7 @@ Ergänzungen:
 - **VIP vergibt nur die Turnierleitung.** Bei Selbstanmeldungen wird ein VIP-Wunsch ignoriert, damit niemand andere Teams verdrängen kann.
 - **Verdrängt wird** unter den Meldungen mit Startplatz (Offen oder Bestätigt) die mit der niedrigsten Stufe unterhalb der eigenen – zuerst Meldungen ohne VIP, dann Bronze, dann Silber –, bei gleicher Stufe die zuletzt gemeldete. Das betroffene Team erhält eine E-Mail. Gleiche oder höhere Stufen werden nie verdrängt: Belegen nur noch gleich- oder höherrangige Meldungen die Plätze, landet die neue Meldung wie eine normale auf der Warteliste oder wird abgewiesen.
 - **Reihenfolge der Warteliste:** Höhere Stufen stehen vorn, innerhalb einer Stufe zählt der Meldezeitpunkt. In dieser Reihenfolge rücken Meldungen nach.
-- **VIP nachträglich vergeben oder hochstufen:** Steht die Meldung auf der Warteliste, bekommt sie einen Platz, sofern einer frei ist oder eine Meldung mit niedrigerer Stufe verdrängt werden kann. Sie wird dann wie beim Nachrücken **Offen**, wenn eine Bestätigung erforderlich ist, sonst **Bestätigt**. Stornierte oder abgelehnte Meldungen bleiben trotz VIP unverändert. Herabstufen oder Ausschalten ändert nur die Stufe; niemand wird verschoben.
+- **VIP nachträglich vergeben oder hochstufen:** Steht die Meldung auf der Warteliste, bekommt sie einen Platz, sofern einer frei ist oder eine Meldung mit niedrigerer Stufe verdrängt werden kann. Sie wird dann wie beim Nachrücken **Offen**, wenn eine Bestätigung erforderlich ist, sonst **Bestätigt**. Diese gezielte VIP-Platzvergabe ist unabhängig von der Option für automatisches Nachrücken. Auch erneutes Speichern einer Wartelisten-Meldung mit unveränderter oder herabgesetzter positiver VIP-Stufe kann sie auslösen. Stornierte oder abgelehnte Meldungen bleiben trotz VIP unverändert. Bei bereits platzierten Meldungen bleibt der Startplatz beim Herabstufen oder Ausschalten erhalten; frühere Verdrängungen werden nicht rückgängig gemacht. Siehe [Nachträgliche Änderungen](VIP-Stufen#nachträgliche-änderungen-und-erneutes-speichern).
 - **Manuelle Meldungen der Turnierleitung** folgen derselben Matrix. Beim schnellen Hinzufügen unter [Turnier starten](Turnier-starten) wird die Meldung sofort bestätigt, auch wenn eine Bestätigung erforderlich ist.
 
 ### Nachrücken von der Warteliste
@@ -87,7 +91,7 @@ Ergänzungen:
 |---|---|
 | Wann? | Wenn ein Startplatz frei wird: Absage oder Stornierung, Ablehnung, Löschen, Statuswechsel weg von Offen/Bestätigt oder Erhöhen von **Max. Meldungen**. Setzt die Turnierleitung selbst eine Meldung auf die Warteliste, rückt niemand nach. |
 | Voraussetzung | **Automatisch von der Warteliste nachrücken** ist eingeschaltet, Startplätze sind begrenzt, und das Turnier ist weder Entwurf noch gestartet oder beendet und wird nicht von einem Turnierdokument geführt. |
-| Reihenfolge | Nach Meldezeitpunkt. VIP spielt auf der Warteliste keine Rolle. |
+| Reihenfolge | **Gold → Silber → Bronze → ohne VIP**; innerhalb derselben Stufe die früheste Meldung zuerst. Beispiele stehen unter [VIP-Stufen](VIP-Stufen#warteliste-und-automatisches-nachrücken). |
 | Neuer Status | **Offen**, wenn eine Bestätigung erforderlich ist, sonst **Bestätigt**. Das Team wird per E-Mail und Postbox informiert. |
 
 Ist das automatische Nachrücken ausgeschaltet, setzt die Turnierleitung den Status der nächsten Meldung selbst.

@@ -150,13 +150,20 @@ Die vollständige Schritt-für-Schritt-Anleitung mit Beispiel, Hintergrundbild, 
 |---|---|
 | **Max. Meldungen** | Obergrenze für Meldungen. Der Wert `0` bedeutet keine feste Begrenzung. Bei Formée zählt eine Anmeldung als Team; bei Einzelanmeldungen zählt die einzelne Meldung. Zum Schutz vor Missbrauch nimmt ein Turnier unabhängig davon höchstens so viele Meldungen an (inkl. Warteliste), wie das **Teilnehmer-Limit** deines Kontos erlaubt – standardmäßig 70; mehr kann ein Admin in der Benutzerverwaltung freigeben. |
 | **Warteliste ermöglichen** | Ist die Obergrenze erreicht, können neue Meldungen auf die Warteliste gelangen. Ohne Warteliste ist die Anmeldung bei voller Kapazität geschlossen. |
+| **Automatisch von der Warteliste nachrücken** | Freie Startplätze werden vor dem Turnierstart nach VIP-Stufe (Gold, Silber, Bronze, ohne VIP) und innerhalb einer Stufe nach Meldezeitpunkt aufgefüllt. Ausgeschaltet bleibt die allgemeine automatische Nachbesetzung aus; eine gezielte VIP-Bearbeitung kann weiterhin einen Platz vergeben oder eine niedrigere Stufe verdrängen. |
 | **Anmeldung möglich ab** | Startzeitpunkt der Online-Anmeldung. Vorher sehen Interessierte noch keine aktive Anmeldung. |
 | **Meldefrist** | Endzeitpunkt der Online-Anmeldung. Danach werden keine neuen Online-Meldungen angenommen. |
 | **Anmeldungen vor der Bestätigung durch den Turnierleiter prüfen** | Neue Meldungen stehen zunächst auf „Offen" und müssen in der Anmeldungsverwaltung bestätigt werden. Ohne diese Prüfung können zulässige Meldungen direkt bestätigt werden. |
 
 Alle Zeitangaben gelten am Turnierort; die Anwendung ordnet sie automatisch der passenden Zeitzone zu.
 
-**Beispiel:** 32 Startplätze, Warteliste aktiv, Anmeldebeginn 1. Mai um 08:00 Uhr und Meldefrist 14. Juni um 18:00 Uhr. Die ersten 32 zulässigen Meldungen belegen Plätze; danach können Meldungen auf die Warteliste. Storniert ein Team, prüft die Turnierleitung die Warteliste und bestätigt einen Nachrücker.
+**Beispiel:** 32 Startplätze, Warteliste aktiv, Anmeldebeginn 1. Mai um 08:00 Uhr und Meldefrist 14. Juni um 18:00 Uhr. Ohne VIP-Sonderfälle belegen die ersten 32 zulässigen Meldungen Plätze; danach können Meldungen auf die Warteliste. Storniert ein Team, rückt bei aktivierter Nachrückoption die höchste VIP-Stufe nach, innerhalb einer Stufe die älteste Meldung. Mit Bestätigungspflicht muss die Turnierleitung den Nachrücker anschließend bestätigen; ohne Bestätigungspflicht ist er sofort bestätigt.
+
+### VIP-Stufen bei der Anmeldung
+
+Die VIP-Stufe wird unter **Anmeldungen** pro Meldung vergeben. Es gilt **Gold → Silber → Bronze → ohne VIP**. Bei vollem Turnier kann eine höhere Stufe eine niedrigere verdrängen: mit Warteliste auf die Warteliste, ohne Warteliste in den Status **Storniert**. Gleiche und höhere Stufen bleiben geschützt. Bestehende VIP-Meldungen wurden bei der Umstellung zu Gold.
+
+> **Die neue VIP-Logik vor der Verwendung im Turnier in einem privaten Testturnier prüfen.** Die Auswahl in der Meldezeile speichert sofort und kann Statusänderungen und E-Mails auslösen. Anleitung, Beispiele und Testfälle: [VIP-Stufen: Gold, Silber und Bronze](VIP-Stufen).
 
 ## Startgeld und Tarife
 
