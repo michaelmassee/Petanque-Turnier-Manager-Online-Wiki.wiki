@@ -12,7 +12,7 @@ Online durchführen lassen sich diese Turniersysteme:
 | **K.-o.** | Formée oder Mêlée | 2 Teams |
 | **Rangliste** | Supermêlée | 4 Spieler |
 
-- Bei **Mêlée** melden sich Spieler einzeln an; die Teams werden vor der ersten Runde online ausgelost und bleiben danach fest (siehe [Besonderheit Mêlée](#besonderheit-mêlée)). Die Mindestanzahl gilt dann für die ausgelosten Teams.
+- Bei **Mêlée** melden sich Spieler einzeln an; die Teams werden vor der ersten Runde online ausgelost und bleiben danach fest; im Schweizer System und bei Formule X kommen Nachzügler als neue Teams dazu (siehe [Besonderheit Mêlée](#besonderheit-mêlée)). Die Mindestanzahl gilt dann für die ausgelosten Teams.
 - Bei **Supermêlée** werden die Teams vor jeder Runde neu gebildet. Geht die Zahl der aktiven Spieler nicht glatt in 2er- bzw. 3er-Teams auf, bildet die Auslosung einzelne „Ausnahme-Spiele" mit abweichender Teamgröße, damit alle aktiven Spieler eingeteilt werden.
 - Bei **K.-o.** legt die Turnierverwaltung fest, ob ein **Spiel um Platz 3** ausgetragen wird.
 - **Formule X** hat keine feste Rundenzahl: Die Turnierverwaltung lost so viele Runden aus, wie sie spielen möchte, und schließt das Turnier dann mit **Turnier abschließen** ab.
@@ -158,14 +158,32 @@ Bei Mêlée-Turnieren (Schweizer, Formule X, Jeder gegen Jeden oder K.-o.) werde
 
 Die Auslosung folgt der Mêlée-Übernahme des LibreOffice-Hauptprogramms:
 
-- Gemischt werden nur aktive Spieler, die noch kein Team haben. Bereits ausgeloste Teams bleiben bestehen; neue Teams werden angehängt. Geht die Zahl nicht auf, bleiben die zuletzt angemeldeten Spieler vorerst ohne Team.
+- Gemischt werden nur aktive Spieler, die noch kein Team haben. Bereits ausgeloste Teams bleiben bestehen; neue Teams werden hinten angehängt, die Teamnummern der bisherigen Teams ändern sich also nicht. Geht die Zahl nicht auf, bleiben die zuletzt angemeldeten Spieler vorerst ohne Team.
 - Spieler mit derselben Setzposition (größer 0) kommen nicht ins selbe Team; das Team erhält die niedrigste Setzposition seiner Mitglieder.
+- Gibt es unter den Spielern gleiche Namen, fragt die Anwendung vor der Auslosung nach („Doppelte Namen: … Trotzdem auslosen?"). Gleichnamige Personen gibt es; die Rückfrage soll nur doppelt erfasste Meldungen auffallen lassen.
 - Die Durchführung zeigt vor Runde 1 die **Ausgelosten Mêlée-Teams** mit ihren Mitgliedern und einen Hinweis wie „6 Mêlée-Teams ausgelost, insgesamt 6 Teams. 1 aktive Spieler ohne Team."
-- **Auslosung zurücksetzen** löst alle Teams wieder auf.
+- **Auslosung zurücksetzen** löst alle Teams wieder auf (nur vor der ersten Runde).
+
+Wie die Teams gebildet werden, legt die [Turnieroption](#turnieroptionen) **Mêlée-Teams** fest:
+
+| Einstellung | Teams |
+|---|---|
+| **Feste Teamgröße aus der Formation (Freilos möglich)** | Standard. Doublette-Turniere losen 2er-, Triplette-Turniere 3er-Teams aus. Bei ungerader Teamzahl hat ein Team ein Freilos. |
+| **Ohne Freilos, Doubletten bevorzugt** | Gemischte 2er- und 3er-Teams wie im Supermêlée, möglichst viele Doubletten. Es entsteht immer eine gerade Teamzahl, niemand hat ein Freilos. |
+| **Ohne Freilos, Triplettes bevorzugt** | Wie oben, aber möglichst viele Triplettes. |
+
+Die Einstellung gilt für die nächste Auslosung. Ohne Freilos braucht ein neues Team mindestens 4 Spieler ohne Team. Kommt vor Runde 1 ein einzelner Nachzügler dazu, aus dem sich kein eigenes Team bilden lässt, fragt die Anwendung nach: Nach der Bestätigung werden **alle** Mêlée-Teams zusammen mit den neuen Spielern komplett neu ausgelost, die Teamzusammensetzung ändert sich also. Die Meldung lautet danach etwa „Alle Mêlée-Teams wurden neu ausgelost: 5 Teams. 0 aktive Spieler ohne Team."
 
 Verlässt ein ausgelostes Mitglied vor der ersten Runde das Feld (storniert, inaktiv gesetzt, gelöscht oder verdrängt), wird sein Team automatisch aufgelöst; die übrigen Mitglieder kommen in die nächste Auslosung. Neu hinzugefügte Spieler spielen erst mit, wenn sie per „Mêlée-Teams auslosen" einem Team zugeteilt sind.
 
-Ab der ersten Runde stehen die Teams fest. Neue Spieler werden dann keinem Team mehr zugeteilt und spielen nicht mit. Teampartner sehen ihr ausgelostes Team auch in der [Live-Ansicht](Live-Ansicht).
+**Ab der ersten Runde** stehen die bisherigen Teams fest; sie lassen sich weder neu auslosen noch zurücksetzen. Was mit Nachzüglern passiert, hängt vom Turniersystem ab:
+
+| Turniersystem | Nachzügler nach Turnierstart |
+|---|---|
+| **Schweizer**, **Formule X** | Neue Spieler werden per **Mêlée-Teams auslosen** zu neuen Teams zusammengelost und spielen ab der nächsten Runde mit. Die Durchführung weist darauf hin: „Die bisherigen Mêlée-Teams stehen seit der ersten Runde fest. Neue Spieler spielen ab der nächsten Runde mit, wenn sie per „Mêlée-Teams auslosen" einem neuen Team zugeteilt sind." Ohne Freilos braucht ein neues Team mindestens 4 Spieler; ein Neu-Auslosen aller Teams gibt es nach Turnierstart nicht mehr. |
+| **Jeder gegen Jeden**, **K.-o.** | Spielplan bzw. Turnierbaum stehen fest. Neue Spieler werden keinem Team mehr zugeteilt und spielen nicht mit. |
+
+Teampartner sehen ihr ausgelostes Team auch in der [Live-Ansicht](Live-Ansicht).
 
 ## Besonderheit Supermêlée
 
@@ -195,6 +213,41 @@ Unter der Turnierauswahl steht der Kasten **Turnierseite und Anzeige**. Er läss
 Anzeige und geteilter Link enthalten einen **Anzeige-Schlüssel**, den nur die Turnierleitung bekommt. Damit öffnen sie Spielplan und Rangliste **ohne Anmeldung** – bei öffentlichen wie privaten Turnieren und auch dann, wenn die Teilnehmerliste **nicht veröffentlicht** ist. Gib den Link also nur weiter, wenn die Teilnehmer ihn sehen dürfen; ein kurzer Hinweis im Kasten erinnert daran. Der Schlüssel gilt nur für die Turnierseite: Anmelden oder der QR-Code der Anmeldung werden damit nicht freigeschaltet. Ohne Schlüssel sind Spielplan und Rangliste auf der Turnierseite wie bisher nur sichtbar, wenn die Teilnehmerliste veröffentlicht ist.
 
 Darunter steht die **Ankündigung** („Mitteilung an alle Teilnehmer", höchstens 300 Zeichen). Du kannst sie schon **vor dem Turnierstart** schreiben, etwa „Einschreiben bis 9:30 Uhr". Sie erscheint in der [Live-Ansicht](Live-Ansicht) und auf der Turnierseite, bis du sie löschst oder das Turnier abschließt. Spieler mit Live-Benachrichtigung erhalten sie sofort als Push.
+
+## Turnieroptionen
+
+Unter der Ankündigung und vor den Teilnehmern steht der aufklappbare Kasten **Turnieroptionen**. Er entspricht den Turnieroptionen im LibreOffice-Hauptprogramm und zeigt je Turniersystem nur die Einstellungen, die es dort gibt. Änderungen werden erst mit **Speichern** übernommen; die Anwendung bestätigt das mit „Turnieroptionen gespeichert." Nach dem Turnierende ist der Kasten nicht mehr zu sehen.
+
+| Option | Turniersysteme | Wirkung |
+|---|---|---|
+| **Spielbahn** | alle | **Keine Bahn (nur laufende Nr.)** – Standard, die Runde zeigt statt der Bahn eine laufende Nummer #. **Leer (Bahn händisch eintragen)** – jede Partie bekommt ein Feld **Bahn**; eine doppelt vergebene Bahn wird rot markiert („Bahn doppelt vergeben"). **Durchnummerieren (1-n)** – Bahnen 1, 2, 3 … in der Reihenfolge der Partien. **Zufällig vergeben** – Bahnen 1 bis n in zufälliger Reihenfolge. Freilose bekommen keine Bahn. |
+| **Bahn nur in Runde 1** | K.-o. | Standard. Ab Runde 2 vergibt die Auslosung keine Bahn mehr. Bei einer Cadrage gilt die Cadrage-Runde als Runde 1. |
+| **Freilos** (Plus- und Minuspunkte) | Schweizer, Jeder gegen Jeden, Formule X | Ein Freilos zählt als Sieg mit diesen Punkten, Standard 13:7. Die Pluspunkte müssen größer sein als die Minuspunkte. |
+| **Nicht gespielte Runde** (Plus- und Minuspunkte) | Supermêlée | Wer in einer Runde fehlt (inaktiv gesetzt, später gekommen), bekommt diese Punkte, Standard 0:13. Mehr Minus- als Pluspunkte zählen als Niederlage. |
+| **Turnierbaum** (Maximale Teams pro Gruppe, Mindestgröße der letzten Gruppe) | K.-o. | Bei mehr Teams als der Gruppengröße (Standard 16) entstehen mehrere Gruppen A, B, C …; eine letzte Gruppe unter der Mindestgröße (Standard 4) wird in die vorherige aufgenommen. Gilt beim Auslosen der ersten Runde. |
+| **Team-Anzeige in der Spielrunde** | alle außer Supermêlée | Wie die Teams in den Runden heißen: **Teamname (sonst Spielernamen)** (Standard), **Spielernamen** oder **Teamnummer**. |
+| **Team-Anzeige in der Rangliste** | alle außer Supermêlée und K.-o. | Dieselbe Auswahl für die Rangliste. |
+| **Mêlée-Teams** | Mêlée-Turniere | Feste Teamgröße oder gemischte Teams ohne Freilos, siehe [Besonderheit Mêlée](#besonderheit-mêlée). |
+| **Rückrunde spielen** | Jeder gegen Jeden | Nach der Hinrunde spielt jede Paarung ein zweites Mal mit getauschten Seiten. Lässt sich auch noch nach abgeschlossener Hinrunde einschalten; „Nächste Runde starten" ist dann sofort wieder möglich. |
+
+**Wann eine Änderung wirkt:**
+
+- **Spielbahn** gilt sofort für die aktuelle Runde und jede weitere; frühere Runden bleiben unverändert. Die Bahnen der aktuellen Runde werden nur neu vergeben, wenn sich die Einstellung tatsächlich ändert. Wer nur eine andere Option speichert, behält also die bisherigen Bahnen, auch bei **Zufällig vergeben**. Beim Wechsel auf **Leer** bleiben schon vergebene Bahnen stehen, sodass du sie nur noch korrigierst.
+- **Freilos-Punkte** gelten rückwirkend auch für bereits gespielte Runden, die Rangliste wird neu berechnet.
+- **Team-Anzeige** wirkt sofort in der Durchführung und auf der [Turnierseite](#turnierseite-und-ankündigung).
+- **Turnierbaum** und **Mêlée-Teams** wirken erst bei der nächsten Auslosung.
+
+Wechselst du in der Turnierauswahl zu einem anderen Turnier, verfallen nicht gespeicherte Änderungen; der Kasten zeigt dann die Optionen des neu gewählten Turniers.
+
+### Teamnummern
+
+Bei Formée-Turnieren, die online durchgeführt werden, bekommt jede **bestätigte Meldung** schon bei der Anmeldung eine feste **Teamnummer** – wie die Nr. der Meldeliste im LibreOffice-Hauptprogramm. Die Nummer steht in der [Anmeldungsverwaltung](Anmeldungen-und-Warteliste), in der Teilnehmerliste, in den Runden, in der Rangliste und in der [Live-Ansicht](Live-Ansicht).
+
+- Die Nummern werden in der Reihenfolge der Anmeldung vergeben. Neue Meldungen füllen zuerst die Lücken stornierter Meldungen.
+- Ein Team, das schon gespielt hat, behält seine Nummer auch nach einer Stornierung.
+- Jede Nummer gibt es im Turnier nur einmal, auch wenn mehrere Meldungen gleichzeitig bestätigt werden.
+- Bei Mêlée ist die Teamnummer die Reihenfolge der ausgelosten Teams; nachträglich ausgeloste Teams bekommen die nächsten Nummern.
+- Ist das Turnier mit einem LibreOffice-Turnierdokument verbunden, vergibt das Dokument die Nummern; online vergebene Nummern gelten dann nicht mehr.
 
 ## Checkliste vor jeder neuen Runde
 
