@@ -234,7 +234,7 @@ Unter der Ankündigung und vor den Teilnehmern steht der aufklappbare Kasten **T
 
 - **Spielbahn** gilt sofort für die aktuelle Runde und jede weitere; frühere Runden bleiben unverändert. Die Bahnen der aktuellen Runde werden nur neu vergeben, wenn sich die Einstellung tatsächlich ändert. Wer nur eine andere Option speichert, behält also die bisherigen Bahnen, auch bei **Zufällig vergeben**. Beim Wechsel auf **Leer** bleiben schon vergebene Bahnen stehen, sodass du sie nur noch korrigierst.
 - **Freilos-Punkte** gelten rückwirkend auch für bereits gespielte Runden, die Rangliste wird neu berechnet.
-- **Team-Anzeige** wirkt sofort in der Durchführung und auf der [Turnierseite](#turnierseite-und-ankündigung).
+- **Team-Anzeige** wirkt sofort in der Durchführung, auf der [Turnierseite](#turnierseite-und-ankündigung) und in der [Live-Ansicht](Live-Ansicht). Die Live-Ansicht zeigt die Teamnummer ohnehin als Kästchen vor jedem Team; bei **Teamnummer** bleibt dort deshalb der Name daneben stehen, damit Spieler am Handy ihren Gegner erkennen.
 - **Turnierbaum** und **Mêlée-Teams** wirken erst bei der nächsten Auslosung.
 
 Wechselst du in der Turnierauswahl zu einem anderen Turnier, verfallen nicht gespeicherte Änderungen; der Kasten zeigt dann die Optionen des neu gewählten Turniers.
