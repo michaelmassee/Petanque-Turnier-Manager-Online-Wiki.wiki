@@ -26,6 +26,8 @@ Der Live-Link ist persönlich. Er sollte nicht öffentlich geteilt werden, weil 
 | **Meine Partien** | Alle bisherigen Partien als Tabelle wie die Spielrunde im PTM Desktop: Runde, ggf. Bahn bzw. Stufe, Mitspieler (Supermêlée), Gegner und Ergebnis. Siege und Niederlagen sind farbig markiert. |
 | **Rangliste** | Eigener Platz sowie die vollständige Rangliste mit den Wertungsspalten des Turniersystems, zum Beispiel Siege, Punktedifferenz und Buchholz/Feinbuchholz beim Schweizer System (siehe [Spalten der Rangliste](Turnier-starten#spalten-der-rangliste)). Bei K.-o.-Turnieren entfällt die Rangliste. |
 
+Bei festen Teams steht vor jedem Team seine **Teamnummer**. Ob daneben der Teamname oder die Spielernamen stehen, legt die Turnierleitung mit der Turnieroption **Team-Anzeige in der Spielrunde** fest (siehe [Turnieroptionen](Turnier-starten#turnieroptionen)); das gilt auch für das eigene Team oben auf der Seite.
+
 Zusätzlich zeigt die Ansicht Hinweise wie „Das Turnier hat noch nicht begonnen", „Du pausierst gerade. Für neue Runden wirst du nicht ausgelost." oder „Das Turnier ist beendet." Solange die Seite offen ist, aktualisiert sie sich bei jeder Änderung sofort (eingetragene Ergebnisse, neue Runde, Ankündigung). Über **Aktualisieren** lässt sich der Stand jederzeit neu laden.
 
 Wird das Turnier von einem verbundenen LibreOffice-Turnierdokument geführt, zeigt die Live-Ansicht dieselben Inhalte, die das Dokument überträgt, einschließlich Bahn und Datenstand („Turnierdaten vom …"). Siehe [Desktop-Integration und API](Desktop-Integration-und-API).
