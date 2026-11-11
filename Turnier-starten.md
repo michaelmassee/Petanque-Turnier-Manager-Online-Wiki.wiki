@@ -243,6 +243,20 @@ Unter der Ankündigung und vor den Teilnehmern steht der aufklappbare Kasten **T
 
 Wechselst du in der Turnierauswahl zu einem anderen Turnier, verfallen nicht gespeicherte Änderungen; der Kasten zeigt dann die Optionen des neu gewählten Turniers.
 
+### Warum beim Freilos-Buchholz „Null“ der Standard ist
+
+Ein Freilos ist ein geschenkter Sieg – gegen einen typischen Gegner im Schnitt rund 0,6 Siege wert. Das Freilos-Team landet dadurch in einer höheren Sieggruppe, als es erspielt hat. **Null** setzt es dort ans Ende und gleicht den geschenkten Sieg so weitgehend aus. **Neutral** nimmt diesen Ausgleich weg und bevorzugt Freilos-Teams.
+
+Eine Simulation mit der Auslosung von PTM-Online und Teams bekannter Spielstärke (5 Runden, je 600–3000 Turniere) zeigt, wie viele Plätze ein Freilos-Team besser landet als ein gleich starkes Team ohne Freilos (Freilos in Runde 1 / Freilos ab Runde 2):
+
+| Teilnehmerfeld | Null | Neutral |
+|---|---|---|
+| 15 Teams | −0,8 / −0,5 | +0,2 / +0,1 |
+| 25 Teams | ±0 / +0,4 | +1,8 / +1,3 |
+| 57 Teams | +2,2 / +2,3 | +6,6 / +4,7 |
+
+Zum Vergleich: Die Regel „Freilos zählt wie der Buchholz des schlechtesten Teams“ (Pétanque-Verband NRW) bevorzugt Freilos-Teams noch stärker (+2 bis +12 Plätze). Wer **Neutral** wählt, sollte das in der Ausschreibung nennen. Buchholz und Feinbuchholz sind in beiden Fällen ganze Zahlen – halbe Buchholz-Punkte gibt es im Pétanque nicht.
+
 ### Teamnummern
 
 Bei Formée-Turnieren, die online durchgeführt werden, bekommt jede **bestätigte Meldung** schon bei der Anmeldung eine feste **Teamnummer** – wie die Nr. der Meldeliste im LibreOffice-Hauptprogramm. Die Nummer steht in der [Anmeldungsverwaltung](Anmeldungen-und-Warteliste), in der Teilnehmerliste, in den Runden, in der Rangliste und in der [Live-Ansicht](Live-Ansicht).
