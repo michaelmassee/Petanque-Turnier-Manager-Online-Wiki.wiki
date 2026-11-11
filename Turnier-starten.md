@@ -92,6 +92,8 @@ Live-Ansicht, Turnierseite, Spielverwaltung und das PDF der Endrangliste zeigen 
 | **Formule X** | Siege, Wertung, Punkte `+` `−` `Δ` |
 | **Supermêlée**, **Jeder gegen Jeden**, **K.-o.** | Spiele `+` (Siege) `Δ` (Spieldifferenz), Punkte `+` `−` `Δ` |
 
+BHZ und FBHZ stehen mit einer Nachkommastelle (z. B. `4,5`), weil ein Freilos halbe Buchholz-Punkte bringen kann (siehe **Buchholz-Wertung des Freiloses** unter [Turnieroptionen](#turnieroptionen)).
+
 Gewertet wird zuerst nach Siegen, dann nach den weiteren Spalten von links nach rechts; bei den Punkten zählt erst die Differenz `Δ`, dann die erzielten Punkte `+`. Niederlagen sind kein Wertungskriterium und werden deshalb nicht angezeigt. Bei Formule X entscheidet bei Gleichstand zweier Teams zusätzlich der direkte Vergleich.
 
 ### 6. Turnier abschließen
@@ -223,6 +225,7 @@ Unter der Ankündigung und vor den Teilnehmern steht der aufklappbare Kasten **T
 | **Spielbahn** | alle | **Keine Bahn (nur laufende Nr.)** – Standard, die Runde zeigt statt der Bahn eine laufende Nummer #. **Leer (Bahn händisch eintragen)** – jede Partie bekommt ein Feld **Bahn**; eine doppelt vergebene Bahn wird rot markiert („Bahn doppelt vergeben"). **Durchnummerieren (1-n)** – Bahnen 1, 2, 3 … in der Reihenfolge der Partien. **Zufällig vergeben** – Bahnen 1 bis n in zufälliger Reihenfolge. Freilose bekommen keine Bahn. |
 | **Bahn nur in Runde 1** | K.-o. | Standard. Ab Runde 2 vergibt die Auslosung keine Bahn mehr. Bei einer Cadrage gilt die Cadrage-Runde als Runde 1. |
 | **Freilos** (Plus- und Minuspunkte) | Schweizer, Jeder gegen Jeden, Formule X | Ein Freilos zählt als Sieg mit diesen Punkten, Standard 13:7. Die Pluspunkte müssen größer sein als die Minuspunkte. |
+| **Buchholz-Wertung des Freiloses** | Schweizer (nur mit Buchholz) | **Neutral (fiktiver Durchschnittsgegner)** – Standard für neu angelegte und kopierte Turniere: Das Freilos zählt wie ein Gegner mit ausgeglichener Bilanz, je Freilos `(Runden − 1) / 2` Buchholz und `eigene Siege + (Runden − 1) · Runden / 2` Feinbuchholz. Nach Runde 1 hat das Freilos-Team damit dieselben Werte wie jeder andere Sieger. **Null (BPV-Regel: 0 Buchholz)** – das Freilos bringt keinen Buchholz; so rechnen Turniere, die vor dieser Option angelegt wurden. Gezählt werden nur Runden mit mindestens einem Ergebnis. |
 | **Nicht gespielte Runde** (Plus- und Minuspunkte) | Supermêlée | Wer in einer Runde fehlt (inaktiv gesetzt, später gekommen), bekommt diese Punkte, Standard 0:13. Mehr Minus- als Pluspunkte zählen als Niederlage. |
 | **Turnierbaum** (Maximale Teams pro Gruppe, Mindestgröße der letzten Gruppe) | K.-o. | Bei mehr Teams als der Gruppengröße (Standard 16) entstehen mehrere Gruppen A, B, C …; eine letzte Gruppe unter der Mindestgröße (Standard 4) wird in die vorherige aufgenommen. Gilt beim Auslosen der ersten Runde. |
 | **Team-Anzeige in der Spielrunde** | alle außer Supermêlée | Wie die Teams in den Runden heißen: **Teamname (sonst Spielernamen)** (Standard), **Spielernamen** oder **Teamnummer**. |
@@ -234,6 +237,7 @@ Unter der Ankündigung und vor den Teilnehmern steht der aufklappbare Kasten **T
 
 - **Spielbahn** gilt sofort für die aktuelle Runde und jede weitere; frühere Runden bleiben unverändert. Die Bahnen der aktuellen Runde werden nur neu vergeben, wenn sich die Einstellung tatsächlich ändert. Wer nur eine andere Option speichert, behält also die bisherigen Bahnen, auch bei **Zufällig vergeben**. Beim Wechsel auf **Leer** bleiben schon vergebene Bahnen stehen, sodass du sie nur noch korrigierst.
 - **Freilos-Punkte** gelten rückwirkend auch für bereits gespielte Runden, die Rangliste wird neu berechnet.
+- **Buchholz-Wertung des Freiloses** wirkt sofort auf die Rangliste und auf die Reihenfolge der nächsten Auslosung.
 - **Team-Anzeige** wirkt sofort in der Durchführung, auf der [Turnierseite](#turnierseite-und-ankündigung) und in der [Live-Ansicht](Live-Ansicht). Die Live-Ansicht zeigt die Teamnummer ohnehin als Kästchen vor jedem Team; bei **Teamnummer** bleibt dort deshalb der Name daneben stehen, damit Spieler am Handy ihren Gegner erkennen.
 - **Turnierbaum** und **Mêlée-Teams** wirken erst bei der nächsten Auslosung.
 
