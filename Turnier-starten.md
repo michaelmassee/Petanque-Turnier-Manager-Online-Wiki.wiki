@@ -216,9 +216,17 @@ Anzeige und geteilter Link enthalten einen **Anzeige-Schlüssel**, den nur die T
 
 Darunter steht die **Ankündigung** („Mitteilung an alle Teilnehmer", höchstens 300 Zeichen). Du kannst sie schon **vor dem Turnierstart** schreiben, etwa „Einschreiben bis 9:30 Uhr". Sie erscheint in der [Live-Ansicht](Live-Ansicht) und auf der Turnierseite, bis du sie löschst oder das Turnier abschließt. Spieler mit Live-Benachrichtigung erhalten sie sofort als Push.
 
+### Timer
+
+Unter der Ankündigung steht der aufklappbare Kasten **⏱ Timer** für die Rundenzeit, wie der Timer im LibreOffice-Hauptprogramm. Gib die **Dauer (MM:SS)** ein (höchstens 99:59; eine reine Zahl gilt als Minuten, mit **−1**/**+1** lässt sie sich minutenweise ändern) und optional eine **Bezeichnung** wie „Runde 3“, dann **Timer starten**. Dauer und Bezeichnung werden beim nächsten Mal vorbelegt.
+
+Solange der Timer läuft, zeigt der Kasten den Countdown und die Buttons **−1 Minute**, **+1 Minute**, **Anhalten** bzw. **Fortsetzen** und **Stoppen**; **Neu starten** beginnt mit der eingetragenen Dauer von vorn. Der Timer erscheint groß auf der Turnierseite und kompakt in der [Live-Ansicht](Live-Ansicht): Grün läuft, Gelb ist angehalten, Rot blinkend heißt „Zeit abgelaufen“. Jede Änderung kommt sofort auf allen offenen Seiten an. Die abgelaufene Zeit bleibt stehen, bis du den Timer stoppst oder neu startest; mit dem Turnierende verschwindet er.
+
+Auf der Turnierseite steht unter dem Timer **Ton aktivieren**. Wird das am Bildschirm einmal angetippt (Browser spielen Ton erst nach einer Bedienung ab), ertönt bei Ablauf alle 5 Sekunden ein Gong, bis jemand **Gong aus** antippt, der Timer gestoppt oder neu gestartet wird, längstens drei Minuten.
+
 ## Turnieroptionen
 
-Unter der Ankündigung und vor den Teilnehmern steht der aufklappbare Kasten **Turnieroptionen**. Er entspricht den Turnieroptionen im LibreOffice-Hauptprogramm und zeigt je Turniersystem nur die Einstellungen, die es dort gibt. Änderungen werden erst mit **Speichern** übernommen; die Anwendung bestätigt das mit „Turnieroptionen gespeichert." Nach dem Turnierende ist der Kasten nicht mehr zu sehen.
+Unter Ankündigung und Timer und vor den Teilnehmern steht der aufklappbare Kasten **Turnieroptionen**. Er entspricht den Turnieroptionen im LibreOffice-Hauptprogramm und zeigt je Turniersystem nur die Einstellungen, die es dort gibt. Änderungen werden erst mit **Speichern** übernommen; die Anwendung bestätigt das mit „Turnieroptionen gespeichert." Nach dem Turnierende ist der Kasten nicht mehr zu sehen.
 
 | Option | Turniersysteme | Wirkung |
 |---|---|---|

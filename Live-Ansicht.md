@@ -28,7 +28,7 @@ Der Live-Link ist persönlich. Er sollte nicht öffentlich geteilt werden, weil 
 
 Bei festen Teams steht vor jedem Team seine **Teamnummer**. Ob daneben der Teamname oder die Spielernamen stehen, legt die Turnierleitung mit der Turnieroption **Team-Anzeige in der Spielrunde** fest (siehe [Turnieroptionen](Turnier-starten#turnieroptionen)); bei Formée-Turnieren gilt das auch für das eigene Team oben auf der Seite, bei Mêlée steht dort der eigene Name.
 
-Zusätzlich zeigt die Ansicht Hinweise wie „Das Turnier hat noch nicht begonnen", „Du pausierst gerade. Für neue Runden wirst du nicht ausgelost." oder „Das Turnier ist beendet." Solange die Seite offen ist, aktualisiert sie sich bei jeder Änderung sofort (eingetragene Ergebnisse, neue Runde, Ankündigung). Über **Aktualisieren** lässt sich der Stand jederzeit neu laden.
+Zusätzlich zeigt die Ansicht Hinweise wie „Das Turnier hat noch nicht begonnen", „Du pausierst gerade. Für neue Runden wirst du nicht ausgelost." oder „Das Turnier ist beendet." Solange die Seite offen ist, aktualisiert sie sich bei jeder Änderung sofort (eingetragene Ergebnisse, neue Runde, Ankündigung, Timer). Läuft ein [Timer](Turnier-starten#timer) der Turnierleitung, steht die Restzeit unter der Ankündigung. Über **Aktualisieren** lässt sich der Stand jederzeit neu laden.
 
 Wird das Turnier von einem verbundenen LibreOffice-Turnierdokument geführt, zeigt die Live-Ansicht dieselben Inhalte, die das Dokument überträgt, einschließlich Bahn und Datenstand („Turnierdaten vom …"). Siehe [Desktop-Integration und API](Desktop-Integration-und-API).
 
