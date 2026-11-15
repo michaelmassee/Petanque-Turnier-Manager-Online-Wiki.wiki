@@ -50,7 +50,7 @@ Ist die Startplatzgrenze erreicht, kann eine neue VIP-Meldung eine bereits platz
 1. Es kommen nur Meldungen mit **niedrigerer Stufe** und Status **Offen** oder **Bestätigt** infrage.
 2. Zuerst wird die niedrigste vorhandene Stufe gewählt: ohne VIP vor Bronze vor Silber.
 3. Gibt es mehrere Meldungen dieser niedrigsten Stufe, wird die **zuletzt gemeldete** verdrängt.
-4. Bei aktivierter Warteliste erhält die verdrängte Meldung den Status **Warteliste**. Ohne Warteliste erhält sie den Status **Storniert**. Das betroffene Team wird per E-Mail informiert.
+4. Bei aktivierter Warteliste erhält die verdrängte Meldung den Status **Warteliste**. Ohne Warteliste erhält sie den Status **Storniert**. Das betroffene Team wird per E-Mail (sofern das Turnier Mails versenden darf) sowie per Postbox und Push informiert. Wer gespeichert hat, sieht direkt danach eine Warnung, welche Meldung verschoben bzw. storniert wurde. Hat nicht der Besitzer des Turniers gespeichert, erhält er zusätzlich eine Postbox-Nachricht.
 
 | Neue VIP-Stufe | Kann verdrängen | Kann nicht verdrängen |
 |---|---|---|
