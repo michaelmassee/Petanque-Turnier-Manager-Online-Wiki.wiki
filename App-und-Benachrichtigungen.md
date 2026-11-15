@@ -64,7 +64,7 @@ Die Postbox steht angemeldeten Benutzern in den Bereichen Turniere, Bouleplätze
 
 - direkte interne Nachrichten
 - Systemhinweise zu Turnier- und Anmeldungsstatus
-- Aufgaben, etwa offene Anmeldungen oder eine zu prüfende Warteliste
+- Aufgaben, etwa offene Anmeldungen oder eine zu prüfende Warteliste. „Wartelisten prüfen“ erscheint nur, wenn du handeln musst: Das automatische Nachrücken ist ausgeschaltet, oder trotz Warteliste ist ein Startplatz frei. Ist ein Turnier voll und das Nachrücken aktiv, regelt sich die Warteliste selbst.
 - Hinweise zu gespeicherten Suchen
 
 Neue Nachrichten und Aufgaben erscheinen als Zahl am Postbox-Symbol. Beim Öffnen der Postbox werden die sichtbaren Nachrichten gesammelt als gelesen markiert. Beim Verfassen wird ein verfügbarer Empfänger gewählt.
