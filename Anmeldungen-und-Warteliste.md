@@ -44,6 +44,24 @@ Die Funktion „Alle bestätigen" ist sinnvoll, wenn keine manuelle Prüfung erf
 
 Bei Anmeldungen mit hinterlegter **Setzposition** berücksichtigt die Mêlée- und Supermêlée-Auslosung diese: Spieler mit gleicher Setzposition kommen nicht ins selbe Team (siehe [Turnier starten](Turnier-starten#besonderheit-mêlée)).
 
+## Protokoll der Meldeliste
+
+Über **Protokoll** neben **CSV exportieren** öffnet die Turnierleitung die Änderungshistorie aller Meldungen des Turniers. Jeder Eintrag zeigt **wann** etwas geändert wurde, **welche Meldung** betroffen ist, **was** sich geändert hat (z. B. „Status: Offen → Bestätigt“) und **wer** es war – mit Name und Rolle (Turnierleitung, Mitverwaltung, Admin, Spieler, Anmeldeformular, Turnierdokument (PTM) oder **Automatisch** für Vorgänge ohne handelnde Person). Die neuesten Einträge stehen oben, über **Protokoll durchsuchen** lässt sich nach Team, Spieler, Vorgang oder Person filtern. Angezeigt werden die letzten 500 Einträge.
+
+Protokolliert werden:
+
+| Bereich | Vorgänge |
+|---|---|
+| Anmeldung | Anmelden (Formular, Turnierleitung, Turnierdokument), Nachmeldung über die Kapazität, Löschen einer Meldung (mit Teamname und letztem Status) |
+| Status | jeder Statuswechsel, z. B. auf die Warteliste setzen, bestätigen, stornieren, ablehnen (mit Grund); **Alle bestätigen**; Absage durch den Spieler (Konto oder Abmelde-Link); Nachrücken von der Warteliste; geänderter Ablehnungsgrund |
+| VIP | Änderung der VIP-Stufe; Verdrängung einer Meldung durch eine VIP-Meldung – mit der Person, die die VIP-Stufe vergeben hat |
+| Besetzung und Angaben | Teamname, Spielernamen, Verein und Lizenznummer je Spieler, Kontakt- und Spieler-E-Mails, Telefon, Setzposition, Kontoverknüpfungen |
+| Tarife und Fragen | Änderung der Tarifauswahl und der Antworten auf Teilnehmerfragen – nur *dass* geändert wurde, die Inhalte stehen in der Meldung selbst |
+| Teilnahme | aktiv, inaktiv oder ausgesetzt – einzeln, über **Alle aktivieren**/**Alle deaktivieren** und beim automatischen Check-in zum Turnierstart |
+| Turnierdokument | Status-, Besetzungs- und Teamnamen-Änderungen, die PTM übermittelt |
+
+Konto-Kennungen werden nie angezeigt. Wird ein Turnier gelöscht, werden auch seine Protokolleinträge gelöscht.
+
 ## Nachricht an ein Team
 
 Mit **Nachricht an Team** schreibt die Turnierleitung allen Mitgliedern einer einzelnen Meldung. Die Nachricht geht per E-Mail an alle Teammitglieder und in die Postbox verknüpfter Konten; der Link zum Turnier wird mitgeschickt. Für eine Nachricht an alle Teilnehmer gibt es den [Turnier-Broadcast](App-und-Benachrichtigungen#nachricht-an-alle-teilnehmer-eines-turniers).

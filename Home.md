@@ -32,7 +32,7 @@ Der Pétanque Turnier Manager Online ergänzt den [Pétanque-Turnier-Manager fü
 | [Fragetyp „Auswahl“](Fragetyp-Auswahl) | Eine Antwort pro Spieler abfragen und Essenswünsche für den Thekendienst zählen. |
 | [Flyer erstellen](Flyer-erstellen) | Turnierflyer mit QR-Code gestalten, lokal speichern und als PDF oder PNG herunterladen. |
 | [QR-Code für Turnieranmeldung](QR-Code-fuer-Turnieranmeldung) | Anmelde-QR-Code gestalten, testen, drucken und teilen. |
-| [Anmeldungen und Warteliste](Anmeldungen-und-Warteliste) | Meldungen bestätigen, Wartelisten pflegen und CSV exportieren. |
+| [Anmeldungen und Warteliste](Anmeldungen-und-Warteliste) | Meldungen bestätigen, Wartelisten pflegen, Änderungen im Protokoll nachvollziehen und CSV exportieren. |
 | [VIP-Stufen: Gold, Silber und Bronze](VIP-Stufen) | Vorrang, Verdrängung und Nachrücken verstehen und vor dem Turniereinsatz testen. |
 | [Turnier starten](Turnier-starten) | Runden auslosen, Ergebnisse erfassen, Turnier abschließen und Endrangliste veröffentlichen. |
 | [Live-Ansicht](Live-Ansicht) | Persönliche Spieltagsansicht mit Partien, Rangliste und Ergebnismeldung. |
