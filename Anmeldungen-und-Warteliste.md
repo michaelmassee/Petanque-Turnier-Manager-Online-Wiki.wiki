@@ -62,6 +62,8 @@ Protokolliert werden:
 
 Konto-Kennungen werden nie angezeigt. Wird ein Turnier gelöscht, werden auch seine Protokolleinträge gelöscht.
 
+Das Protokoll wird zwischengespeichert, damit wiederholtes Öffnen schnell geht und den Server wenig belastet. Jede neue Änderung ist trotzdem sofort sichtbar. Nur Angaben, die sich ohne neuen Protokolleintrag ändern – etwa der Name einer handelnden Person in ihrem Profil –, können bis zu einer Stunde verzögert erscheinen.
+
 ## Nachricht an ein Team
 
 Mit **Nachricht an Team** schreibt die Turnierleitung allen Mitgliedern einer einzelnen Meldung. Die Nachricht geht per E-Mail an alle Teammitglieder und in die Postbox verknüpfter Konten; der Link zum Turnier wird mitgeschickt. Für eine Nachricht an alle Teilnehmer gibt es den [Turnier-Broadcast](App-und-Benachrichtigungen#nachricht-an-alle-teilnehmer-eines-turniers).
