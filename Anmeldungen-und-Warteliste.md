@@ -38,7 +38,7 @@ Das Beispiel [Fragetyp „Auswahl“: Pizzabrötchen für den Turniertag](Fraget
 
 Die Funktion „Alle bestätigen" ist sinnvoll, wenn keine manuelle Prüfung erforderlich ist und die offenen Meldungen bereits vollständig kontrolliert wurden. Bei Lizenzpflicht, unvollständigen Teams oder besonderen Zahlungsbedingungen sollten Meldungen einzeln geprüft werden.
 
-Über die Auswahl **VIP-Stufe** in jeder Zeile (oder im Bearbeiten-Dialog) bekommt eine Meldung Vorrang, etwa für Ehrengäste, Sponsoren oder Titelverteidiger. Es gibt drei Stufen: **VIP Gold** vor **VIP Silber** vor **VIP Bronze** vor Meldungen **ohne VIP**. Die Zwischenstufen passen z. B., wenn bei einer Doublette nur ein Spieler Vorrang hat („halbes VIP“). Die Stufe gilt für die gesamte Meldung und wird von der Turnierleitung vergeben; sie wird nicht automatisch aus den Spielern ermittelt. Bisherige VIP-Meldungen wurden bei der Umstellung zu Gold. VIP-Meldungen tragen in der Verwaltung und in der öffentlichen Teilnehmerliste ein Badge in der Farbe ihrer Stufe; das **?** neben der Auswahl erklärt die Regeln.
+Über die Auswahl **VIP-Stufe** in jeder Zeile (oder im Bearbeiten-Dialog) bekommt eine Meldung Vorrang, etwa für Ehrengäste, Sponsoren oder Titelverteidiger. Es gibt drei Stufen: **VIP Gold** vor **VIP Silber** vor **VIP Bronze** vor Meldungen **ohne VIP**. Die Zwischenstufen passen z. B., wenn bei einer Doublette nur ein Spieler Vorrang hat („halbes VIP“). Die Stufe gilt für die gesamte Meldung und wird von der Turnierleitung vergeben; sie wird nicht automatisch aus den Spielern ermittelt. Bisherige VIP-Meldungen wurden bei der Umstellung zu Gold. VIP-Meldungen tragen in der Verwaltung und in der öffentlichen Meldeliste ein Badge in der Farbe ihrer Stufe; das **?** neben der Auswahl erklärt die Regeln.
 
 > **Die Auswahl in der Meldezeile speichert sofort. Prüfe die neue VIP-Logik vor dem Einsatz im Turnier in einem privaten Testturnier.** VIP kann andere Meldungen verdrängen und ohne Warteliste stornieren. Die vollständige Anleitung mit Rangfolge, Beispielen und Testfällen steht unter [VIP-Stufen: Gold, Silber und Bronze](VIP-Stufen).
 
@@ -118,11 +118,11 @@ Ergänzungen:
 
 Ist das automatische Nachrücken ausgeschaltet, setzt die Turnierleitung den Status der nächsten Meldung selbst.
 
-### Sichtbarkeit in der öffentlichen Teilnehmerliste
+### Sichtbarkeit in der öffentlichen Meldeliste
 
-| Status | Abschnitt in der Teilnehmerliste | Sichtbar |
+| Status | Abschnitt in der Meldeliste | Sichtbar |
 |---|---|---|
-| Bestätigt | Meldeliste | immer |
+| Bestätigt | Hauptteil der Liste | immer |
 | Warteliste | **Warteliste** | immer |
 | Offen | **Wartet auf Bestätigung** (am Ende) | sobald es offene Meldungen gibt (regulär nur bei Bestätigungspflicht) |
 | Storniert, Abgelehnt | – | nie |

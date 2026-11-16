@@ -205,7 +205,7 @@ Nicht mehr benötigte Fragen lassen sich mit **Frage entfernen** löschen. Berei
 | **Lizenznummer erforderlich** | Jede Online-Meldung muss eine Lizenznummer angeben. Auch bei der Schnellaufnahme unter [Turnier starten](Turnier-starten) wird sie dann verlangt. |
 | **Telefonnummer erforderlich** | Das Feld **Telefonnummer** im Anmeldeformular wird zur Pflichtangabe. Ohne Haken bleibt es optional. |
 | **Teamname abfragen** | Ergänzt das Anmeldeformular um einen Teamnamen. Sinnvoll für Formée-Teams. |
-| **Teilnehmerliste öffentlich sichtbar** | Erlaubt die öffentliche Anzeige der Teilnehmerliste. Der Turnierersteller bestätigt dabei, für die Veröffentlichung verantwortlich zu sein und Teilnehmer entsprechend zu informieren. Unbestätigte Meldungen erscheinen dort nicht; die Warteliste wird als eigener Abschnitt angezeigt. |
+| **Meldeliste öffentlich sichtbar** | Erlaubt die öffentliche Anzeige der Meldeliste. Der Turnierersteller bestätigt dabei, für die Veröffentlichung verantwortlich zu sein und Teilnehmer entsprechend zu informieren. Unbestätigte Meldungen erscheinen dort nicht; die Warteliste wird als eigener Abschnitt angezeigt. |
 | **Live-Ansicht freischalten** | Gemeldete Spieler sehen über ihren persönlichen Link Paarungen, Ergebnisse und Rangliste in der [Live-Ansicht](Live-Ansicht). Bei neuen Turnieren ausgeschaltet. |
 | **Spieler dürfen Ergebnisse ihrer laufenden Partie in der Live-Ansicht melden** | Nur mit freigeschalteter Live-Ansicht wählbar. Gemeldete Ergebnisse erscheinen sofort im Spielbetrieb und sind dort gekennzeichnet. |
 
@@ -251,7 +251,7 @@ Nach dem Duplizieren empfiehlt es sich, Datum, Anmeldezeitraum und Sichtbarkeit 
 - Sind maximale Meldungen, Warteliste, Anmeldebeginn und Meldefrist bewusst gesetzt?
 - Wurden Startgeld, mögliche Tarife und Lizenzpflicht geprüft?
 - Sind Kontaktangaben und öffentliche Links wirklich für die Veröffentlichung bestimmt?
-- Ist die Teilnehmerliste nur dann öffentlich, wenn die erforderliche Information der Teilnehmer sichergestellt ist?
+- Ist die Meldeliste nur dann öffentlich, wenn die erforderliche Information der Teilnehmer sichergestellt ist?
 - Ist der Status „Anmeldung offen" und die Sichtbarkeit „Öffentlich" erst gesetzt, wenn alles geprüft ist?
 
 Nach der Veröffentlichung regelmäßig die [Anmeldungen und Warteliste](Anmeldungen-und-Warteliste) kontrollieren. Am Turniertag erfolgt der nächste Schritt unter [Turnier starten](Turnier-starten).

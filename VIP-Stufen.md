@@ -2,7 +2,7 @@
 
 VIP-Stufen geben einer **Meldung** Vorrang bei der Vergabe von Startplätzen und auf der Warteliste. Die Turnierleitung entscheidet, wer welche Stufe erhält, etwa Ehrengäste, Sponsoren oder Titelverteidiger.
 
-> **Vor dem Einsatz im Turnier prüfen:** Teste die neue VIP-Logik zuerst in einem privaten Testturnier mit Testmeldungen und eigenen E-Mail-Adressen. Prüfe insbesondere volle Teilnehmerlisten, Verdrängung, Nachrücken und nachträgliche Stufenänderungen. **Ohne aktivierte Warteliste wird eine verdrängte Meldung storniert.** Änderungen können sofort den Anmeldestatus ändern und E-Mails auslösen.
+> **Vor dem Einsatz im Turnier prüfen:** Teste die neue VIP-Logik zuerst in einem privaten Testturnier mit Testmeldungen und eigenen E-Mail-Adressen. Prüfe insbesondere volle Meldelisten, Verdrängung, Nachrücken und nachträgliche Stufenänderungen. **Ohne aktivierte Warteliste wird eine verdrängte Meldung storniert.** Änderungen können sofort den Anmeldestatus ändern und E-Mails auslösen.
 
 ## Stufen und Geltungsbereich
 
@@ -28,7 +28,7 @@ Die Reihenfolge lautet immer **Gold → Silber → Bronze → ohne VIP**. Innerh
 3. In der Zeile unter **VIP-Stufe** „ohne VIP“, „VIP Bronze“, „VIP Silber“ oder „VIP Gold“ wählen. **Die Auswahl speichert sofort.** Alternativ die Meldung im Bearbeiten-Dialog ändern und speichern.
 4. Danach den Anmeldestatus und gegebenenfalls die Warteliste prüfen. Das farbige VIP-Badge zeigt die gespeicherte Stufe.
 
-Das **?** neben der Auswahl öffnet die Kurzhilfe **Was bewirkt VIP?**. Die Filter **Nur VIP**, **Ohne VIP**, **VIP Gold**, **VIP Silber** und **VIP Bronze** helfen bei der Kontrolle. In der öffentlichen Teilnehmerliste erscheint das Badge ebenfalls, sofern die Liste freigegeben ist und die Meldung dort angezeigt wird.
+Das **?** neben der Auswahl öffnet die Kurzhilfe **Was bewirkt VIP?**. Die Filter **Nur VIP**, **Ohne VIP**, **VIP Gold**, **VIP Silber** und **VIP Bronze** helfen bei der Kontrolle. In der öffentlichen Meldeliste erscheint das Badge ebenfalls, sofern die Liste freigegeben ist und die Meldung dort angezeigt wird.
 
 ## Freie und belegte Startplätze
 

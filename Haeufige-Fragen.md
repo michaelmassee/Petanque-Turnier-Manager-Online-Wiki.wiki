@@ -14,7 +14,7 @@ Prüfe zunächst den Spam-Ordner. Falls die Mail weiterhin fehlt, wende dich mit
 
 ## Wie lösche oder ändere ich eine Anmeldung?
 
-Nutze den persönlichen Stornierungslink aus der Bestätigungsmail oder – bei einer mit deinem Konto verknüpften Anmeldung – **Absagen** in der Teilnehmerliste der Turnierseite. Änderungen, die den Teamnamen oder Mitspieler betreffen, klärst du am besten direkt mit der Turnierleitung.
+Nutze den persönlichen Stornierungslink aus der Bestätigungsmail oder – bei einer mit deinem Konto verknüpften Anmeldung – **Absagen** in der Meldeliste der Turnierseite. Änderungen, die den Teamnamen oder Mitspieler betreffen, klärst du am besten direkt mit der Turnierleitung.
 
 ## Was bedeuten VIP Gold, Silber und Bronze?
 

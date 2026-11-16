@@ -34,7 +34,7 @@ Ein Beispiel und die Einrichtung für Veranstalter stehen unter [Fragetyp „Aus
 
 ## Nachricht an die Turnierleitung
 
-Im Anmeldeformular kann eine kurze private Nachricht an die Turnierleitung eingetragen werden. Sie ist ausschließlich in der geschützten Anmeldungsverwaltung sichtbar und erscheint nicht in öffentlichen Teilnehmerlisten.
+Im Anmeldeformular kann eine kurze private Nachricht an die Turnierleitung eingetragen werden. Sie ist ausschließlich in der geschützten Anmeldungsverwaltung sichtbar und erscheint nicht in öffentlichen Meldelisten.
 
 ## VIP und Reihenfolge der Warteliste
 
@@ -46,6 +46,6 @@ Die ausführlichen Regeln und Beispiele stehen unter [VIP-Stufen: Gold, Silber u
 
 ## Stornieren
 
-Die Bestätigungsmail enthält einen persönlichen Link zur Stornierung. Damit kann eine Anmeldung ohne Passwort zurückgezogen werden. Ist die Anmeldung mit dem eigenen Benutzerkonto verknüpft, steht in der Teilnehmerliste der Turnierseite neben der eigenen Meldung außerdem **Absagen**.
+Die Bestätigungsmail enthält einen persönlichen Link zur Stornierung. Damit kann eine Anmeldung ohne Passwort zurückgezogen werden. Ist die Anmeldung mit dem eigenen Benutzerkonto verknüpft, steht in der Meldeliste der Turnierseite neben der eigenen Meldung außerdem **Absagen**.
 
-Verlangt das Turnier eine Bestätigung durch die Turnierleitung, stehen noch nicht bestätigte Anmeldungen in der öffentlichen Teilnehmerliste am Ende im Abschnitt **Wartet auf Bestätigung**; die Zusammenfassung darunter zählt sie mit. Wie Bestätigung, Warteliste und VIP zusammenspielen, zeigt die [Anmeldelogik im Überblick](Anmeldungen-und-Warteliste#anmeldelogik-im-überblick). Bei Fragen zu Startgeld, Nachrücken oder einem bereits begonnenen Turnier bitte direkt den angegebenen Veranstalter kontaktieren.
+Verlangt das Turnier eine Bestätigung durch die Turnierleitung, stehen noch nicht bestätigte Anmeldungen in der öffentlichen Meldeliste am Ende im Abschnitt **Wartet auf Bestätigung**; die Zusammenfassung darunter zählt sie mit. Wie Bestätigung, Warteliste und VIP zusammenspielen, zeigt die [Anmeldelogik im Überblick](Anmeldungen-und-Warteliste#anmeldelogik-im-überblick). Bei Fragen zu Startgeld, Nachrücken oder einem bereits begonnenen Turnier bitte direkt den angegebenen Veranstalter kontaktieren.

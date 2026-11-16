@@ -33,7 +33,7 @@ Ein Schnellstart-Turnier ist immer **privat**, es erscheint also nicht in der ö
 
 Für eine Auslosung zählen nur **bestätigte und aktive** Meldungen.
 
-- **Bestätigt** bedeutet: Die Anmeldung ist verbindlich in der Teilnehmerliste. Ausstehende, stornierte oder reine Wartelisten-Meldungen werden nicht verwendet.
+- **Bestätigt** bedeutet: Die Anmeldung ist verbindlich in der Meldeliste. Ausstehende, stornierte oder reine Wartelisten-Meldungen werden nicht verwendet.
 - **Aktiv** bedeutet: Der Teilnehmer spielt am aktuellen Turniertag mit und darf in einer *neu erzeugten* Runde ausgelost werden.
 - **Inaktiv** bedeutet: Die bestätigte Meldung bleibt erhalten, nimmt aber an künftigen Auslosungen nicht teil.
 
@@ -108,7 +108,7 @@ Nach dem Turnierende kann die Turnierleitung im Bereich **Rangliste** die **Endr
 2. Optional **An alle bestätigten Teilnehmer senden (E-Mail, Postfach, Push)** ankreuzen.
 3. **Endrangliste veröffentlichen** wählen.
 
-Die veröffentlichte Endrangliste wird als feste Momentaufnahme gespeichert. Sie erscheint auf der Turnierseite im Reiter **Rangliste** – unabhängig davon, ob die Teilnehmerliste öffentlich ist – und zeigt Vereinslogo und PTM-Logo. Mit **PDF herunterladen** entsteht ein druckfertiges PDF direkt im Browser, mit denselben Spalten wie am Bildschirm (siehe [Spalten der Rangliste](#spalten-der-rangliste)).
+Die veröffentlichte Endrangliste wird als feste Momentaufnahme gespeichert. Sie erscheint auf der Turnierseite im Reiter **Rangliste** – unabhängig davon, ob die Meldeliste öffentlich ist – und zeigt Vereinslogo und PTM-Logo. Mit **PDF herunterladen** entsteht ein druckfertiges PDF direkt im Browser, mit denselben Spalten wie am Bildschirm (siehe [Spalten der Rangliste](#spalten-der-rangliste)).
 
 Die Benachrichtigung geht als Postbox-Nachricht, Push und kurze E-Mail mit Link an alle bestätigten Teilnehmer; einen Anhang gibt es nicht. Ein zweiter Versand ist über **Endrangliste erneut veröffentlichen** möglich und muss ausdrücklich bestätigt werden. Bei privaten Turnieren setzt der Versand einen aktiven Freigabe-Link voraus, damit die Teilnehmer die Rangliste öffnen können.
 
@@ -116,7 +116,7 @@ Wird ein abgeschlossenes Turnier wieder geöffnet, zieht die Anwendung die verö
 
 ## Teilnehmer aktiv oder inaktiv setzen
 
-Die Teilnehmerliste hat bei jeder bestätigten Meldung ein Kontrollkästchen.
+Die Meldeliste hat bei jeder bestätigten Meldung ein Kontrollkästchen.
 
 | Situation | Aktion | Wirkung |
 |---|---|---|
@@ -127,11 +127,11 @@ Die Teilnehmerliste hat bei jeder bestätigten Meldung ein Kontrollkästchen.
 
 **Beispiel:** Von 24 bestätigten Spielern fehlen beim Einschreiben zwei. Beide werden auf inaktiv gesetzt; die erste Runde wird mit 22 aktiven Spielern erzeugt. Nach der Mittagspause kommt einer der beiden doch noch. Vor „Nächste Runde starten" wird er wieder aktiviert und nimmt ab dieser Runde teil.
 
-> Bei einer ungeraden oder nicht zur Formation passenden Anzahl zeigt die Anwendung die fehlende Voraussetzung. In diesem Fall sollte die Teilnehmerliste korrigiert oder ein zusätzlicher Teilnehmer ergänzt werden, bevor die Runde erzeugt wird.
+> Bei einer ungeraden oder nicht zur Formation passenden Anzahl zeigt die Anwendung die fehlende Voraussetzung. In diesem Fall sollte die Meldeliste korrigiert oder ein zusätzlicher Teilnehmer ergänzt werden, bevor die Runde erzeugt wird.
 
 ## Neue Teilnehmer am Turniertag hinzufügen
 
-Unterhalb der Teilnehmerliste können Nachmeldungen direkt erfasst werden, auch wenn das Turnier schon läuft. Das Formular richtet sich nach der Anmeldeeinheit des Turniers:
+Unterhalb der Meldeliste können Nachmeldungen direkt erfasst werden, auch wenn das Turnier schon läuft. Das Formular richtet sich nach der Anmeldeeinheit des Turniers:
 
 | Turnier | Erfasst wird | Button |
 |---|---|---|
@@ -145,7 +145,7 @@ Beim Tippen von Vor- oder Nachname erscheinen Vorschläge aus den registrierten 
 
 Ohne ausgewähltes Konto wird die Nachmeldung als bestätigte Meldung ohne E-Mail-Adresse angelegt. In beiden Fällen ist sie sofort aktiv.
 
-Vor dem Anlegen prüft die Anwendung, ob eine der eingegebenen Personen schon angemeldet ist, auch auf der Warteliste oder als gerade nicht aktiver Teilnehmer. Groß-/Kleinschreibung, Akzente und Leerzeichen spielen dabei keine Rolle. Bei einem Treffer erscheint die Rückfrage „Bereits angemeldet: … Trotzdem hinzufügen?“. Mit **Abbrechen** wird nichts angelegt; ist der Spieler schon gemeldet, aber nicht aktiv, setzt du ihn stattdessen in der Teilnehmerliste auf **Aktiv**. Bestätigen ist nur für eine andere Person mit gleichem Namen gedacht. Abgesagte oder abgelehnte Meldungen zählen nicht. Das gilt auch beim [Schnellstart](#schnellstart), denn dort werden die Spieler nach dem Start ebenfalls über dieses Formular nachgemeldet. Sie wird jedoch erst bei der **nächsten** erzeugten Runde ausgelost; eine bereits offene Runde bleibt unverändert.
+Vor dem Anlegen prüft die Anwendung, ob eine der eingegebenen Personen schon angemeldet ist, auch auf der Warteliste oder als gerade nicht aktiver Teilnehmer. Groß-/Kleinschreibung, Akzente und Leerzeichen spielen dabei keine Rolle. Bei einem Treffer erscheint die Rückfrage „Bereits angemeldet: … Trotzdem hinzufügen?“. Mit **Abbrechen** wird nichts angelegt; ist der Spieler schon gemeldet, aber nicht aktiv, setzt du ihn stattdessen in der Meldeliste auf **Aktiv**. Bestätigen ist nur für eine andere Person mit gleichem Namen gedacht. Abgesagte oder abgelehnte Meldungen zählen nicht. Das gilt auch beim [Schnellstart](#schnellstart), denn dort werden die Spieler nach dem Start ebenfalls über dieses Formular nachgemeldet. Sie wird jedoch erst bei der **nächsten** erzeugten Runde ausgelost; eine bereits offene Runde bleibt unverändert.
 
 **Beispiel:** Nach Runde 1 meldet sich Jana Müller nach. Die Ergebnisse von Runde 1 werden vollständig eingetragen. Jana wird unter „Teilnehmer" ergänzt und ist aktiv. Beim Start von Runde 2 berücksichtigt die Auslosung Jana automatisch.
 
@@ -199,7 +199,7 @@ In der Rangliste stehen alle aktiven Spieler, auch wenn sie noch keine Partie ge
 
 ## Praxisbeispiel: Schweizer System
 
-Ein Doublette-Turnier beginnt mit 32 bestätigten Teams. Beim Einschreiben fehlen drei Teams; diese werden inaktiv gesetzt. Die Turnierleitung startet mit 29 aktiven Teams, erzeugt Runde 1 und erfasst alle Ergebnisse. Vor Runde 2 meldet sich ein fehlendes Team zurück und wird aktiviert. Nach der Kontrolle der Teilnehmerliste wird Runde 2 erzeugt. Die Rangliste berücksichtigt dabei alle bisher gespielten Begegnungen; das zurückgekehrte Team nimmt erst ab Runde 2 teil.
+Ein Doublette-Turnier beginnt mit 32 bestätigten Teams. Beim Einschreiben fehlen drei Teams; diese werden inaktiv gesetzt. Die Turnierleitung startet mit 29 aktiven Teams, erzeugt Runde 1 und erfasst alle Ergebnisse. Vor Runde 2 meldet sich ein fehlendes Team zurück und wird aktiviert. Nach der Kontrolle der Meldeliste wird Runde 2 erzeugt. Die Rangliste berücksichtigt dabei alle bisher gespielten Begegnungen; das zurückgekehrte Team nimmt erst ab Runde 2 teil.
 
 ## Praxisbeispiel: Supermêlée
 
@@ -212,7 +212,7 @@ Unter der Turnierauswahl steht der Kasten **Turnierseite und Anzeige**. Er läss
 - **Anzeige für Bildschirm** öffnet die Turnierseite mit Ankündigung, aktueller Runde und Rangliste. Die Runde steht als Tabelle wie die Spielrunde im PTM Desktop (ggf. Bahn bzw. Stufe, Team A, Team B, Ergebnis; offene Partien mit „–“). Am Handy und in der normalen Ansicht folgen darunter die **vergangenen Runden** zugeklappt zum Nachschauen; auf einem Bildschirm im Querformat läuft nur die aktuelle Runde. Oben stehen Turniername, Datum (mit Startzeit, sofern eine eingetragen ist) und der Veranstalter mit dem Vereinslogo, wenn das Turnier einen Logo-Bildlink hat. Auf großen Bildschirmen im Querformat stehen Runde und Rangliste nebeneinander und laufen von selbst durch. Die Seite aktualisiert sich sofort bei jeder Änderung, etwa einem eingetragenen Ergebnis, einer neuen Runde oder einer Ankündigung; unten rechts steht dann **● Live**. Benachrichtigungen muss der Browser dafür nicht erlauben. Der Button **Vollbild** oben rechts schaltet in den Vollbildmodus und verschwindet dann; auf dem Handy wird er nicht angezeigt.
 - Darunter steht der **QR-Code zur Turnierseite**, im selben Design wie der QR-Code zum Turnier auf der Info-Seite: zum Scannen vom Bildschirm, mit **Teilen** (Bild und Link), **PNG herunterladen** (z. B. zum Ausdrucken als Aushang) und **Link kopieren**.
 
-Anzeige und geteilter Link enthalten einen **Anzeige-Schlüssel**, den nur die Turnierleitung bekommt. Damit öffnen sie Spielplan und Rangliste **ohne Anmeldung** – bei öffentlichen wie privaten Turnieren und auch dann, wenn die Teilnehmerliste **nicht veröffentlicht** ist. Gib den Link also nur weiter, wenn die Teilnehmer ihn sehen dürfen; ein kurzer Hinweis im Kasten erinnert daran. Der Schlüssel gilt nur für die Turnierseite: Anmelden oder der QR-Code der Anmeldung werden damit nicht freigeschaltet. Ohne Schlüssel sind Spielplan und Rangliste auf der Turnierseite wie bisher nur sichtbar, wenn die Teilnehmerliste veröffentlicht ist.
+Anzeige und geteilter Link enthalten einen **Anzeige-Schlüssel**, den nur die Turnierleitung bekommt. Damit öffnen sie Spielplan und Rangliste **ohne Anmeldung** – bei öffentlichen wie privaten Turnieren und auch dann, wenn die Meldeliste **nicht veröffentlicht** ist. Gib den Link also nur weiter, wenn die Teilnehmer ihn sehen dürfen; ein kurzer Hinweis im Kasten erinnert daran. Der Schlüssel gilt nur für die Turnierseite: Anmelden oder der QR-Code der Anmeldung werden damit nicht freigeschaltet. Ohne Schlüssel sind Spielplan und Rangliste auf der Turnierseite wie bisher nur sichtbar, wenn die Meldeliste veröffentlicht ist.
 
 Darunter steht die **Ankündigung** („Mitteilung an alle Teilnehmer", höchstens 300 Zeichen). Du kannst sie schon **vor dem Turnierstart** schreiben, etwa „Einschreiben bis 9:30 Uhr". Sie erscheint in der [Live-Ansicht](Live-Ansicht) und auf der Turnierseite, bis du sie löschst oder das Turnier abschließt. Spieler mit Live-Benachrichtigung erhalten sie sofort als Push.
 
@@ -267,7 +267,7 @@ Zum Vergleich: Die Regel „Freilos zählt wie der Buchholz des schlechtesten Te
 
 ### Teamnummern
 
-Bei Formée-Turnieren, die online durchgeführt werden, bekommt jede **bestätigte Meldung** schon bei der Anmeldung eine feste **Teamnummer** – wie die Nr. der Meldeliste im LibreOffice-Hauptprogramm. Die Nummer steht in der [Anmeldungsverwaltung](Anmeldungen-und-Warteliste), in der Teilnehmerliste, in den Runden, in der Rangliste und in der [Live-Ansicht](Live-Ansicht).
+Bei Formée-Turnieren, die online durchgeführt werden, bekommt jede **bestätigte Meldung** schon bei der Anmeldung eine feste **Teamnummer** – wie die Nr. der Meldeliste im LibreOffice-Hauptprogramm. Die Nummer steht in der [Anmeldungsverwaltung](Anmeldungen-und-Warteliste), in der Meldeliste, in den Runden, in der Rangliste und in der [Live-Ansicht](Live-Ansicht).
 
 - Die Nummern werden in der Reihenfolge der Anmeldung vergeben. Neue Meldungen füllen zuerst die Lücken stornierter Meldungen.
 - Ein Team, das schon gespielt hat, behält seine Nummer auch nach einer Stornierung.

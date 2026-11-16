@@ -24,7 +24,7 @@ Ein Klick auf ein Turnier öffnet die Detailseite. Im Kopf stehen Wochentag und 
 |---|---|
 | **Info** | Termin, Spielort, Startzeit, Spielsystem, Startgeld, Kontakt, freie Plätze und Beschreibung. |
 | **Anmeldung** | Online-Anmeldung, solange sie möglich ist. |
-| **Teilnehmer** | Öffentliche Teilnehmerliste, falls der Veranstalter sie freigegeben hat; die Warteliste steht als eigener Abschnitt darunter. |
+| **Meldeliste** | Öffentliche Meldeliste, falls der Veranstalter sie freigegeben hat; die Warteliste steht als eigener Abschnitt darunter. |
 | **Mitspieler** / **Rangliste** | Vor dem Start Mitspielgesuche aus dem [Boule-Treff](Spielerboerse), nach der Veröffentlichung die [Endrangliste](Turnier-starten#7-endrangliste-veröffentlichen). Den laufenden Spielplan mit Ankündigungen zeigt die [Turnierseite](Turnier-starten#turnierseite-bildschirm-anzeige-und-ankündigung), deren Link die Turnierleitung teilt. |
 
 Der Name des Bouleplatzes ist ein Link: Er öffnet die Karte unter [Vereine und Bouleplätze](Vereine-und-Bouleplaetze), gefiltert auf genau diesen Spielort. Ist eine Kontakt-E-Mail hinterlegt, öffnet **E-Mail an die Turnierleitung** eine vorbereitete E-Mail mit dem Turniernamen im Betreff. Über **Turnier teilen** lässt sich der Link weitergeben.

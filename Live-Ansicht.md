@@ -22,7 +22,7 @@ Der Live-Link ist persönlich. Er sollte nicht öffentlich geteilt werden, weil 
 | Bereich | Inhalt |
 |---|---|
 | **Meine Anmeldung** | Anmeldestatus, Team und Mitspieler. Bei Mêlée-Turnieren werden auch online ausgeloste Teampartner genannt. |
-| **Aktuelle Partie** | Runde, Gegner, Bahn und – falls schon erfasst – das Ergebnis. Ein **Freilos** wird als solches angezeigt. Ist die Teilnehmerliste eines öffentlichen Turniers veröffentlicht, führt **Ganze Runde ansehen** zur Turnierseite mit allen Partien der Runde. |
+| **Aktuelle Partie** | Runde, Gegner, Bahn und – falls schon erfasst – das Ergebnis. Ein **Freilos** wird als solches angezeigt. Ist die Meldeliste eines öffentlichen Turniers veröffentlicht, führt **Ganze Runde ansehen** zur Turnierseite mit allen Partien der Runde. |
 | **Meine Partien** | Alle bisherigen Partien als Tabelle wie die Spielrunde im PTM Desktop: Runde, ggf. Bahn bzw. Stufe, Mitspieler (Supermêlée), Gegner und Ergebnis. Siege und Niederlagen sind farbig markiert. |
 | **Rangliste** | Eigener Platz sowie die vollständige Rangliste mit den Wertungsspalten des Turniersystems, zum Beispiel Siege, Punktedifferenz und Buchholz/Feinbuchholz beim Schweizer System (siehe [Spalten der Rangliste](Turnier-starten#spalten-der-rangliste)). Bei K.-o.-Turnieren entfällt die Rangliste. |
 
