@@ -81,7 +81,7 @@ Die Anwendung verhindert unzulässige Kombinationen bereits im Formular: Bei Tê
 
 ### Turniersystem und Online-Durchführung
 
-Liga, Poule A/B, Maastrichter, Kaskaden-KO und Trip-Tête lassen sich anlegen, und die Online-Anmeldung funktioniert auch für sie. Runden und Ergebnisse lassen sich online aber nicht führen; das übernimmt **PTM Desktop**, der [Pétanque-Turnier-Manager für LibreOffice Calc](https://github.com/michaelmassee/Petanque-Turnier-Manager). Damit das niemand erst am Turniertag merkt, ist es für die Turnierleitung deutlich gekennzeichnet:
+Liga, Poule A/B, Kaskaden-KO und Trip-Tête lassen sich anlegen, und die Online-Anmeldung funktioniert auch für sie. Runden und Ergebnisse lassen sich online aber nicht führen; das übernimmt **PTM Desktop**, der [Pétanque-Turnier-Manager für LibreOffice Calc](https://github.com/michaelmassee/Petanque-Turnier-Manager). Damit das niemand erst am Turniertag merkt, ist es für die Turnierleitung deutlich gekennzeichnet:
 
 - **Im Formular** erscheint unter Formation, Anmeldetyp und Turniersystem ein roter Hinweis **✕ Nicht online durchführbar** mit den online unterstützten Systemen und dem Link **PTM Desktop entdecken**.
 - **In der Turnierliste** der Turnierverwaltung trägt das Turnier ein rotes Kennzeichen **✕ Nicht online durchführbar**.

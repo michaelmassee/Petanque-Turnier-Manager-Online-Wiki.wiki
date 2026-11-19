@@ -7,7 +7,7 @@ Der Pétanque Turnier Manager Online ergänzt den [Pétanque-Turnier-Manager fü
 - Öffentliche Turniere finden, filtern und in der Nähe suchen
 - Tête-à-tête-, Doublette-, Triplette- und Mêlée-Turniere online anmelden
 - Anmeldungen, Freigaben, Wartelisten und Teilnehmer zentral verwalten
-- Schweizer, Formule X, Jeder gegen Jeden und K.-o. (auch als Mêlée) sowie Supermêlée direkt im Browser durchführen
+- Schweizer, Formule X, Jeder gegen Jeden, K.-o. und Maastrichter (auch als Mêlée) sowie Supermêlée direkt im Browser durchführen
 - Live-Ansicht für Spieler mit Paarungen, Rangliste und Ergebnismeldung; Endrangliste veröffentlichen und als PDF herunterladen
 - Vereine, Bouleplätze und Mitspieler im Boule-Treff entdecken
 - Bahnen oder komplette Boulehallen und Vereinsplätze stundenweise mieten

@@ -38,7 +38,7 @@ Sobald Anmeldungen oder Wartelistenplätze vorliegen, ist die Formation gesperrt
 
 ## Warum lässt sich mein Turnier nicht online durchführen?
 
-Online ausgelost werden Schweizer, Formule X, Jeder gegen Jeden, K.-o. und Supermêlée. Andere Systeme führst du mit dem LibreOffice-Turnierdokument durch; ist es verbunden, erscheinen Spielplan und Rangliste trotzdem online. Siehe [Turnier starten](Turnier-starten).
+Online ausgelost werden Schweizer, Formule X, Jeder gegen Jeden, K.-o., Maastrichter und Supermêlée. Andere Systeme führst du mit dem LibreOffice-Turnierdokument durch; ist es verbunden, erscheinen Spielplan und Rangliste trotzdem online. Siehe [Turnier starten](Turnier-starten).
 
 ## Wie miete ich eine Bahn in einer Boulehalle?
 
