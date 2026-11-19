@@ -198,7 +198,7 @@ Die Schritt-für-Schritt-Anleitung [Fragetyp „Auswahl“: eine Antwort pro Spi
 
 Nicht mehr benötigte Fragen lassen sich mit **Frage entfernen** löschen. Bereits gespeicherte Antworten zu dieser Frage – bzw. bei **Eintrag entfernen** zu diesem Eintrag – werden dann aus den Anmeldungen entfernt; deshalb sollte eine Frage erst nach der Auswertung gelöscht werden.
 
-## Angaben im Anmeldeformular und Live-Ansicht
+## Angaben im Anmeldeformular
 
 | Einstellung | Wirkung |
 |---|---|
@@ -206,8 +206,8 @@ Nicht mehr benötigte Fragen lassen sich mit **Frage entfernen** löschen. Berei
 | **Telefonnummer erforderlich** | Das Feld **Telefonnummer** im Anmeldeformular wird zur Pflichtangabe. Ohne Haken bleibt es optional. |
 | **Teamname abfragen** | Ergänzt das Anmeldeformular um einen Teamnamen. Sinnvoll für Formée-Teams. |
 | **Meldeliste öffentlich sichtbar** | Erlaubt die öffentliche Anzeige der Meldeliste. Der Turnierersteller bestätigt dabei, für die Veröffentlichung verantwortlich zu sein und Teilnehmer entsprechend zu informieren. Unbestätigte Meldungen erscheinen dort nicht; die Warteliste wird als eigener Abschnitt angezeigt. |
-| **Live-Ansicht freischalten** | Gemeldete Spieler sehen über ihren persönlichen Link Paarungen, Ergebnisse und Rangliste in der [Live-Ansicht](Live-Ansicht). Bei neuen Turnieren ausgeschaltet. |
-| **Spieler dürfen Ergebnisse ihrer laufenden Partie in der Live-Ansicht melden** | Nur mit freigeschalteter Live-Ansicht wählbar. Gemeldete Ergebnisse erscheinen sofort im Spielbetrieb und sind dort gekennzeichnet. |
+
+**Live-Ansicht** und **Ergebnismeldung durch Spieler** stehen nicht in diesem Formular, sondern unter [Turnier starten → Live-Ansicht und Ergebnismeldung](Turnier-starten#live-ansicht-und-ergebnismeldung). Bei einem mit einem Turnierdokument verbundenen Turnier stellt die Turnierleitung sie im Dokument ein.
 
 Private Hinweise aus der Anmeldung bleiben ausschließlich in der geschützten [Anmeldungsverwaltung](Anmeldungen-und-Warteliste).
 

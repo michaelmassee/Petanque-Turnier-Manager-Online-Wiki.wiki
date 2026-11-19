@@ -4,7 +4,7 @@ Die Live-Ansicht ist die persönliche Turnierseite eines gemeldeten Spielers am 
 
 ## Voraussetzung: Live-Ansicht freigeschaltet
 
-Die Turnierleitung entscheidet in der [Turnierverwaltung](Turnierverwaltung#angaben-im-anmeldeformular-und-live-ansicht) mit der Option **Live-Ansicht freischalten**, ob es für ihr Turnier eine Live-Ansicht gibt. Bei neuen Turnieren ist die Option ausgeschaltet.
+Die Turnierleitung entscheidet unter [Turnier starten → Live-Ansicht und Ergebnismeldung](Turnier-starten#live-ansicht-und-ergebnismeldung) mit der Option **Live-Ansicht freischalten**, ob es für ihr Turnier eine Live-Ansicht gibt – auch erst am Turniertag, denn der persönliche Link steht schon in der Anmeldebestätigung. Bei neuen Turnieren ist die Option ausgeschaltet. Bei einem verbundenen Turnierdokument wird sie im Dokument eingestellt (Turnier-Konfiguration „PTM-Online Live-Ansicht“).
 
 Ist sie ausgeschaltet, öffnet der persönliche Link trotzdem, zeigt aber deutlich **Live-Ansicht nicht aktiviert** statt Runden und Rangliste. Benachrichtigungen bei neuen Runden werden dann nicht verschickt.
 
@@ -43,7 +43,7 @@ Hat die Turnierleitung zusätzlich **Spieler dürfen Ergebnisse ihrer laufenden 
 1. **Eigene Punkte** und **Gegnerische Punkte** eintragen. Ein Unentschieden ist nicht möglich.
 2. **Ergebnis melden** wählen.
 
-Melden kann nur, wer angemeldet ist und dessen Konto mit der Anmeldung verknüpft ist. Wer die Live-Ansicht über den persönlichen Link oder den Live-QR-Code geöffnet hat, sieht stattdessen **Bitte anmelden, um Ergebnisse zu melden.** mit dem Button **Anmelden** bzw. – schon angemeldet – **Mit meinem Konto öffnen**. Die Meldung erscheint sofort bei der Turnierleitung, für alle anderen aber erst, wenn die Turnierleitung sie bestätigt hat; bis dahin zeigt die Live-Ansicht beider Teams „Gemeldet: 13:7. Die Turnierleitung bestätigt das Ergebnis." Pro Partie kann nur einmal gemeldet werden; liegt bereits ein Ergebnis vor, ist keine weitere Meldung möglich. Die Turnierleitung erhält eine Push-Nachricht „Ergebnis gemeldet" und sieht im Spielbetrieb, welches Team das Ergebnis gemeldet hat. Sie kann ein falsches Ergebnis jederzeit korrigieren (siehe [Turnier starten](Turnier-starten#4-ergebnisse-eintragen)).
+Melden kann nur, wer angemeldet ist und dessen Konto mit der Anmeldung verknüpft ist. Wer die Live-Ansicht über den persönlichen Link oder den Live-QR-Code geöffnet hat, sieht stattdessen **Bitte anmelden, um Ergebnisse zu melden.** mit dem Button **Anmelden** bzw. – schon angemeldet – **Mit meinem Konto öffnen**. Die Meldung erscheint sofort bei der Turnierleitung und ist standardmäßig sofort für alle sichtbar. Hat die Turnierleitung **Gemeldete Ergebnisse erst nach Bestätigung durch die Turnierleitung veröffentlichen** gewählt, sehen die anderen sie erst nach der Bestätigung; bis dahin zeigt die Live-Ansicht beider Teams „Gemeldet: 13:7. Die Turnierleitung bestätigt das Ergebnis." Pro Partie kann nur einmal gemeldet werden; liegt bereits ein Ergebnis vor, ist keine weitere Meldung möglich. Die Turnierleitung erhält eine Push-Nachricht „Ergebnis gemeldet" und sieht im Spielbetrieb, welches Team das Ergebnis gemeldet hat. Sie kann ein falsches Ergebnis jederzeit korrigieren (siehe [Turnier starten](Turnier-starten#4-ergebnisse-eintragen)).
 
 Ist die Ergebnismeldung ausgeschaltet, zeigt die Live-Ansicht den Hinweis, das Ergebnis direkt bei der Turnierleitung zu melden.
 

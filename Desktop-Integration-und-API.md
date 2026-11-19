@@ -17,7 +17,7 @@ Autorisierte Programme können Turnierdaten, Anmeldungen und Ergebnisse übertra
 Sobald ein Online-Turnier mit einem LibreOffice-Turnierdokument verbunden ist – nicht erst, wenn das Dokument das Turnier startet –, ist das Dokument die maßgebliche Quelle:
 
 - Online-Start, Auslosung und Ergebniseingabe unter [Turnier starten](Turnier-starten) sind gesperrt.
-- Formation, Schweizer Ranglistenmodus und das Spiel um Platz 3 werden aus dem Dokument übernommen.
+- Formation, Schweizer Ranglistenmodus und das Spiel um Platz 3 werden aus dem Dokument übernommen, ebenso **Live-Ansicht** und **Ergebnismeldung durch Spieler** (Turnier-Konfiguration „PTM-Online Live-Ansicht“ und „PTM-Online Ergebnismeldung durch Spieler“). Dort gibt es „Ja“, „Nein“ und „Wie in PTM-Online“ (Standard): Nur Ja oder Nein wird übertragen, sonst bleibt der online eingestellte Stand. Online sind die beiden Schalter dann nur zur Anzeige.
 - Die vom Dokument übertragene Rangliste gilt auch dann, wenn der Online-Start zurückgesetzt wird.
 - Die öffentliche Turnierseite zeigt den Spielplan verbundener Turniere mit Bahn, Stufe, Rangliste und Datenstand – auch für Systeme, die online nicht selbst ausgelost werden können, etwa Poule A/B, Kaskaden-KO, Maastrichter und Trip-Tête.
 - Die [Live-Ansicht](Live-Ansicht) zeigt dieselben Inhalte wie bei einem Online-Turnier, einschließlich Bahn unter „Meine Partien".
