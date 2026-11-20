@@ -101,7 +101,7 @@ Push-Nachrichten gibt es unter anderem für:
 |---|---|---|
 | Neue Postbox-Nachricht oder Turnier-Broadcast | Empfänger | Push in der Postbox aktivieren |
 | Neuer Treffer einer gespeicherten Suche | Ersteller der Suche | [Gespeicherte Suchen](Gespeicherte-Suchen-und-Teilen) |
-| Anmeldung eines Turniers öffnet | Benutzer, die die Erinnerung eingeschaltet haben (**Erinnern** bzw. Glocke) | Turnierseite oder Turnierliste, siehe [Online-Anmeldung](Online-Anmeldung#wann-ist-eine-anmeldung-möglich) |
+| Anmeldung eines Turniers öffnet (zusätzlich per E-Mail) | Benutzer, die die Erinnerung eingeschaltet haben (**Erinnern** bzw. Glocke) | Turnierseite oder Turnierliste, siehe [Online-Anmeldung](Online-Anmeldung#wann-ist-eine-anmeldung-möglich) |
 | Neue Runde ausgelost | gemeldete Spieler | [Live-Ansicht](Live-Ansicht#benachrichtigung-bei-neuer-runde) |
 | Ein Team hat ein Ergebnis gemeldet | Eigentümer und Bearbeiter des Turniers | Push in der Postbox aktivieren |
 | Endrangliste veröffentlicht | bestätigte Teilnehmer | wird beim Veröffentlichen von der Turnierleitung ausgelöst |
