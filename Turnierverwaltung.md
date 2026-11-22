@@ -42,7 +42,7 @@ Diese drei Einstellungen gehören zusammen:
 - **Tête:** ein Spieler pro Team. Der Anmeldetyp ist fest auf Formée gesetzt.
 - **Doublette:** zwei Spieler pro Team.
 - **Triplette:** drei Spieler pro Team.
-- **Andere:** für Sonderformate; die genaue Zusammensetzung gehört in die Beschreibung. Anmeldetyp und Turniersystem sind frei wählbar wie bei Doublette/Triplette; bei der Anmeldung gibt es weiterhin kein Partner-Feld.
+- **Andere:** für Sonderformate; die genaue Zusammensetzung gehört in die Beschreibung. Anmeldetyp und Turniersystem sind frei wählbar wie bei Doublette/Triplette; bei der Anmeldung gibt es weiterhin kein Partner-Feld. Gemeldet wird ein **Teamname** mit einer Kontaktperson: **Teamname abfragen** ist dabei immer eingeschaltet, und der Teamname ist Pflicht. Im LibreOffice-Turnierdokument entspricht das der Formation „Nur Teamname“.
 
 Sobald für das Turnier aktive Anmeldungen oder Wartelistenplätze vorliegen, ist die Formation gesperrt: Das Feld ist ausgegraut mit dem Hinweis „Die Formation kann nicht mehr geändert werden, weil bereits Anmeldungen vorliegen." Das gilt auch für Änderungen aus einem verbundenen Turnierdokument.
 
@@ -204,7 +204,7 @@ Nicht mehr benötigte Fragen lassen sich mit **Frage entfernen** löschen. Berei
 |---|---|
 | **Lizenznummer erforderlich** | Jede Online-Meldung muss eine Lizenznummer angeben. Auch bei der Schnellaufnahme unter [Turnier starten](Turnier-starten) wird sie dann verlangt. |
 | **Telefonnummer erforderlich** | Das Feld **Telefonnummer** im Anmeldeformular wird zur Pflichtangabe. Ohne Haken bleibt es optional. |
-| **Teamname abfragen** | Ergänzt das Anmeldeformular um einen Teamnamen. Sinnvoll für Formée-Teams. |
+| **Teamname abfragen** | Ergänzt das Anmeldeformular um einen freiwilligen Teamnamen zusätzlich zu den Spielern. Sinnvoll für Formée-Teams. Bei der Formation „Andere“ immer eingeschaltet, der Teamname ist dann Pflicht. Bei einem verbundenen Turnierdokument stellt das Dokument diesen Schalter ein. |
 | **Meldeliste öffentlich sichtbar** | Erlaubt die öffentliche Anzeige der Meldeliste. Der Turnierersteller bestätigt dabei, für die Veröffentlichung verantwortlich zu sein und Teilnehmer entsprechend zu informieren. Unbestätigte Meldungen erscheinen dort nicht; die Warteliste wird als eigener Abschnitt angezeigt. |
 
 **Live-Ansicht** und **Ergebnismeldung durch Spieler** stehen nicht in diesem Formular, sondern unter [Turnier starten → Live-Ansicht und Ergebnismeldung](Turnier-starten#live-ansicht-und-ergebnismeldung). Bei einem mit einem Turnierdokument verbundenen Turnier stellt die Turnierleitung sie im Dokument ein.
