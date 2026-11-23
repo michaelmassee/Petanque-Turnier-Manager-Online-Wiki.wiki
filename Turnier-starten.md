@@ -262,7 +262,7 @@ Unter den Turnieroptionen steht der aufklappbare Kasten **Live-Ansicht und Ergeb
 |---|---|
 | **Live-Ansicht freischalten** | Gemeldete Spieler sehen über ihren persönlichen Link Paarungen, Ergebnisse und Rangliste in der [Live-Ansicht](Live-Ansicht). Bei neuen Turnieren ausgeschaltet (Schnellstart: eingeschaltet). |
 | **Spieler dürfen Ergebnisse ihrer laufenden Partie in der Live-Ansicht melden** | Nur mit freigeschalteter Live-Ansicht wählbar, nicht bei Trip-Tête. Schaltest du die Live-Ansicht aus, wird die Ergebnismeldung mit ausgeschaltet. |
-| **Gemeldete Ergebnisse erst nach Bestätigung durch die Turnierleitung veröffentlichen** | Nur bei eingeschalteter Ergebnismeldung. Standard aus: Meldungen sind sofort öffentlich. |
+| **Ergebnisse müssen von der Turnierleitung geprüft werden** | Nur bei eingeschalteter Ergebnismeldung. Eingeschaltet erscheinen gemeldete Ergebnisse erst öffentlich, wenn die Turnierleitung sie bestätigt hat. Standard aus: Meldungen sind sofort öffentlich. |
 
 Ist das Turnier mit einem Turnierdokument verbunden, ist das Dokument maßgeblich: Der Kasten zeigt den Stand nur an, eingestellt wird in der Turnier-Konfiguration des Dokuments (siehe [Desktop-Integration und API](Desktop-Integration-und-API)). Ob gemeldete Ergebnisse übernommen werden, entscheidet die Turnierleitung dann im Dokument.
 

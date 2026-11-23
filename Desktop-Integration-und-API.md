@@ -42,7 +42,7 @@ Bei „Nur Teamname“ ist der Teamname die Meldung selbst. Die Kontaktperson ei
 
 ## Ergebnismeldungen von Spielern
 
-Ist die Ergebnismeldung durch Spieler eingeschaltet, können Spieler auch bei verbundenem Dokument in der Live-Ansicht ein Ergebnis melden. Die Meldung wird als offene Meldung gespeichert – je Partie höchstens eine – und wartet auf die Entscheidung der Turnierleitung im Turnierdokument. Das Dokument ruft offene Meldungen ab und nimmt sie an oder verwirft sie. Überträgt das Dokument ein Ergebnis für die Partie oder wird die Runde gelöscht, ist die offene Meldung erledigt.
+Ist die Ergebnismeldung durch Spieler eingeschaltet, können Spieler auch bei verbundenem Dokument in der Live-Ansicht ein Ergebnis melden. Die Meldung wird als offene Meldung gespeichert – je Partie höchstens eine. Das Dokument ruft offene Meldungen ab. Standardmäßig trägt es eine Meldung direkt in die Spielrunde ein, wenn die Partie dort noch kein Ergebnis hat; steht dort schon ein anderes, kommt sie in die Konfliktliste. Ist in der Turnier-Konfiguration des Dokuments **Ergebnisse müssen von der Turnierleitung geprüft werden** eingeschaltet, landet jede Meldung in der Konfliktliste, und die Turnierleitung nimmt sie an oder verwirft sie. Überträgt das Dokument ein Ergebnis für die Partie oder wird die Runde gelöscht, ist die offene Meldung erledigt.
 
 ## Zuordnung von Anmeldungen
 
