@@ -44,9 +44,25 @@ Die Funktion „Alle bestätigen" ist sinnvoll, wenn keine manuelle Prüfung erf
 
 Bei Anmeldungen mit hinterlegter **Setzposition** berücksichtigt die Mêlée- und Supermêlée-Auslosung diese: Spieler mit gleicher Setzposition kommen nicht ins selbe Team (siehe [Turnier starten](Turnier-starten#besonderheit-mêlée)).
 
+## Meldungen aus CSV importieren
+
+Über **CSV** → Reiter **Importieren** nimmt die Turnierleitung eine ganze Namensliste auf einmal in die Meldeliste auf – als Datei oder per Einfügen in das Textfeld, z. B. aus einer Tabelle kopiert. Es werden **nur Namen** übernommen:
+
+| Anmeldeeinheit | Eine Zeile |
+|---|---|
+| Tête, Mêlée, Supermêlée | `Vorname;Nachname` |
+| Doublette (Formée) | `Vorname;Nachname;Vorname;Nachname` |
+| Triplette (Formée) | zwei oder drei Namenspaare |
+
+- Trennzeichen Semikolon, Komma oder Tabulator; eine Kopfzeile ist erlaubt. Alternativ steht je Person der ganze Name in einer Spalte („Max Muster“, der letzte Teil gilt als Nachname).
+- Eine mit **CSV** → **Exportieren** → **Nur Namen** erzeugte Datei lässt sich direkt wieder einlesen.
+- Die **Vorschau** zeigt je Zeile, ob sie übernommen wird. Übersprungen werden zu kurze Namen (unter 2 Zeichen), eine falsche Spielerzahl für die Formation und bereits gemeldete Namen.
+- Importierte Meldungen sind sofort **bestätigt**, ohne E-Mail-Adresse; ist das Turnier voll, kommen sie auf die Warteliste. Das Teilnehmer-Limit gilt wie bei jeder Anmeldung. Pro Import höchstens 200 Zeilen.
+- Es werden keine Benachrichtigungen verschickt; das Protokoll verzeichnet jede importierte Meldung.
+
 ## Protokoll der Meldeliste
 
-Über **Protokoll** neben **CSV exportieren** öffnet die Turnierleitung die Änderungshistorie aller Meldungen des Turniers. Jeder Eintrag zeigt **wann** etwas geändert wurde, **welche Meldung** betroffen ist, **was** sich geändert hat (z. B. „Status: Offen → Bestätigt“) und **wer** es war – mit Name und Rolle (Turnierleitung, Mitverwaltung, Admin, Spieler, Anmeldeformular, Turnierdokument (PTM) oder **Automatisch** für Vorgänge ohne handelnde Person). Die neuesten Einträge stehen oben, über **Protokoll durchsuchen** lässt sich nach Team, Spieler, Vorgang oder Person filtern. Angezeigt werden die letzten 500 Einträge.
+Über **Protokoll** neben **CSV** öffnet die Turnierleitung die Änderungshistorie aller Meldungen des Turniers. Jeder Eintrag zeigt **wann** etwas geändert wurde, **welche Meldung** betroffen ist, **was** sich geändert hat (z. B. „Status: Offen → Bestätigt“) und **wer** es war – mit Name und Rolle (Turnierleitung, Mitverwaltung, Admin, Spieler, Anmeldeformular, Turnierdokument (PTM) oder **Automatisch** für Vorgänge ohne handelnde Person). Die neuesten Einträge stehen oben, über **Protokoll durchsuchen** lässt sich nach Team, Spieler, Vorgang oder Person filtern. Angezeigt werden die letzten 500 Einträge.
 
 Protokolliert werden:
 

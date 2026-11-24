@@ -141,6 +141,8 @@ Unterhalb der Meldeliste können Nachmeldungen direkt erfasst werden, auch wenn 
 | Doublette (Formée) | Spieler und Partner, beide Pflicht | **Team hinzufügen** |
 | Triplette (Formée) | Spieler und Partner (Pflicht), Partner 2 optional | **Team hinzufügen** |
 
+Mehrere Spieler auf einmal: **CSV** → **Importieren** liest eine Namensliste ein, **CSV** → **Exportieren** speichert die Meldeliste als Datei – vor dem Start neben **Turnier starten**, danach im Bereich **Teilnehmer** (auch direkt nach dem Schnellstart). Das Format steht unter [Anmeldungen und Warteliste](Anmeldungen-und-Warteliste#meldungen-aus-csv-importieren).
+
 Bei Lizenzpflicht kommt je Person die Lizenznummer dazu. Trägst du bei Partner 2 etwas ein, muss der Name vollständig sein.
 
 Beim Tippen von Vor- oder Nachname erscheinen Vorschläge aus den registrierten Benutzern, wie bei der [Online-Anmeldung](Online-Anmeldung#registrierte-spieler-auswählen). Wählst du einen Vorschlag, übernimmt das Formular Name und Lizenznummer und verknüpft die Meldung mit dem Konto: Der Spieler sieht das Turnier dann unter **Live → Meine Turniere** und bekommt eine Bestätigungsmail mit seinem Live-Link. Eine freie Eingabe bleibt möglich, etwa für Spieler ohne Konto; ändert sich der Name nach der Auswahl, wird die Verknüpfung wieder gelöst. Beim Wechsel zu einem anderen Turnier wird das Formular geleert.
