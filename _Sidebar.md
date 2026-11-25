@@ -32,6 +32,5 @@
 
 **Projekt**
 
-[Quellcode](https://github.com/michaelmassee/Petanque-Turnier-Manager-Online)
-[Fehler oder Idee melden](https://github.com/michaelmassee/Petanque-Turnier-Manager-Online/issues)
-[Sicherheitsrichtlinie](https://github.com/michaelmassee/Petanque-Turnier-Manager-Online/blob/master/SECURITY.md)
+[Fehler oder Idee melden](https://github.com/michaelmassee/Petanque-Turnier-Manager-Online-Wiki/issues)
+[Sicherheitsrichtlinie](https://github.com/michaelmassee/Petanque-Turnier-Manager-Online-Wiki/blob/master/SECURITY.md)

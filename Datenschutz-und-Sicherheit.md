@@ -16,4 +16,4 @@ Für eine anonyme Besucherstatistik zählt die Plattform eindeutige Besucher pro
 
 ## Sicherheitslücken melden
 
-Sicherheitsprobleme bitte nicht in einem öffentlichen Issue veröffentlichen. Der vorgesehene Meldeweg steht in der [Security Policy](https://github.com/michaelmassee/Petanque-Turnier-Manager-Online/blob/master/SECURITY.md).
+Sicherheitsprobleme bitte nicht in einem öffentlichen Issue veröffentlichen. Der vorgesehene Meldeweg steht in der [Security Policy](https://github.com/michaelmassee/Petanque-Turnier-Manager-Online-Wiki/blob/master/SECURITY.md).

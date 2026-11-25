@@ -120,6 +120,6 @@ Lege ein **privates Testturnier mit wenigen Startplätzen** an und verwende auss
 | Platzierte VIP-Meldung auf ohne VIP setzen | Startplatz bleibt bestehen; verdrängte Teams werden nicht automatisch zurückgeholt. |
 | Stornierter Meldung VIP geben | Meldung bleibt storniert. |
 
-**Erst nach dieser Prüfung im echten Turnier verwenden.** Kontrolliere vor dem Start außerdem die bestätigten Meldungen und die tatsächliche Anwesenheit unter [Turnier starten](Turnier-starten). Bei unerwarteten Ergebnissen notiere Ausgangsstatus, Stufen, Meldezeiten und Turniereinstellungen und [melde den Fehler](https://github.com/michaelmassee/Petanque-Turnier-Manager-Online/issues).
+**Erst nach dieser Prüfung im echten Turnier verwenden.** Kontrolliere vor dem Start außerdem die bestätigten Meldungen und die tatsächliche Anwesenheit unter [Turnier starten](Turnier-starten). Bei unerwarteten Ergebnissen notiere Ausgangsstatus, Stufen, Meldezeiten und Turniereinstellungen und [melde den Fehler](https://github.com/michaelmassee/Petanque-Turnier-Manager-Online-Wiki/issues).
 
 Weiterführend: [Anmeldungen und Warteliste](Anmeldungen-und-Warteliste), [Turnierverwaltung](Turnierverwaltung#plätze-warteliste-und-anmeldezeitraum) und [Online-Anmeldung](Online-Anmeldung).
