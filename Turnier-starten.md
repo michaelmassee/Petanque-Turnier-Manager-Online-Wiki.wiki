@@ -227,7 +227,7 @@ Darunter steht die **Ankündigung** („Mitteilung an alle Teilnehmer", höchste
 
 ### Timer
 
-Unter der Ankündigung steht der aufklappbare Kasten **⏱ Timer** für die Rundenzeit, wie der Timer im LibreOffice-Hauptprogramm. Gib die **Dauer (MM:SS)** ein (höchstens 99:59; eine reine Zahl gilt als Minuten, mit **−1**/**+1** lässt sie sich minutenweise ändern) und optional eine **Bezeichnung** wie „Runde 3“, dann **Timer starten**. Dauer und Bezeichnung werden beim nächsten Mal vorbelegt.
+Sobald das Turnier gestartet ist, steht unter der Ankündigung der aufklappbare Kasten **⏱ Timer** für die Rundenzeit, wie der Timer im LibreOffice-Hauptprogramm. Gib die **Dauer (MM:SS)** ein (höchstens 99:59; eine reine Zahl gilt als Minuten, mit **−1**/**+1** lässt sie sich minutenweise ändern) und optional eine **Bezeichnung** wie „Runde 3“, dann **Timer starten**. Dauer und Bezeichnung werden beim nächsten Mal vorbelegt.
 
 Solange der Timer läuft, zeigt der Kasten den Countdown und die Buttons **−1 Minute**, **+1 Minute**, **Anhalten** bzw. **Fortsetzen** und **Stoppen**; **Neu starten** beginnt mit der eingetragenen Dauer von vorn. Der Timer erscheint groß auf der Turnierseite und kompakt in der [Live-Ansicht](Live-Ansicht): Grün läuft, Gelb ist angehalten, Rot blinkend heißt „Zeit abgelaufen“. Jede Änderung kommt sofort auf allen offenen Seiten an. Die abgelaufene Zeit bleibt stehen, bis du den Timer stoppst oder neu startest; mit dem Turnierende verschwindet er.
 
