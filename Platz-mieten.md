@@ -138,3 +138,17 @@ Verwalter des Angebots (Owner und Bearbeiter des Vereins, Angebotsverwalter, Adm
 ### Anfragen bearbeiten
 
 Unter **Offene Anfragen** stehen alle neuen Reservierungswünsche mit Mieter, Umfang und Anzahl Personen; Komplettbuchungen sind als **Komplette Halle** bzw. **Kompletter Platz** gekennzeichnet. Für jede Anfrage gibt es **Bestätigen** und **Ablehnen**; bestätigte Reservierungen lassen sich unter **Bestätigte Reservierungen** bis zu ihrem Ende wieder **Stornieren**. Dort steht jeweils, welcher Verwalter wann bestätigt hat. Zu jeder Entscheidung kann eine **Nachricht an den Mieter (optional)** mitgeschickt werden. Beim Bestätigen prüft die Anwendung erneut, ob die Bahnen noch frei sind; sonst erscheint „Für diesen Zeitraum sind nicht mehr genug Bahnen frei". Hat jemand anderes die Anfrage inzwischen bearbeitet oder der Mieter sie storniert, erscheint „Die Reservierung wurde bereits bearbeitet".
+
+### Kalender abonnieren (Google, Apple, Outlook)
+
+Verwalter können offene Anfragen und bestätigte Reservierungen ihrer Angebote in ihren eigenen Kalender holen. Unter **Vermietung verwalten** → **Kalender abonnieren** → **Anzeigen** steht ein persönlicher Kalender-Link. Er enthält alle Angebote, die du gerade verwaltest (als Owner oder Bearbeiter des Vereins oder als Angebotsverwalter). Wenn du mehrere Angebote verwaltest, kannst du den Link auf einzelne Angebote beschränken.
+
+- **Google Kalender:** **In Google Kalender abonnieren** öffnet Google Kalender mit dem Abo. Alternativ in Google Kalender unter *Weitere Kalender → Per URL* den kopierten Link einfügen.
+- **Apple Kalender (iPhone/Mac):** *Ablage → Neues Kalenderabonnement* (Mac) bzw. *Einstellungen → Kalender → Accounts → Account hinzufügen → Andere → Kalenderabo hinzufügen* (iPhone) und den Link einfügen.
+- **Outlook:** *Kalender hinzufügen → Aus dem Internet abonnieren* und den Link einfügen.
+
+Offene Anfragen stehen mit „❓ Anfrage“ im Titel. Abgelehnte und stornierte Reservierungen verschwinden beim nächsten Abruf. Interne Notizen und Kontaktdaten der Mieter enthält das Abo nicht.
+
+**Verzögerung:** Google Kalender ruft abonnierte Kalender nur etwa alle 8–24 Stunden ab; das lässt sich nicht beschleunigen. Apple und Outlook aktualisieren meist häufiger. Für schnelle Reaktionen auf neue Anfragen bleiben Postfach und Push-Benachrichtigung zuständig.
+
+**Link geheim halten:** Wer den Link kennt, sieht die Reservierungen. Ist er in falsche Hände geraten, erzeugt **Neuen Link erzeugen** sofort einen neuen; der alte funktioniert dann nicht mehr und muss im Kalender ersetzt werden. Verlierst du die Verwalterrechte, bleibt dein Kalender leer.
