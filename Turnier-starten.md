@@ -13,7 +13,7 @@ Online durchführen lassen sich diese Turniersysteme:
 | **Maastrichter** | Formée oder Mêlée | 6 Teams |
 | **Rangliste** | Supermêlée | 4 Spieler |
 
-- Bei **Mêlée** melden sich Spieler einzeln an; die Teams werden vor der ersten Runde online ausgelost und bleiben danach fest; im Schweizer System und bei Formule X kommen Nachzügler als neue Teams dazu (siehe [Besonderheit Mêlée](#besonderheit-mêlée)). Die Mindestanzahl gilt dann für die ausgelosten Teams.
+- Bei **Mêlée** melden sich Spieler einzeln an; die Teams werden beim Turnierstart online ausgelost, lassen sich bis zur ersten Runde beliebig oft neu auslosen und bleiben danach fest; im Schweizer System und bei Formule X kommen Nachzügler als neue Teams dazu (siehe [Besonderheit Mêlée](#besonderheit-mêlée)). Die Mindestanzahl gilt dann für die ausgelosten Teams.
 - Bei **Supermêlée** werden die Teams vor jeder Runde neu gebildet. Geht die Zahl der aktiven Spieler nicht glatt in 2er- bzw. 3er-Teams auf, bildet die Auslosung einzelne „Ausnahme-Spiele" mit abweichender Teamgröße, damit alle aktiven Spieler eingeteilt werden.
 - Bei **K.-o.** legen die [Turnieroptionen](#turnieroptionen) fest, ob ein **Spiel um Platz 3** ausgetragen wird.
 - **Maastrichter** spielt zuerst die eingestellte Zahl **Schweizer Vorrunden** (Standard 3). Danach bildet **Nächste Runde starten** aus der Vorrunden-Rangliste die **Finalgruppen A, B, C …** und lost deren erste K.-o.-Runde aus. Die Gruppen entstehen entweder **nach Gruppengröße** (Plätze der Rangliste in Blöcken der Gruppengröße aus den Turnieroptionen; eine zu kleine letzte Gruppe kommt zur vorherigen) oder **nach Siegen** (A = alle Vorrunden gewonnen, B = eine Niederlage, …; eine Stufe mit nur einem Team spielt kein K.-o.). Jede Gruppe spielt danach parallel K.-o. mit Cadrage und optionalem Spiel um Platz 3. Anzahl Vorrunden, Gruppenmodus und Spiel um Platz 3 stehen in den [Turnieroptionen](#turnieroptionen); nach Beginn der Finalrunde sind Vorrunden und Gruppenmodus fest. Die Rangliste ist die Vorrunden-Rangliste, darüber stehen die **Sieger der KO-Runden** je Gruppe.
@@ -29,12 +29,18 @@ Dieselbe Kennzeichnung siehst du schon beim Anlegen in der [Turnierverwaltung](T
 
 Für ein spontanes Turnier – etwa einen Trainingsabend – gibt es im Menü unter „Turniere" den Eintrag **⚡ Schnellstart**. Dort wählst du zuerst die **Formation** (Tête, Doublette oder Triplette, vorausgewählt ist Doublette) und dann das **System** – Supermêlée, Schweizer, Formule X, Jeder gegen Jeden, K.O. oder Maastrichter (3 Vorrunden, Finalgruppen nach Gruppengröße; änderbar in den Turnieroptionen). Live-Ansicht und Ergebnismeldung durch Spieler sind beim Schnellstart gleich eingeschaltet. Supermêlée gibt es nicht als Tête und wird dann ausgeblendet. Mit dem Klick auf das System wird das Turnier ohne weitere Fragen angelegt und die **Anmeldung geöffnet**, gestartet wird es erst von dir.
 
-Ein Schnellstart-Turnier ist immer **privat**, es erscheint also nicht in der öffentlichen Turnierliste. Es heißt wie System und Formation mit dem heutigen Datum (z. B. „Supermêlée Doublette 2026-10-28"), eine Startzeit wird nicht gesetzt (sonst wäre die Selbstanmeldung durch den automatischen Anmeldeschluss zum Turnierbeginn sofort wieder geschlossen), als Ort wird dein Verein aus dem Profil eingetragen (ohne Verein „Schnellstart"). Danach landest du direkt hier in „Turnier starten". Solange das Turnier noch nicht gestartet ist, kommen die Meldungen auf zwei Wegen zusammen:
+Ein Schnellstart-Turnier ist immer **privat**, es erscheint also nicht in der öffentlichen Turnierliste. Es heißt wie System und Formation mit dem heutigen Datum (z. B. „Supermêlée Doublette 2026-10-28"), eine Startzeit wird nicht gesetzt (sonst wäre die Selbstanmeldung durch den automatischen Anmeldeschluss zum Turnierbeginn sofort wieder geschlossen), als Ort wird dein Verein aus dem Profil eingetragen (ohne Verein „Schnellstart").
 
-- **Selbstanmeldung:** Der Bereich „Selbstanmeldung" zeigt einen QR-Code (mit Teilen, PNG und Link kopieren). Spieler scannen ihn und melden sich auf der Turnierseite selbst an. Der Freigabe-Link des privaten Turniers ist dafür beim Schnellstart schon aktiv.
-- **Eintragen durch dich:** Unter „Teilnehmer" trägst du Spieler oder Teams direkt ein, alternativ per CSV.
+### Schritt „Selbstanmeldung"
 
-Neben „Turnier starten" steht, wie viele Meldungen bestätigt sind; neue Selbstanmeldungen erscheinen ohne Neuladen. Mit **Turnier starten** schließt die Selbstanmeldung, danach meldest nur noch du nach (siehe [Neue Teilnehmer am Turniertag hinzufügen](#neue-teilnehmer-am-turniertag-hinzufügen)) und lost die erste Runde aus. Den Bereich „Selbstanmeldung" gibt es nicht nur beim Schnellstart, sondern bei jedem Turnier, dessen Anmeldung offen ist. Name, Ort und alle weiteren Einstellungen kannst du jederzeit in der [Turnierverwaltung](Turnierverwaltung) ändern.
+Nach dem Anlegen bleibt der Schnellstart offen und zeigt den Schritt **Selbstanmeldung**. Hier kommen die Meldungen auf zwei Wegen zusammen:
+
+- **QR-Code zur Anmeldung** (mit Teilen, PNG und Link kopieren): Spieler scannen ihn und melden sich auf der Turnierseite selbst an. Der Freigabe-Link des privaten Turniers ist dafür beim Schnellstart schon aktiv.
+- **Spieler eintragen:** Du trägst Spieler oder Teams direkt ein (dasselbe Formular wie unter [Neue Teilnehmer am Turniertag hinzufügen](#neue-teilnehmer-am-turniertag-hinzufügen)).
+
+Darunter steht die Liste **Gemeldet** mit der Anzahl; neue Selbstanmeldungen erscheinen ohne Neuladen. Weil sich beim Schnellstart jeder vor Ort anmeldet, sind diese Meldungen **sofort aktiv** – einchecken musst du hier niemanden. Mit **Weiter zu „Turnier starten"** geht es zum Start, mit **Zurück** zur Systemauswahl. Ein Schnellstart-Turnier aus der Liste **Meine Schnellstart-Turniere** öffnet wieder diesen Schritt, solange die Anmeldung offen ist; ein bereits gestartetes führt direkt zu „Turnier starten".
+
+Den Anmelde-QR-Code gibt es nur hier im Schnellstart. Bei normalen Turnieren kommt die Anmeldung über die [Online-Anmeldung](Online-Anmeldung) und die [Meldeliste](Anmeldungen-und-Warteliste). Mit **Turnier starten** schließt die Selbstanmeldung, danach meldest nur noch du nach. Name, Ort und alle weiteren Einstellungen kannst du jederzeit in der [Turnierverwaltung](Turnierverwaltung) ändern.
 
 ## Grundprinzip: bestätigt und aktiv
 
@@ -44,32 +50,35 @@ Für eine Auslosung zählen nur **bestätigte und aktive** Meldungen.
 - **Aktiv** bedeutet: Der Teilnehmer spielt am aktuellen Turniertag mit und darf in einer *neu erzeugten* Runde ausgelost werden.
 - **Inaktiv** bedeutet: Die bestätigte Meldung bleibt erhalten, nimmt aber an künftigen Auslosungen nicht teil.
 
-Die Anzeige im Bereich „Turnier starten" nennt beide Zahlen, zum Beispiel: „Bestätigte Meldungen: 36 (34 aktiv)". Damit ist vor jeder Auslosung sichtbar, ob die tatsächliche Spielerzahl zur gewünschten Formation passt.
+Vor dem Start steht neben „Turnier starten" zum Beispiel „34 von 36 Meldungen aktiv", danach „Bestätigte Meldungen: 36 (34 aktiv)". Damit ist vor jeder Auslosung sichtbar, ob die tatsächliche Spielerzahl zur gewünschten Formation passt.
+
+Neue Meldungen sind zunächst **inaktiv**; eingecheckt wird erst am Turniertag (siehe unten). Ausnahmen: Meldungen eines [Schnellstart](#schnellstart)-Turniers sind sofort aktiv, ebenso Nachmeldungen nach dem Start.
 
 > Eine bereits erzeugte offene Runde wird durch das Umschalten von Aktiv/Inaktiv nicht verändert. Die Einstellung wirkt erst beim Start der nächsten Runde.
 
 ## Ablauf am Turniertag
 
-### 1. Turnier auswählen und Teilnehmer prüfen
+### 1. Turnier auswählen und einchecken
 
 1. Im Hauptmenü „Turnier starten" öffnen.
 2. Das eigene Turnier auswählen.
-3. In der aufklappbaren Sektion „Teilnehmer" die bestätigten Meldungen prüfen.
-4. Nicht erschienene oder ausgeschiedene Spieler abwählen. Nachrücker und vor Ort gemeldete Spieler bei Bedarf ergänzen.
+3. Im Bereich „Teilnehmer" (vor dem Start aufgeklappt) alle Anwesenden auf **Aktiv** setzen – einzeln über den Schalter in jeder Zeile oder mit **Alle aktivieren** und danach die Fehlenden wieder abwählen.
 
-Erst danach sollte das Turnier gestartet werden. Dadurch entspricht die erste Auslosung der tatsächlich anwesenden Spielerschaft.
+Vor dem Start gibt es hier kein Eintragungsformular: Fehlende Meldungen trägst du in der [Meldeliste](Anmeldungen-und-Warteliste) ein, beim Schnellstart im Schritt [Selbstanmeldung](#schritt-selbstanmeldung). Die CSV-Funktion steht neben „Turnier starten".
 
-### 2. Turnier starten
+Reichen die aktiven Meldungen noch nicht, ist **Turnier starten** gesperrt und darunter steht der Grund, etwa „Das Turnier kann noch nicht gestartet werden: Es werden mindestens 6 aktive Meldungen benötigt, aktiv sind 4." Sind noch bestätigte Meldungen inaktiv, weist die Liste darauf hin.
 
-Mit „Turnier starten" wechselt das Turnier in den laufenden Spielbetrieb. Danach stehen die Teilnehmerverwaltung und die Aktion „Erste Runde starten" zur Verfügung.
+### 2. Turnier starten – ein Klick
 
-Der Start allein erzeugt noch keine Paarungen. So bleibt Zeit für einen letzten Abgleich der anwesenden Teilnehmer.
+**Turnier starten** schließt die Anmeldung und erzeugt sofort die Paarungen der **ersten Runde** aus den aktiven Meldungen; die Meldung lautet „Turnier wurde gestartet, Runde 1 ist ausgelost." Eine Rückfrage gibt es nicht. War jemand doch nicht da, setzt du ihn auf inaktiv und nutzt **Aktuelle Runde neu auslosen**, solange noch kein Ergebnis eingetragen ist.
 
-### 3. Erste Runde erzeugen
+Lässt sich die erste Runde nicht auslosen, bleibt das Turnier in der Anmeldephase; es wird dann auch keine Startnachricht verschickt.
 
-„Erste Runde starten" erzeugt die Paarungen anhand der aktiven Teilnehmer und des eingestellten Spielsystems. Die Anwendung prüft vorher die Mindestanzahl und die für die Formation notwendige Teamaufteilung. Falls etwas fehlt, wird der Grund direkt angezeigt.
+### 3. Besonderheit beim Start von Mêlée-Turnieren
 
-Bei Mêlée-Turnieren müssen vor der ersten Runde zunächst die Mêlée-Teams ausgelost werden. Erst anschließend kann die Runde erzeugt werden.
+Bei Mêlée werden beim Start zuerst die Teams gebildet: **Turnier starten** schließt die Anmeldung und lost gleich die Mêlée-Teams aus. Mit **Teams neu auslosen** mischst du alle aktiven Spieler bis zur ersten Runde beliebig oft neu. Danach erzeugt **Erste Runde starten** die Paarungen (siehe [Besonderheit Mêlée](#besonderheit-mêlée)). Vor dem Start muss die Zahl der aktiven Spieler für die Teams reichen, sonst ist „Turnier starten" gesperrt („Für die Mêlée-Auslosung werden mindestens 12 aktive Spieler benötigt, aktiv sind 10.").
+
+Ein abgeschlossenes Turnier lässt sich mit **Turnier wieder aufnehmen** wieder öffnen; dabei wird keine neue Runde ausgelost.
 
 ### 4. Ergebnisse eintragen
 
@@ -123,11 +132,11 @@ Wird ein abgeschlossenes Turnier wieder geöffnet, zieht die Anwendung die verö
 
 ## Teilnehmer aktiv oder inaktiv setzen
 
-Die Meldeliste hat bei jeder bestätigten Meldung ein Kontrollkästchen.
+Im Bereich „Teilnehmer" hat jede bestätigte Meldung einen Aktiv-Schalter – vor dem Start zum Einchecken, danach für Spieler, die später kommen oder früher gehen.
 
 | Situation | Aktion | Wirkung |
 |---|---|---|
-| Spieler ist beim Start nicht erschienen | Häkchen entfernen | Er wird nicht ausgelost. |
+| Spieler ist beim Start nicht erschienen | Vor dem Start nicht aktivieren bzw. wieder abwählen | Er wird nicht ausgelost. |
 | Spieler kommt später | Häkchen setzen, bevor die nächste Runde erzeugt wird | Er nimmt ab der nächsten Auslosung teil. |
 | Spieler scheidet vorzeitig aus | Häkchen entfernen | Er bleibt in bisherigen Ergebnissen erhalten, spielt aber keine weitere Runde. |
 | Spieler kehrt zurück | Häkchen wieder setzen | Er kann ab der nächsten Runde wieder berücksichtigt werden. |
@@ -146,13 +155,15 @@ Unterhalb der Meldeliste können Nachmeldungen direkt erfasst werden, auch wenn 
 | Doublette (Formée) | Spieler und Partner, beide Pflicht | **Team hinzufügen** |
 | Triplette (Formée) | Spieler und Partner (Pflicht), Partner 2 optional | **Team hinzufügen** |
 
-Mehrere Spieler auf einmal: **CSV** → **Importieren** liest eine Namensliste ein, **CSV** → **Exportieren** speichert die Meldeliste als Datei – vor dem Start neben **Turnier starten**, danach im Bereich **Teilnehmer** (auch direkt nach dem Schnellstart). Das Format steht unter [Anmeldungen und Warteliste](Anmeldungen-und-Warteliste#meldungen-aus-csv-importieren).
+Das Formular steht nach dem Start im Bereich **Teilnehmer** und beim [Schnellstart](#schritt-selbstanmeldung) im Schritt „Selbstanmeldung"; vor dem Start eines normalen Turniers trägst du in der [Meldeliste](Anmeldungen-und-Warteliste) ein.
+
+Mehrere Spieler auf einmal: **CSV** → **Importieren** liest eine Namensliste ein, **CSV** → **Exportieren** speichert die Meldeliste als Datei – vor dem Start neben **Turnier starten**, danach im Bereich **Teilnehmer**. Das Format steht unter [Anmeldungen und Warteliste](Anmeldungen-und-Warteliste#meldungen-aus-csv-importieren).
 
 Bei Lizenzpflicht kommt je Person die Lizenznummer dazu. Trägst du bei Partner 2 etwas ein, muss der Name vollständig sein.
 
 Beim Tippen von Vor- oder Nachname erscheinen Vorschläge aus den registrierten Benutzern, wie bei der [Online-Anmeldung](Online-Anmeldung#registrierte-spieler-auswählen). Wählst du einen Vorschlag, übernimmt das Formular Name und Lizenznummer und verknüpft die Meldung mit dem Konto: Der Spieler sieht das Turnier dann unter **Live → Meine Turniere** und bekommt eine Bestätigungsmail mit seinem Live-Link. Eine freie Eingabe bleibt möglich, etwa für Spieler ohne Konto; ändert sich der Name nach der Auswahl, wird die Verknüpfung wieder gelöst. Beim Wechsel zu einem anderen Turnier wird das Formular geleert.
 
-Ohne ausgewähltes Konto wird die Nachmeldung als bestätigte Meldung ohne E-Mail-Adresse angelegt. In beiden Fällen ist sie sofort aktiv.
+Ohne ausgewähltes Konto wird die Nachmeldung als bestätigte Meldung ohne E-Mail-Adresse angelegt. In beiden Fällen ist sie nach dem Start bzw. beim Schnellstart sofort aktiv.
 
 Vor dem Anlegen prüft die Anwendung, ob eine der eingegebenen Personen schon angemeldet ist, auch auf der Warteliste oder als gerade nicht aktiver Teilnehmer. Groß-/Kleinschreibung, Akzente und Leerzeichen spielen dabei keine Rolle. Bei einem Treffer erscheint die Rückfrage „Bereits angemeldet: … Trotzdem hinzufügen?“. Mit **Abbrechen** wird nichts angelegt; ist der Spieler schon gemeldet, aber nicht aktiv, setzt du ihn stattdessen in der Meldeliste auf **Aktiv**. Bestätigen ist nur für eine andere Person mit gleichem Namen gedacht. Abgesagte oder abgelehnte Meldungen zählen nicht. Das gilt auch beim [Schnellstart](#schnellstart), denn dort trägst du die Spieler ebenfalls über dieses Formular ein. Sie wird jedoch erst bei der **nächsten** erzeugten Runde ausgelost; eine bereits offene Runde bleibt unverändert.
 
@@ -162,18 +173,18 @@ Ist das Turnier mit einem Turnierdokument verbunden und dort gestartet, werden N
 
 ## Besonderheit Mêlée
 
-Bei Mêlée-Turnieren (Schweizer, Formule X, Jeder gegen Jeden oder K.-o.) werden vor der ersten Runde die Teams per **Mêlée-Teams auslosen** gebildet. Die Mindestzahl des Turniersystems gilt für die Teams, beim Schweizer System also zum Beispiel:
+Bei Mêlée-Turnieren (Schweizer, Formule X, Jeder gegen Jeden oder K.-o.) werden die Teams beim **Turnier starten** automatisch ausgelost und lassen sich bis zur ersten Runde mit **Teams neu auslosen** beliebig oft neu bilden. Die Mindestzahl des Turniersystems gilt für die Teams, beim Schweizer System also zum Beispiel:
 
 - Doublette: mindestens 12 aktive, bestätigte Spieler (6 Teams)
 - Triplette: mindestens 18 aktive, bestätigte Spieler (6 Teams)
 
 Die Auslosung folgt der Mêlée-Übernahme des LibreOffice-Hauptprogramms:
 
-- Gemischt werden nur aktive Spieler, die noch kein Team haben. Bereits ausgeloste Teams bleiben bestehen; neue Teams werden hinten angehängt, die Teamnummern der bisherigen Teams ändern sich also nicht. Geht die Zahl nicht auf, bleiben die zuletzt angemeldeten Spieler vorerst ohne Team.
+- **Teams neu auslosen** (vor der ersten Runde) mischt alle aktiven Spieler neu; die Meldung lautet etwa „Alle Mêlée-Teams wurden neu ausgelost: 6 Teams. 1 aktive Spieler ohne Team." Eine Rückfrage gibt es nicht.
+- **Mêlée-Teams auslosen** mischt nur aktive Spieler, die noch kein Team haben – etwa wenn beim Start niemand ausgelost werden konnte oder nach der ersten Runde für Nachzügler. Bereits ausgeloste Teams bleiben dann bestehen; neue Teams werden hinten angehängt. Geht die Zahl nicht auf, bleiben die zuletzt angemeldeten Spieler vorerst ohne Team.
 - Spieler mit derselben Setzposition (größer 0) kommen nicht ins selbe Team; das Team erhält die niedrigste Setzposition seiner Mitglieder.
 - Gibt es unter den Spielern gleiche Namen, fragt die Anwendung vor der Auslosung nach („Doppelte Namen: … Trotzdem auslosen?"). Gleichnamige Personen gibt es; die Rückfrage soll nur doppelt erfasste Meldungen auffallen lassen.
 - Die Durchführung zeigt vor Runde 1 die **Ausgelosten Mêlée-Teams** mit ihren Mitgliedern und einen Hinweis wie „6 Mêlée-Teams ausgelost, insgesamt 6 Teams. 1 aktive Spieler ohne Team."
-- **Auslosung zurücksetzen** löst alle Teams wieder auf (nur vor der ersten Runde).
 
 Wie die Teams gebildet werden, legt die [Turnieroption](#turnieroptionen) **Mêlée-Teams** fest:
 
@@ -183,9 +194,9 @@ Wie die Teams gebildet werden, legt die [Turnieroption](#turnieroptionen) **Mêl
 | **Ohne Freilos, Doubletten bevorzugt** | Gemischte 2er- und 3er-Teams wie im Supermêlée, möglichst viele Doubletten. Es entsteht immer eine gerade Teamzahl, niemand hat ein Freilos. |
 | **Ohne Freilos, Triplettes bevorzugt** | Wie oben, aber möglichst viele Triplettes. |
 
-Die Einstellung gilt für die nächste Auslosung. Ohne Freilos braucht ein neues Team mindestens 4 Spieler ohne Team. Kommt vor Runde 1 ein einzelner Nachzügler dazu, aus dem sich kein eigenes Team bilden lässt, fragt die Anwendung nach: Nach der Bestätigung werden **alle** Mêlée-Teams zusammen mit den neuen Spielern komplett neu ausgelost, die Teamzusammensetzung ändert sich also. Die Meldung lautet danach etwa „Alle Mêlée-Teams wurden neu ausgelost: 5 Teams. 0 aktive Spieler ohne Team."
+Die Einstellung gilt für die nächste Auslosung; vor der ersten Runde also einfach **Teams neu auslosen**. Ohne Freilos braucht ein neues Team nach Turnierstart mindestens 4 Spieler ohne Team.
 
-Verlässt ein ausgelostes Mitglied vor der ersten Runde das Feld (storniert, inaktiv gesetzt, gelöscht oder verdrängt), wird sein Team automatisch aufgelöst; die übrigen Mitglieder kommen in die nächste Auslosung. Neu hinzugefügte Spieler spielen erst mit, wenn sie per „Mêlée-Teams auslosen" einem Team zugeteilt sind.
+Verlässt ein ausgelostes Mitglied vor der ersten Runde das Feld (storniert, inaktiv gesetzt, gelöscht oder verdrängt), wird sein Team automatisch aufgelöst; die übrigen Mitglieder kommen in die nächste Auslosung. Neu hinzugefügte Spieler spielen erst mit, wenn sie per „Mêlée-Teams auslosen" bzw. „Teams neu auslosen" einem Team zugeteilt sind.
 
 **Ab der ersten Runde** stehen die bisherigen Teams fest; sie lassen sich weder neu auslosen noch zurücksetzen. Was mit Nachzüglern passiert, hängt vom Turniersystem ab:
 
@@ -216,7 +227,7 @@ Für ein Doublette-Supermêlée stehen 16 Spieler bereit. Alle werden aktiv gese
 
 ## Turnierseite und Ankündigung
 
-Unter der Turnierauswahl steht der Kasten **Turnierseite und Anzeige**. Er lässt sich zuklappen und ist am Handy anfangs zugeklappt, damit Runden und Ergebnisse oben stehen; solange die [Selbstanmeldung](#schnellstart) offen ist, ist er überall zugeklappt, damit niemand diesen QR-Code statt des Anmelde-QR scannt. Es gibt nur eine Turnierseite: eine reine Anzeige **ohne Menü und ohne Bedienelemente**, gedacht für Spieler und Zuschauer am Handy ebenso wie für einen zweiten Bildschirm oder Beamer vor Ort.
+Unter der Turnierauswahl steht der Kasten **Turnierseite und Anzeige**. Er lässt sich zuklappen und ist am Handy anfangs zugeklappt, damit Runden und Ergebnisse oben stehen. Es gibt nur eine Turnierseite: eine reine Anzeige **ohne Menü und ohne Bedienelemente**, gedacht für Spieler und Zuschauer am Handy ebenso wie für einen zweiten Bildschirm oder Beamer vor Ort.
 
 - Der **Link unter dem QR-Code** öffnet die Turnierseite in einem neuen Tab, mit Ankündigung, aktueller Runde und Rangliste. Die Runde steht als Tabelle wie die Spielrunde im PTM Desktop (ggf. Bahn bzw. Stufe, Team A, Team B, Ergebnis; offene Partien mit „–“). Am Handy und in der normalen Ansicht folgen darunter die **vergangenen Runden** zugeklappt zum Nachschauen; auf einem Bildschirm im Querformat läuft nur die aktuelle Runde. Oben stehen Turniername, Datum (mit Startzeit, sofern eine eingetragen ist) und der Veranstalter mit dem Vereinslogo, wenn das Turnier einen Logo-Bildlink hat. Auf großen Bildschirmen im Querformat stehen Runde und Rangliste nebeneinander und laufen von selbst durch. Die Seite aktualisiert sich sofort bei jeder Änderung, etwa einem eingetragenen Ergebnis, einer neuen Runde oder einer Ankündigung; unten rechts steht dann **● Live**. Benachrichtigungen muss der Browser dafür nicht erlauben. Der Button **Vollbild** oben rechts schaltet in den Vollbildmodus und verschwindet dann; auf dem Handy wird er nicht angezeigt.
 - Der **QR-Code zur Turnierseite** steht im selben Design wie der QR-Code zum Turnier auf der Info-Seite: zum Scannen vom Bildschirm, mit **Teilen** (Bild und Link), **PNG herunterladen** (z. B. zum Ausdrucken als Aushang) und **Link kopieren**.
@@ -303,6 +314,6 @@ Bei Formée-Turnieren, die online durchgeführt werden, bekommt jede **bestätig
 - Stimmen die aktiven Teilnehmer mit den tatsächlich anwesenden Spielern überein?
 - Sind Nachrücker oder neue Teilnehmer ergänzt und aktive Kontrollkästchen korrekt gesetzt?
 - Erfüllt die aktive Spielerzahl die Anforderungen von System und Formation?
-- Wurde bei Mêlée die Team-Auslosung vorgenommen?
+- Passen bei Mêlée die ausgelosten Teams (vor Runde 1 notfalls **Teams neu auslosen**)?
 
 Während des Turniers zeigt die [Turnierseite](#turnierseite-und-ankündigung) die Runden und den aktuellen Stand; gemeldete Spieler sehen ihre Partien in der [Live-Ansicht](Live-Ansicht), sofern sie in der Turnierverwaltung freigeschaltet ist. Nach dem Turnier ersetzt die veröffentlichte Endrangliste den Spielplan auf der Turnierseite.
