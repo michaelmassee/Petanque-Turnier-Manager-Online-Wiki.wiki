@@ -36,7 +36,7 @@ Ein Schnellstart-Turnier ist immer **privat**, es erscheint also nicht in der ö
 Nach dem Anlegen bleibt der Schnellstart offen und zeigt den Schritt **Selbstanmeldung**. Hier kommen die Meldungen auf zwei Wegen zusammen:
 
 - **QR-Code zur Anmeldung** (mit Teilen, PNG und Link kopieren): Spieler scannen ihn und melden sich auf der Turnierseite selbst an. Der Freigabe-Link des privaten Turniers ist dafür beim Schnellstart schon aktiv.
-- **Spieler eintragen:** Du trägst Spieler oder Teams direkt ein (dasselbe Formular wie unter [Neue Teilnehmer am Turniertag hinzufügen](#neue-teilnehmer-am-turniertag-hinzufügen)).
+- **Spieler eintragen:** Du trägst Spieler oder Teams direkt ein (dasselbe Formular wie unter [Neue Teilnehmer am Turniertag hinzufügen](#neue-teilnehmer-am-turniertag-hinzufügen)). Über **CSV** rechts daneben importierst du eine ganze Namensliste oder exportierst die bisherigen Meldungen (Format wie unter [Anmeldungen und Warteliste](Anmeldungen-und-Warteliste#meldungen-aus-csv-importieren)); importierte Meldungen sind ebenfalls sofort aktiv.
 
 Darunter steht die Liste **Gemeldet** mit der Anzahl; neue Selbstanmeldungen erscheinen ohne Neuladen. Weil sich beim Schnellstart jeder vor Ort anmeldet, sind diese Meldungen **sofort aktiv** – einchecken musst du hier niemanden. Mit **Weiter zu „Turnier starten"** geht es zum Start, mit **Zurück** zur Systemauswahl. Ein Schnellstart-Turnier aus der Liste **Meine Schnellstart-Turniere** öffnet wieder diesen Schritt, solange die Anmeldung offen ist; ein bereits gestartetes führt direkt zu „Turnier starten".
 
