@@ -20,14 +20,14 @@ Im Profil können die persönlichen Daten und die bevorzugte Sprache angepasst w
 
 ## Eigenes E-Mail-Gateway
 
-Turnierleitungen können im Profil unter **Eigenes E-Mail-Gateway** optional einen eigenen Mailserver hinterlegen. Ohne diese Einstellung verschickt PTM Online die Mails wie bisher.
+Turnierleitungen können im Menü unter **API & E-Mail-Versand** (direkt unter **Mein Profil**) im Bereich **Eigenes E-Mail-Gateway** optional einen eigenen Mailserver hinterlegen. Der Menüpunkt erscheint nur bei freigeschalteten Konten; dort stehen auch die [API-Zugänge](Desktop-Integration-und-API). Ohne diese Einstellung verschickt PTM Online die Mails wie bisher.
 
 - **Anbieter:** ein **SMTP-Server** (z. B. der Mailserver des Vereins, Strato, GMX, Gmail mit App-Passwort) oder ein eigenes **Resend**-Konto mit API-Key.
 - **Absenderadresse, Absendername, Antwortadresse:** So erscheinen die Mails bei den Teilnehmern. Damit sie nicht im Spam landen, muss die Absenderadresse zum Mailserver passen (SPF/DKIM der Absenderdomain).
 - **Passwort bzw. API-Key** werden verschlüsselt gespeichert und nie wieder angezeigt. Bleibt das Feld beim erneuten Speichern leer, gilt das gespeicherte weiter.
-- Nach dem Speichern mit **Test-Mail senden** prüfen: Die Test-Mail geht an die eigene Konto-Adresse, ein Fehler des Mailservers erscheint direkt im Profil.
+- Nach dem Speichern mit **Test-Mail senden** prüfen: Die Test-Mail geht an die eigene Konto-Adresse, ein Fehler des Mailservers erscheint direkt in der Maske.
 
-Ist das Gateway aktiv, gehen **alle Turnier-Mails an Teilnehmer** (Anmeldebestätigung und -eingang, Absage, Warteliste, Abmeldung, Erinnerung, Live-Link, Rundmail, Nachricht an ein Team, Endrangliste) **ausschließlich** darüber. Schlägt der Versand fehl, springen die Mailserver von PTM Online nicht ein: Die Mails gehen dann nicht raus, das Profil zeigt den Fehler, und es kommt eine Nachricht ins Postfach. Konto-Mails (Bestätigungslink, Passwort vergessen) verschickt weiterhin PTM Online.
+Ist das Gateway aktiv, gehen **alle Turnier-Mails an Teilnehmer** (Anmeldebestätigung und -eingang, Absage, Warteliste, Abmeldung, Erinnerung, Live-Link, Rundmail, Nachricht an ein Team, Endrangliste) **ausschließlich** darüber. Schlägt der Versand fehl, springen die Mailserver von PTM Online nicht ein: Die Mails gehen dann nicht raus, die Maske **API & E-Mail-Versand** zeigt den Fehler, und es kommt eine Nachricht ins Postfach. Konto-Mails (Bestätigungslink, Passwort vergessen) verschickt weiterhin PTM Online.
 
 Auch Konten, für die ein Admin den E-Mail-Versand nicht freigeschaltet hat, können mit einem eigenen Gateway Turnier-Mails verschicken.
 
